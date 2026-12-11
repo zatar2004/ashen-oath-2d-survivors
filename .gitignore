@@ -1,0 +1,53 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE and solution files (Unity regenerates them)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash and build artefacts
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Art pipeline scratch output
+/Tools/ArtPipeline/_test/
+/Tools/ArtPipeline/.cache/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Promo video production (large media, kept out of the repo)
+/Tools/Reels/
+/Docs/Marketing/Reels/
+/Tools/Trailer/.cache/
+/Docs/Marketing/AshenOath_Trailer.mp4

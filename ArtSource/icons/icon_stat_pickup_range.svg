@@ -1,0 +1,50 @@
+<!-- icon_stat_pickup_range : permanent upgrade icon, Pickup Range. Stat family motif: a round brass medallion with a
+     recessed oath-blue field. On it, a horseshoe lodestone magnet (crimson-lacquered iron, polished steel poles)
+     opening upward, with sun-gold pull arcs and two small coins being drawn in.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, oath_800 #26303D,
+              oath_600 #3E4D60, crimson_800 #4E1717, crimson_600 #7E2622, crimson_400 #B03E33, iron_700 #3E4652,
+              steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_stat_pickup_range">
+  <defs>
+    <linearGradient id="icon_stat_pickup_range-ring" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="108" y2="108">
+      <stop offset="0" stop-color="#D6AC5E"/><stop offset="1" stop-color="#A57A33"/>
+    </linearGradient>
+    <radialGradient id="icon_stat_pickup_range-field" gradientUnits="userSpaceOnUse" cx="56" cy="54" r="46">
+      <stop offset="0" stop-color="#3E4D60"/><stop offset="1" stop-color="#26303D"/>
+    </radialGradient>
+  </defs>
+  <!-- medallion -->
+  <circle cx="64" cy="64" r="50" fill="#1E1813" stroke="#1E1813" stroke-width="7"/>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_stat_pickup_range-ring)"/>
+  <path d="M106,72 C102,94 84,112 64,112 C88,108 104,92 108,64 Z" fill="#6A4B20"/>
+  <path d="M20,58 C22,36 40,18 64,16" fill="none" stroke="#FFF6DE" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="64" cy="64" r="41" fill="#6A4B20"/>
+  <circle cx="64" cy="64" r="39.4" fill="url(#icon_stat_pickup_range-field)"/>
+  <g fill="#6A4B20"><circle cx="64" cy="18.4" r="1.6"/><circle cx="109.6" cy="64" r="1.6"/><circle cx="64" cy="109.6" r="1.6"/><circle cx="18.4" cy="64" r="1.6"/></g>
+
+  <!-- pull arcs -->
+  <g fill="none" stroke="#F4D57E" stroke-linecap="round">
+    <path d="M44,40 C52,34 76,34 84,40" stroke-width="2.6" opacity="0.9"/>
+    <path d="M40,32 C52,24 76,24 88,32" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- coins being pulled -->
+  <g stroke="#1E1813" stroke-width="2.4">
+    <circle cx="64" cy="27" r="5" fill="#F4D57E"/>
+    <circle cx="86" cy="22" r="3.6" fill="#D6AC5E"/>
+  </g>
+  <circle cx="62.6" cy="25.6" r="1.4" fill="#FFF6DE"/>
+
+  <!-- magnet -->
+  <path d="M36,44 L36,66 C36,84 48,96 64,96 C80,96 92,84 92,66 L92,44 L76,44 L76,66 C76,74 71,80 64,80 C57,80 52,74 52,66 L52,44 Z" fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M36,54 L36,66 C36,84 48,96 64,96 C80,96 92,84 92,66 L92,54 L76,54 L76,66 C76,74 71,80 64,80 C57,80 52,74 52,66 L52,54 Z" fill="#B03E33"/>
+  <path d="M92,54 L92,66 C92,84 80,96 64,96 C78,92 86,82 86.4,66 L86.4,54 Z M52,54 L52,66 C52,72 55,77 59.4,79 C54,79 48,74 47.6,66 L47.6,54 Z" fill="#7E2622"/>
+  <path d="M40,58 L40,66 C40,76 44,84 50,88" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <!-- steel poles -->
+  <path d="M36,44 L52,44 L52,54 L36,54 Z" fill="#98A3AE"/>
+  <path d="M46,44 L52,44 L52,54 L46,54 Z" fill="#66717E"/>
+  <path d="M76,44 L92,44 L92,54 L76,54 Z" fill="#98A3AE"/>
+  <path d="M86,44 L92,44 L92,54 L86,54 Z" fill="#66717E"/>
+  <path d="M38,46 L44,46 M78,46 L84,46" stroke="#D2D9DE" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M36,54 L52,54 M76,54 L92,54" stroke="#1E1813" stroke-width="2"/>
+</svg>

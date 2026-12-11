@@ -1,0 +1,149 @@
+{
+  "asset": "enemy_plague_alchemist",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "enemy_plague_alchemist__arm-back.png",
+      "pivotCanvas": [
+        148.0,
+        113.0
+      ],
+      "pivot": [
+        0.2692307692307692,
+        0.8125
+      ],
+      "size": [
+        52,
+        48
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "enemy_plague_alchemist__leg-back.png",
+      "pivotCanvas": [
+        138.0,
+        151.0
+      ],
+      "pivot": [
+        0.3617021276595745,
+        0.8333333333333334
+      ],
+      "size": [
+        47,
+        96
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "enemy_plague_alchemist__leg-front.png",
+      "pivotCanvas": [
+        120.0,
+        152.0
+      ],
+      "pivot": [
+        0.3617021276595745,
+        0.8229166666666666
+      ],
+      "size": [
+        47,
+        96
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "enemy_plague_alchemist__torso.png",
+      "pivotCanvas": [
+        128.0,
+        152.0
+      ],
+      "pivot": [
+        0.4675324675324675,
+        0.4144144144144144
+      ],
+      "size": [
+        77,
+        111
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "enemy_plague_alchemist__head.png",
+      "pivotCanvas": [
+        145.0,
+        110.0
+      ],
+      "pivot": [
+        0.525,
+        0.2592592592592593
+      ],
+      "size": [
+        80,
+        54
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "enemy_plague_alchemist__weapon.png",
+      "pivotCanvas": [
+        164.0,
+        149.6
+      ],
+      "pivot": [
+        0.5,
+        0.47042253521126765
+      ],
+      "size": [
+        34,
+        71
+      ],
+      "grip": [
+        164.0,
+        149.6
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "enemy_plague_alchemist__arm-front.png",
+      "pivotCanvas": [
+        128.0,
+        116.0
+      ],
+      "pivot": [
+        0.2647058823529412,
+        0.7230769230769231
+      ],
+      "size": [
+        68,
+        65
+      ],
+      "hand": [
+        164.0,
+        149.6
+      ]
+    }
+  ]
+}

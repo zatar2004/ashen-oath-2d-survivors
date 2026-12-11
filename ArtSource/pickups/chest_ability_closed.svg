@@ -1,0 +1,138 @@
+<!-- chest_ability_closed : ability (reliquary) chest, closed. A house-shaped reliquary on four brass feet:
+     gilded brass frame, violet cloth panels, a gabled lid covered in violet cloth with a scalloped fringe,
+     a brass ridge crest with a sun-disc finial. Three arched niches on the front carry sun_gold runes
+     (crescent-and-pellet, rayed lozenge, double chevron; abstract marks, no letters) with a soft sun_gold glow.
+     Three-quarter camera, oblique depth vector (12, -9): front lit, right side and gable in shadow.
+     Anchor (64, 112) = ground contact under the front feet; soft contact shadow under the footprint.
+     Outline: ink 3 px visible (stroke-width 6) as one silhouette layer under the fills; interior edges
+     1-1.5 px brass_700 / violet_800.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, violet_800 #2D1F3A,
+              violet_600 #4D3466, violet_400 #765693, violet_200 #A68BC0, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"
+     data-asset="chest_ability_closed" data-anchor="64 112">
+  <defs>
+    <radialGradient id="chest_ability_closed-shadow" gradientUnits="userSpaceOnUse" cx="68" cy="108" r="50"
+                    gradientTransform="translate(0 86.4) scale(1 0.2)">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.4"/><stop offset="0.7" stop-color="#1E1813" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chest_ability_closed-roof" gradientUnits="userSpaceOnUse" x1="0" y1="49" x2="0" y2="73">
+      <stop offset="0" stop-color="#765693"/><stop offset="1" stop-color="#4D3466"/>
+    </linearGradient>
+  </defs>
+
+  <!-- contact shadow -->
+  <ellipse cx="68" cy="108" rx="50" ry="10" fill="url(#chest_ability_closed-shadow)"/>
+
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round">
+    <path d="M21,74 L28,48.5 L100,48.5 L107,65 L104,66 L104,96 L92,107 L24,107 L24,74 Z"/>
+    <path d="M25,106 L33,106 L32,112 L26,112 Z"/>
+    <path d="M83,106 L91,106 L90,112 L84,112 Z"/>
+    <path d="M98,97 L104,93 L104,101 L100,103 Z"/>
+    <circle cx="64" cy="40" r="5"/>
+    <path d="M62.5,44 L65.5,44 L66,49 L62,49 Z"/>
+    <circle cx="28" cy="46.5" r="2.6"/><circle cx="100" cy="46.5" r="2.6"/>
+  </g>
+
+  <!-- ===== body: front ===== -->
+  <rect x="26" y="78" width="64" height="25" fill="#A57A33"/>
+  <rect x="26" y="78" width="64" height="2" fill="#D6AC5E"/>
+  <rect x="26" y="78" width="2" height="25" fill="#D6AC5E"/>
+  <!-- violet cloth panel -->
+  <rect x="30.5" y="82" width="55" height="18" fill="#2D1F3A"/>
+  <!-- three arched niches -->
+  <g fill="#4D3466" stroke="#6A4B20" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M32.5,99 L32.5,89 C32.5,86 35.5,84 39.5,83.2 C43.5,84 46.5,86 46.5,89 L46.5,99 Z"/>
+    <path d="M51,99 L51,89 C51,86 54,84 58,83.2 C62,84 65,86 65,89 L65,99 Z"/>
+    <path d="M69.5,99 L69.5,89 C69.5,86 72.5,84 76.5,83.2 C80.5,84 83.5,86 83.5,89 L83.5,99 Z"/>
+  </g>
+  <!-- recess shadow (upper-left inner wall) and lit lower-right lip -->
+  <g fill="#2D1F3A" opacity="0.7">
+    <path d="M33.1,98.4 L33.1,89 C33.1,86.4 35.8,84.6 39.5,83.8 C37,85.4 35.2,87 35.2,89.6 L35.2,98.4 Z"/>
+    <path d="M51.6,98.4 L51.6,89 C51.6,86.4 54.3,84.6 58,83.8 C55.5,85.4 53.7,87 53.7,89.6 L53.7,98.4 Z"/>
+    <path d="M70.1,98.4 L70.1,89 C70.1,86.4 72.8,84.6 76.5,83.8 C74,85.4 72.2,87 72.2,89.6 L72.2,98.4 Z"/>
+  </g>
+  <g fill="none" stroke="#765693" stroke-width="1" stroke-linecap="round">
+    <path d="M45.9,89.5 L45.9,98.4 L36,98.4"/><path d="M64.4,89.5 L64.4,98.4 L54.5,98.4"/><path d="M82.9,89.5 L82.9,98.4 L73,98.4"/>
+  </g>
+  <!-- rune glow -->
+  <g fill="none" stroke="#F4D57E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.3">
+    <path d="M41,87.5 C37,88 35.8,92 37.4,94.4 C38.8,96.4 41.6,96.6 43,95.4"/>
+    <path d="M58,86.2 L61.4,91.2 L58,96.2 L54.6,91.2 Z"/>
+    <path d="M72.8,95 L76.5,91.4 L80.2,95 M72.8,90.4 L76.5,86.8 L80.2,90.4"/>
+  </g>
+  <!-- runes (sun_gold) -->
+  <path d="M42.4,87.4 C38.2,87.4 36,90.6 36.6,93.2 C37.2,95.8 40,97.2 42.8,96 C40,95.6 38.6,93.8 38.8,91.6 C39,89.6 40.4,88.2 42.4,87.4 Z" fill="#F4D57E"/>
+  <circle cx="42.6" cy="91.8" r="1.2" fill="#F4D57E"/>
+  <path d="M58,86.2 L61.4,91.2 L58,96.2 L54.6,91.2 Z" fill="none" stroke="#F4D57E" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="58" cy="91.2" r="1.3" fill="#FFF6DE"/>
+  <path d="M72.8,95 L76.5,91.4 L80.2,95 M72.8,90.4 L76.5,86.8 L80.2,90.4" fill="none" stroke="#F4D57E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ===== body: right side (shadow) ===== -->
+  <path d="M90,78 L102,69 L102,94 L90,103 Z" fill="#6A4B20"/>
+  <path d="M92,81 L100,75 L100,91.5 L92,97.5 Z" fill="#2D1F3A"/>
+  <path d="M93.6,82.6 L98.4,79 L98.4,90 L93.6,93.6 Z" fill="#4D3466" opacity="0.8"/>
+
+  <!-- ===== base moulding and feet ===== -->
+  <path d="M24,102 L92,102 L92,107 L24,107 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M24.5,102.6 L91.5,102.6" stroke="#D6AC5E" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M92,102 L104,93 L104,98 L92,107 Z" fill="#6A4B20"/>
+  <g fill="#A57A33" stroke="#6A4B20" stroke-width="1" stroke-linejoin="round">
+    <path d="M25,106 L33,106 L32,112 L26,112 Z"/>
+    <path d="M83,106 L91,106 L90,112 L84,112 Z"/>
+    <path d="M98,97 L104,93 L104,101 L100,103 Z" fill="#6A4B20"/>
+  </g>
+  <path d="M26,107 L27,111" stroke="#D6AC5E" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M84,107 L85,111" stroke="#D6AC5E" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ===== lid rim (brass box under the roof) ===== -->
+  <path d="M24,73 L92,73 L92,79 L24,79 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M92,73 L104,64 L104,70 L92,79 Z" fill="#6A4B20"/>
+  <path d="M24,79.6 L92,79.6" stroke="#1E1813" stroke-width="1.6" opacity="0.45"/>
+
+  <!-- ===== gabled roof ===== -->
+  <!-- gable (right, shadow) -->
+  <path d="M94,73 L100,48.5 L106,64.5 Z" fill="#2D1F3A"/>
+  <path d="M95.6,70.4 L100,53 L104.2,64.6 Z" fill="#4D3466" opacity="0.6"/>
+  <circle cx="100" cy="62" r="2.2" fill="#F4D57E" stroke="#6A4B20" stroke-width="0.8"/>
+  <!-- front slope: violet cloth, lit from above-left -->
+  <path d="M22,73 L94,73 L100,48.5 L28,48.5 Z" fill="url(#chest_ability_closed-roof)"/>
+  <g fill="none" stroke="#2D1F3A" stroke-width="1.1" stroke-linecap="round" opacity="0.55">
+    <path d="M40,51 C39,58 38.4,65 38,72"/><path d="M58,51 C57.6,58 57.2,65 57,72"/><path d="M76,51 C76.2,58 76.6,65 77,72"/>
+  </g>
+  <g fill="none" stroke="#A68BC0" stroke-width="1" stroke-linecap="round" opacity="0.7">
+    <path d="M37.4,51.5 C36.6,57 36,63 35.6,69"/><path d="M55.6,51.5 C55.2,57 54.8,63 54.6,69"/>
+  </g>
+  <!-- sun_gold rune band along the slope -->
+  <g fill="#F4D57E">
+    <circle cx="44" cy="61" r="1.6"/><circle cx="64" cy="61" r="2.1"/><circle cx="84" cy="61" r="1.6"/>
+  </g>
+  <path d="M30,61 L42,61 M46,61 L62,61 M66,61 L82,61 M86,61 L95.5,61" stroke="#D6AC5E" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+  <!-- barge boards (brass edges of the slope) -->
+  <path d="M21.5,73.5 L28,48.5" stroke="#A57A33" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22.4,72 L28.2,49.6" stroke="#D6AC5E" stroke-width="1" stroke-linecap="round"/>
+  <path d="M94,73 L100,48.5" stroke="#6A4B20" stroke-width="3" stroke-linecap="round"/>
+  <!-- ridge crest -->
+  <path d="M27,46.8 L101,46.8 L101,50.2 L27,50.2 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M28,47.6 L100,47.6" stroke="#D6AC5E" stroke-width="1" stroke-linecap="round"/>
+  <!-- scalloped cloth fringe over the eave -->
+  <path d="M22,73 L94,73 L94,74.5 A3,3 0 0 1 88,74.5 A3,3 0 0 1 82,74.5 A3,3 0 0 1 76,74.5 A3,3 0 0 1 70,74.5 A3,3 0 0 1 64,74.5 A3,3 0 0 1 58,74.5 A3,3 0 0 1 52,74.5 A3,3 0 0 1 46,74.5 A3,3 0 0 1 40,74.5 A3,3 0 0 1 34,74.5 A3,3 0 0 1 28,74.5 A3,3 0 0 1 22,74.5 Z" fill="#4D3466" stroke="#2D1F3A" stroke-width="1" stroke-linejoin="round"/>
+  <g fill="#D6AC5E">
+    <circle cx="25" cy="77.2" r="0.9"/><circle cx="31" cy="77.2" r="0.9"/><circle cx="37" cy="77.2" r="0.9"/><circle cx="43" cy="77.2" r="0.9"/>
+    <circle cx="49" cy="77.2" r="0.9"/><circle cx="55" cy="77.2" r="0.9"/><circle cx="61" cy="77.2" r="0.9"/><circle cx="67" cy="77.2" r="0.9"/>
+    <circle cx="73" cy="77.2" r="0.9"/><circle cx="79" cy="77.2" r="0.9"/><circle cx="85" cy="77.2" r="0.9"/><circle cx="91" cy="77.2" r="0.9"/>
+  </g>
+
+  <!-- ===== finials ===== -->
+  <path d="M62.5,44 L65.5,44 L66,48 L62,48 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8"/>
+  <circle cx="64" cy="40" r="6.5" fill="#F4D57E" opacity="0.3"/>
+  <circle cx="64" cy="40" r="5" fill="#D6AC5E" stroke="#6A4B20" stroke-width="1"/>
+  <circle cx="64" cy="40" r="3" fill="#F4D57E"/>
+  <path d="M61.6,38.8 C62,37.6 63,37 64.2,36.9" fill="none" stroke="#FFF6DE" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="28" cy="46.5" r="2.6" fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.8"/>
+  <circle cx="100" cy="46.5" r="2.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8"/>
+
+  <!-- glint -->
+  <path d="M31,79.8 C31.3,81.8 31.8,82.3 33.8,82.7 C31.8,83.1 31.3,83.6 31,85.6 C30.7,83.6 30.2,83.1 28.2,82.7 C30.2,82.3 30.7,81.8 31,79.8 Z" fill="#FFF6DE"/>
+</svg>

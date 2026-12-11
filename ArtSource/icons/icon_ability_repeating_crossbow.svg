@@ -1,0 +1,56 @@
+<!-- icon_ability_repeating_crossbow : ability icon, Repeating Crossbow. A crossbow seen from above, aimed up to the
+     right: oak stock, steel prod, taut string, a brass-banded bolt magazine on the stock and a loaded bolt whose
+     sun-gold glint marks the point. Authored pointing +x and rotated -45 degrees about the centre.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840, earth_200 #8E7356, brass_700 #6A4B20,
+              brass_500 #A57A33, brass_300 #D6AC5E, parchment_300 #D8C7A1, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_repeating_crossbow">
+  <g transform="translate(64 64) rotate(-45) translate(2 0)">
+    <!-- ink silhouette -->
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-52,-7.5 C-46,-8.5 -38,-7 -30,-5 L30,-4 L34,0 L30,4 L-30,5 C-38,7 -46,8.5 -52,7.5 Z"/>
+      <path d="M22,0 C22,-18 16,-32 7,-44 L2.5,-40.5 C10,-29 14,-16 14,0 C14,16 10,29 2.5,40.5 L7,44 C16,32 22,18 22,0 Z"/>
+      <path d="M30,-2 L40,-2 L46,0 L40,2 L30,2 Z"/>
+      <path d="M-16,-9 L12,-9 L12,9 L-16,9 Z"/>
+    </g>
+    <!-- string -->
+    <path d="M5,-42 L-8,-5 M5,42 L-8,5" stroke="#1E1813" stroke-width="4" stroke-linecap="round"/>
+    <path d="M5,-42 L-8,-5 M5,42 L-8,5" stroke="#D8C7A1" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- stock -->
+    <path d="M-52,-7.5 C-46,-8.5 -38,-7 -30,-5 L30,-4 L34,0 L30,4 L-30,5 C-38,7 -46,8.5 -52,7.5 Z" fill="#725840"/>
+    <path d="M-52,-7.5 C-46,-8.5 -38,-7 -30,-5 L30,-4 L34,0 L-52,0 Z" fill="#8E7356"/>
+    <path d="M-50,4.6 C-44,5.6 -36,4.6 -30,3.4 L28,2.6" fill="none" stroke="#56412F" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M-48,-2.5 C-42,-3.4 -36,-3 -32,-2" fill="none" stroke="#56412F" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- prod -->
+    <path d="M22,0 C22,-18 16,-32 7,-44 L2.5,-40.5 C10,-29 14,-16 14,0 C14,16 10,29 2.5,40.5 L7,44 C16,32 22,18 22,0 Z" fill="#66717E"/>
+    <path d="M14,0 C14,-16 10,-29 2.5,-40.5 L7,-44 C16,-32 22,-18 22,0 Z" fill="#98A3AE"/>
+    <path d="M7.5,-40 C13,-31 16.5,-20 17.5,-6" fill="none" stroke="#D2D9DE" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M17.5,6 C16.5,20 13,31 7.5,40" fill="none" stroke="#3E4652" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M12,-5.5 L24,-5.5 L24,5.5 L12,5.5 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+
+    <!-- loaded bolt -->
+    <path d="M30,-2 L40,-2 L46,0 L40,2 L30,2 Z" fill="#66717E"/>
+    <path d="M30,-2 L40,-2 L46,0 L30,0 Z" fill="#D2D9DE"/>
+
+    <!-- magazine -->
+    <path d="M-16,-9 L12,-9 L12,9 L-16,9 Z" fill="#725840"/>
+    <path d="M-16,-9 L12,-9 L12,-1 L-16,-1 Z" fill="#8E7356"/>
+    <path d="M-16,5 L12,5 L12,9 L-16,9 Z" fill="#56412F"/>
+    <g fill="#A57A33" stroke="#6A4B20" stroke-width="1">
+      <path d="M-13,-9.6 L-9,-9.6 L-9,9.6 L-13,9.6 Z"/>
+      <path d="M5,-9.6 L9,-9.6 L9,9.6 L5,9.6 Z"/>
+    </g>
+    <path d="M-12.4,-8.6 L-10,-8.6 M5.6,-8.6 L8,-8.6" stroke="#D6AC5E" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- bolt tails in the magazine -->
+    <g fill="#F4D57E" stroke="#6A4B20" stroke-width="0.8">
+      <path d="M-6,-5 L2,-5 L2,-2.4 L-6,-2.4 Z"/><path d="M-6,-0.6 L2,-0.6 L2,2 L-6,2 Z"/>
+    </g>
+  </g>
+  <g transform="translate(98 32)">
+    <path d="M0,-9 C0.8,-2.8 2.2,-1.8 7.5,0 C2.2,1.8 0.8,2.8 0,9 C-0.8,2.8 -2.2,1.8 -7.5,0 C-2.2,-1.8 -0.8,-2.8 0,-9 Z" fill="#F4D57E" opacity="0.8"/>
+    <path d="M0,-5.6 C0.5,-1.8 1.4,-1.1 4.8,0 C1.4,1.1 0.5,1.8 0,5.6 C-0.5,1.8 -1.4,1.1 -4.8,0 C-1.4,-1.1 -0.5,-1.8 0,-5.6 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

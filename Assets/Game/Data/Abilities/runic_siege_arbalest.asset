@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cbe261b91827c649bc50d2ca860e24d, type: 3}
+  m_Name: runic_siege_arbalest
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.RunicSiegeArbalestDefinition
+  id: runic_siege_arbalest
+  nameKey: ability.runic_siege_arbalest.name
+  descriptionKey: ability.runic_siege_arbalest.desc
+  icon: {fileID: 21300000, guid: d7bd068d58a9a094fb73b0b72975a0c8, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 5
+  inStagePool: 0
+  activateSound: {fileID: 11400000, guid: 2cc9ba84d44859545ad84ab62f9a2f0f, type: 2}
+  impactSound: {fileID: 11400000, guid: a339f5db6da9e6440aa36f44cfc0e6a1, type: 2}
+  damage:
+    values:
+    - 20
+    - 40
+    - 80
+    - 160
+    - 320
+  cooldown:
+    values:
+    - 3
+    - 2.7
+    - 2.43
+    - 2.187
+    - 1.9683
+  bolts:
+    values: 0100000002000000030000000400000005000000i
+  fireRate:
+    values:
+    - 1
+    - 1.25
+    - 1.5625
+    - 1.953125
+    - 2.4414062
+  explosionRadius:
+    values:
+    - 1.245
+    - 1.4940001
+    - 1.7928001
+    - 2.15136
+    - 2.5816321
+  knockback:
+    values:
+    - 14
+  launchSpeed: 1.245
+  acceleration: 12.45
+  maxDistance: 12.45
+  targetRange: 12.45
+  explosionDuration: 0.5
+  hitRadius: 0.18
+  projectileSprite: {fileID: 21300000, guid: 3de007a8594c3a1418ac94dcefa0cc62, type: 3}
+  explosionSprite: {fileID: 0}
+  explosionTint: {r: 1, g: 0.78, b: 0.5, a: 1}
+  visualScale: 1.2
+  launchHeight: 0.65

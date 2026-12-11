@@ -1,0 +1,379 @@
+<!-- enemy_plague_alchemist : Plague Alchemist, throwing enemy (rig master, 256 canvas, faces screen-right).
+     Hunched plague brewer: wide-brimmed dark hat with leather band and brass buckle, beaked leather mask
+     with a stitched seam, brass rivets and round glass lenses glowing corruption green; hunched back
+     under a long oiled coat with a standing collar and ragged hem, a stained leather apron, a strap to a
+     satchel of green vials at the near hip, belt, black leather gloves, thin legs in tall pointed boots.
+     The near hand holds a round glass vessel of glowing corruption by the neck with green smoke curling
+     from its cork (part-weapon); the far hand reaches forward. Light from the upper left; far limbs one
+     ramp step darker; corruption_500 / corruption_300 accents only on glass, smoke and stains.
+     Proportion skeleton (~150 px tall incl. hat, hunched: head low and forward, hump on the back):
+       hat crown 77, brim 85-95 (front lower) | lenses 98 | beak tip 170 113 | mask chin 112
+       hump top 99 (x 116) | collar 100-112 | shoulders 110-112 | chest front x 157 at 119
+       belt 136-143 | hips / crotch 150-152 | coat hem 186-191 | knees 186 | boot cuffs 186-192 | soles 224
+     Joints: neck 145 110, near shoulder 128 116, far shoulder 148 113, near hip 120 152, far hip 138 151,
+     near hand / vessel grip 164 149.6. Ground anchor 128 224.
+     Construction: one ink underlay (stroke 6 = 3 px visible) per part layer, 1.5 px darker inner lines.
+     palette: ink #1E1813, shadow_deep #2B231D, stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F,
+              stone_300 #938B7E, earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840, earth_200 #8E7356,
+              grass_700 #3E4A2C, grass_500 #5B6A3A, parchment_500 #BFA77C, parchment_300 #D8C7A1,
+              parchment_100 #EEE4CC, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              brass_700 #6A4B20, brass_500 #A57A33, leather_600 #643F28, leather_400 #8E5E3B,
+              corruption_500 #7DAA4E, corruption_300 #B6D774 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="enemy_plague_alchemist" data-anchor="128 224" data-rig="humanoid">
+  <defs>
+    <linearGradient id="enemy_plague_alchemist-coat-grad" gradientUnits="userSpaceOnUse" x1="104" y1="100" x2="160" y2="186"><stop offset="0" stop-color="#4E4A45"/><stop offset="1" stop-color="#353230"/></linearGradient>
+    <clipPath id="enemy_plague_alchemist-k-arm-back-1"><path d="M141.6,111 C141,120 142,127.6 144,134 L155.4,133 C156.4,126 156.8,119 156,111 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-back-2"><path d="M145.6,135 C147.6,131 154.4,129.8 157.6,131.8 C161,134 164.6,135.4 168.4,136.4 L167,143.6 C161,143.2 155,141.6 150.2,139.6 C148,138.6 146.4,137 145.6,135 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-back-3"><path d="M164.6,135.2 C167.8,133.6 171.4,133.4 174,134.6 C176.6,135.6 178.4,137.6 178.2,139.8 C178,141 176.6,141.4 175.6,140.4 L174.6,139.2 C175.6,141 175.8,143.2 174.6,144.2 C173.4,145 172.2,144.2 172,142.8 C171.6,144.4 170.4,145.4 169,144.8 C167.6,144.2 167.6,142.6 167.8,141.6 C166.4,142.6 164.8,142.2 164.4,140.6 C164,138.8 163.8,136.6 164.6,135.2 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-back-1"><path d="M131.6,190 L144.2,190 C144.8,197 144.2,203 143,210 L133,210 C131.2,203 130.8,197 131.6,190 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-back-2"><path d="M132.6,207 L143,207 C147,209.4 151.4,211.6 156,213.4 C159.6,214.8 161.4,217.6 160.2,221.6 C159.8,222.8 158.6,223.6 157,223.6 L130.4,223.6 C129,222.4 128.6,218 129.2,214 C129.6,210.8 130.8,208.6 132.6,207 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-back-3"><path d="M130.6,185 C135,183.4 141,183.4 145.4,185 L145.6,192.4 C141,191 135.2,191 130.4,192.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-front-1"><path d="M112,148 C112,144 115.6,142.4 120,142.4 C125,142.4 128.4,144.4 128.4,148.6 C128.6,160 127.6,172 125.6,184 L114.4,185 C112.6,173 111.6,160 112,148 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-front-2"><path d="M113.6,190 L126.2,190 C126.8,197 126.2,203 125,210 L115,210 C113.2,203 112.8,197 113.6,190 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-front-3"><path d="M114.6,207 L125,207 C129,209.4 133.4,211.6 138,213.4 C141.6,214.8 143.4,217.6 142.2,221.6 C141.8,222.8 140.6,223.6 139,223.6 L112.4,223.6 C111,222.4 110.6,218 111.2,214 C111.6,210.8 112.8,208.6 114.6,207 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-leg-front-4"><path d="M112.6,185 C117,183.4 123,183.4 127.4,185 L127.6,192.4 C123,191 117.2,191 112.4,192.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-1"><path d="M101.4,134 C97.4,122 98.4,108 105,100.6 C110.4,94.8 120,93.2 128,95 C133,96.4 136,98 138.4,99.8 C141,100.6 146,105 150,109.6 C155,114 158.6,120 159.4,127 C160,133 158.6,138 156.6,143 C158.4,153 159,163 161,176 C161.8,181 161.6,185 160.4,188 L154.6,186 L150,190.6 L145,186.4 L139.6,191 L134.4,186.6 L129,190.8 L124,186.4 L118.6,190.4 L113.6,186 L108.4,189 L102.4,187 C101.8,176 102,164 102.4,152 C101.8,145 101.2,139 101.4,134 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-2"><path d="M138,111 C144,109 150,110 154,112.6 C157.4,120 158,129 156,139 C157.6,150 159.4,162 160.6,175 C153.4,178 145.4,178.6 138.6,177 C137,163 136.4,150 136.8,138 C135.8,128 136.2,118 138,111 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-3"><path d="M116,104 L122.4,101.6 C132,114 142,126 152,137.4 L149.4,142 C138.6,130 127.6,117.6 116,104 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-4"><path d="M105,135.4 C120,139.6 140,139.6 155.8,134.6 L156.6,141.4 C140,146.2 120,146.2 105.4,142.2 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-5"><path d="M128,133.6 L132,133.8 L132,144.4 C132,146.4 128,146.4 128,144.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-6"><path d="M134.4,133.6 L138.4,133.8 L138.4,144.4 C138.4,146.4 134.4,146.4 134.4,144.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-7"><path d="M101.6,145 C103,141.6 107,140.8 111,141.2 L123.4,142.6 C125.4,148 125.4,155 123,161.6 C117,163.4 110.4,163.2 104.4,161.4 C102,156.4 101,150 101.6,145 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-8"><path d="M105.2,135.6 L108.8,135.6 L109.0,142.6 L105.0,142.6 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-9"><path d="M109.6,133.8 L113.19999999999999,133.8 L113.39999999999999,142.4 L109.39999999999999,142.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-10"><path d="M114.2,135 L117.8,135 L118.0,142.4 L114.0,142.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-torso-11"><path d="M128,104.4 C134,100.4 144,101 151,105.8 L153,114 C145,117 135,116.4 127.4,113 C126.8,110.4 127,107 128,104.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-1"><path d="M132,106 C131,100 134,95 140,94 L157,94 C161,96 163,100 162.6,104 C167,106 172,110 175.6,115.6 C176,116.6 175.4,117.2 174.4,117 C169,115.6 163,114 159,112.4 C156,114 152,115.6 147,115.4 C141,115 136,112 132,106 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-2"><path d="M162.7,100.6 C162.7,102.3 161.8,103.6 160.6,103.6 C159.4,103.6 158.5,102.3 158.5,100.6 C158.5,98.9 159.4,97.6 160.6,97.6 C161.8,97.6 162.7,98.9 162.7,100.6 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-3"><path d="M157.0,101.2 C157.0,103.7 155.0,105.8 152.6,105.8 C150.2,105.8 148.2,103.7 148.2,101.2 C148.2,98.7 150.2,96.6 152.6,96.6 C155.0,96.6 157.0,98.7 157.0,101.2 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-4"><path d="M155.7,101.4 C155.7,103.1 154.4,104.5 152.8,104.5 C151.2,104.5 149.9,103.1 149.9,101.4 C149.9,99.7 151.2,98.3 152.8,98.3 C154.4,98.3 155.7,99.7 155.7,101.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-5"><path d="M111,94 C115,90.4 129,88.6 145,88.6 C157,88.6 167,90 172.6,93 C174.2,94.4 173.2,96 170.2,96.6 C157,98.4 133,98 115,97.4 C111.4,97 110,95.6 111,94 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-6"><path d="M128,90 C127.4,83 128.6,79.6 132,78.4 C138,77.4 148,77.6 154,78.8 C157,79.6 158,82.6 157.6,90.6 C148,92 137,92 128,90 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-head-7"><path d="M127.8,86.2 C137,88 148,88 157.8,86.4 L157.7,90.6 C148,92 137,92 128,90 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-weapon-1"><path d="M162,139.4 C159.6,136 159.2,132.6 161,129.6 C162.6,127 162.6,124.6 160.8,122 C164.8,123.6 166.6,127 165,130.4 C163.6,133.2 164,135.8 165.8,138.2 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-weapon-2"><path d="M166.6,137.4 C169,134.8 169.6,132 168.6,129 C167.8,126.4 168.4,124 170.6,122 C171.4,125 172.8,127 173.2,129.8 C173.6,133.4 171.2,136.2 168.2,138.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-weapon-3"><path d="M174.4,166.6 C174.4,172.1 169.7,176.6 164.0,176.6 C158.3,176.6 153.6,172.1 153.6,166.6 C153.6,161.1 158.3,156.6 164.0,156.6 C169.7,156.6 174.4,161.1 174.4,166.6 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-weapon-4"><path d="M161.6,142.4 L166.4,142.4 L166.8,157.6 L161.2,157.6 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-weapon-5"><path d="M161.4,137.4 L166.6,137.4 L166.2,142.8 L161.8,142.8 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-front-1"><path d="M120,116 C119,125 120,133 122.4,140 L134.4,138 C135,130 135.4,122 134.4,114 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-front-2"><path d="M122.6,140.6 C124.4,136 131,134 135.6,135.6 C142,139.4 149,142.4 159,144.4 L156,153 C147,151.4 136,148.6 127.4,145.6 C125,144.4 123.4,142.8 122.6,140.6 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-front-3"><path d="M158.6,144.4 C161.6,142.8 167,143.2 169.4,145.6 C171.4,148 171,152.4 168.6,154.2 C165.8,156 160.8,155.6 158.8,153.6 C156.8,151.6 156.6,146.6 158.6,144.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-front-4"><path d="M152,140.4 C155,138.6 158.8,139.2 160,142 L158.8,153.6 C156.2,154.8 153,154.2 151.4,152.4 C150.6,148.4 150.8,144.2 152,140.4 Z"/></clipPath>
+    <clipPath id="enemy_plague_alchemist-k-arm-front-5"><path d="M117.4,118 C116.4,110.4 121.4,105.6 128.4,105.2 C135.2,104.8 139.8,108.8 139.8,114.4 C139.8,117.8 138.4,120.4 136,122 C129.4,121.6 123,120.4 117.4,118 Z"/></clipPath>
+  </defs>
+  <!-- ground shadow placement reference (not exported as a part) -->
+  <g id="shadow"><ellipse cx="130" cy="224" rx="21" ry="6" fill="#1E1813" opacity="0.35"/></g>
+  <!-- FAR ARM: coat sleeve, black glove reaching forward (one step darker) -->
+  <g id="part-arm-back" data-pivot="148 113" data-parent="torso" data-z="5">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M141.6,111 C141,120 142,127.6 144,134 L155.4,133 C156.4,126 156.8,119 156,111 Z"/>
+    <path d="M145.6,135 C147.6,131 154.4,129.8 157.6,131.8 C161,134 164.6,135.4 168.4,136.4 L167,143.6 C161,143.2 155,141.6 150.2,139.6 C148,138.6 146.4,137 145.6,135 Z"/>
+    <path d="M164.6,135.2 C167.8,133.6 171.4,133.4 174,134.6 C176.6,135.6 178.4,137.6 178.2,139.8 C178,141 176.6,141.4 175.6,140.4 L174.6,139.2 C175.6,141 175.8,143.2 174.6,144.2 C173.4,145 172.2,144.2 172,142.8 C171.6,144.4 170.4,145.4 169,144.8 C167.6,144.2 167.6,142.6 167.8,141.6 C166.4,142.6 164.8,142.2 164.4,140.6 C164,138.8 163.8,136.6 164.6,135.2 Z"/>
+   </g>
+   <path d="M141.6,111 C141,120 142,127.6 144,134 L155.4,133 C156.4,126 156.8,119 156,111 Z" fill="#353230"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-back-1)">
+    <path d="M143.4,116 C143.2,122 143.8,127.6 145.2,132.6 L147,132.4 C145.8,127.4 145.4,122 145.6,116 Z" fill="#4E4A45"/>
+   </g>
+   <path d="M145.6,135 C147.6,131 154.4,129.8 157.6,131.8 C161,134 164.6,135.4 168.4,136.4 L167,143.6 C161,143.2 155,141.6 150.2,139.6 C148,138.6 146.4,137 145.6,135 Z" fill="#353230"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-back-2)">
+    <path d="M148.4,136.2 C153,138.6 158,140.2 163.6,141.2" fill="none" stroke="#4E4A45" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- open gloved hand -->
+   <path d="M164.6,135.2 C167.8,133.6 171.4,133.4 174,134.6 C176.6,135.6 178.4,137.6 178.2,139.8 C178,141 176.6,141.4 175.6,140.4 L174.6,139.2 C175.6,141 175.8,143.2 174.6,144.2 C173.4,145 172.2,144.2 172,142.8 C171.6,144.4 170.4,145.4 169,144.8 C167.6,144.2 167.6,142.6 167.8,141.6 C166.4,142.6 164.8,142.2 164.4,140.6 C164,138.8 163.8,136.6 164.6,135.2 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-back-3)">
+    <path d="M165.4,136.4 C167.6,135 170.4,134.6 172.8,135.2" fill="none" stroke="#643F28" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- FAR LEG: trousers (hidden by the coat), tall pointed boot (one step darker) -->
+  <g id="part-leg-back" data-pivot="138 151" data-parent="root" data-z="10">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M130,148 C130,144 133.6,142.4 138,142.4 C143,142.4 146.4,144.4 146.4,148.6 C146.6,160 145.6,172 143.6,184 L132.4,185 C130.6,173 129.6,160 130,148 Z"/>
+    <path d="M131.6,190 L144.2,190 C144.8,197 144.2,203 143,210 L133,210 C131.2,203 130.8,197 131.6,190 Z"/>
+    <path d="M132.6,207 L143,207 C147,209.4 151.4,211.6 156,213.4 C159.6,214.8 161.4,217.6 160.2,221.6 C159.8,222.8 158.6,223.6 157,223.6 L130.4,223.6 C129,222.4 128.6,218 129.2,214 C129.6,210.8 130.8,208.6 132.6,207 Z"/>
+    <path d="M130.6,185 C135,183.4 141,183.4 145.4,185 L145.6,192.4 C141,191 135.2,191 130.4,192.4 Z"/>
+   </g>
+   <path d="M130,148 C130,144 133.6,142.4 138,142.4 C143,142.4 146.4,144.4 146.4,148.6 C146.6,160 145.6,172 143.6,184 L132.4,185 C130.6,173 129.6,160 130,148 Z" fill="#2B231D"/>
+   <path d="M131.6,190 L144.2,190 C144.8,197 144.2,203 143,210 L133,210 C131.2,203 130.8,197 131.6,190 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-back-1)">
+    <path d="M139.6,189 C140.6,197 140.2,203 139,211 L147,211 L147,189 Z" fill="#3A2D22"/>
+   </g>
+   <path d="M132.6,207 L143,207 C147,209.4 151.4,211.6 156,213.4 C159.6,214.8 161.4,217.6 160.2,221.6 C159.8,222.8 158.6,223.6 157,223.6 L130.4,223.6 C129,222.4 128.6,218 129.2,214 C129.6,210.8 130.8,208.6 132.6,207 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-back-2)">
+    <path d="M124,220.8 L164,220.8 L164,227 L124,227 Z" fill="#2B231D"/>
+    <path d="M150,211 C155,213 159,215 160.4,218.6 L166,218 L166,209 Z" fill="#3A2D22"/>
+    <path d="M143.4,208.4 C145.4,211 146.2,214 145.8,217.4" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M130.6,185 C135,183.4 141,183.4 145.4,185 L145.6,192.4 C141,191 135.2,191 130.4,192.4 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-back-3)">
+    <path d="M131.4,186.4 C135.6,185.2 141,185.2 144.8,186.4" fill="none" stroke="#643F28" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- NEAR LEG: trousers (hidden by the coat), tall pointed boot with turned cuff -->
+  <g id="part-leg-front" data-pivot="120 152" data-parent="root" data-z="20">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M112,148 C112,144 115.6,142.4 120,142.4 C125,142.4 128.4,144.4 128.4,148.6 C128.6,160 127.6,172 125.6,184 L114.4,185 C112.6,173 111.6,160 112,148 Z"/>
+    <path d="M113.6,190 L126.2,190 C126.8,197 126.2,203 125,210 L115,210 C113.2,203 112.8,197 113.6,190 Z"/>
+    <path d="M114.6,207 L125,207 C129,209.4 133.4,211.6 138,213.4 C141.6,214.8 143.4,217.6 142.2,221.6 C141.8,222.8 140.6,223.6 139,223.6 L112.4,223.6 C111,222.4 110.6,218 111.2,214 C111.6,210.8 112.8,208.6 114.6,207 Z"/>
+    <path d="M112.6,185 C117,183.4 123,183.4 127.4,185 L127.6,192.4 C123,191 117.2,191 112.4,192.4 Z"/>
+   </g>
+   <path d="M112,148 C112,144 115.6,142.4 120,142.4 C125,142.4 128.4,144.4 128.4,148.6 C128.6,160 127.6,172 125.6,184 L114.4,185 C112.6,173 111.6,160 112,148 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-front-1)">
+    <path d="M123,142 C124,156 123.6,170 122,186 L132,186 L132,142 Z" fill="#2B231D"/>
+   </g>
+   <path d="M113.6,190 L126.2,190 C126.8,197 126.2,203 125,210 L115,210 C113.2,203 112.8,197 113.6,190 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-front-2)">
+    <path d="M121.6,189 C122.6,197 122.2,203 121,211 L129,211 L129,189 Z" fill="#3A2D22"/>
+    <path d="M115,193 C114.6,198 114.8,203 115.8,207.6 L117.6,207.6 C116.8,203 116.6,198 116.8,193 Z" fill="#8E5E3B"/>
+   </g>
+   <path d="M114.6,207 L125,207 C129,209.4 133.4,211.6 138,213.4 C141.6,214.8 143.4,217.6 142.2,221.6 C141.8,222.8 140.6,223.6 139,223.6 L112.4,223.6 C111,222.4 110.6,218 111.2,214 C111.6,210.8 112.8,208.6 114.6,207 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-front-3)">
+    <path d="M106,220.8 L146,220.8 L146,227 L106,227 Z" fill="#3A2D22"/>
+    <path d="M132,211 C137,213 141,215 142.4,218.6 L148,218 L148,209 Z" fill="#3A2D22"/>
+    <path d="M125.4,208.4 C127.4,211 128.2,214 127.8,217.4" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M126.6,209.6 C130.4,211 134.4,212.6 138.4,214.2" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M112.6,185 C117,183.4 123,183.4 127.4,185 L127.6,192.4 C123,191 117.2,191 112.4,192.4 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-leg-front-4)">
+    <path d="M122,183 L130,183 L130,194 L121.6,194 Z" fill="#643F28"/>
+    <path d="M113.4,186.4 C117.6,185.2 123,185.2 126.8,186.4" fill="none" stroke="#8E7356" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- TORSO: hunched long coat with ragged hem, stained apron, collar, satchel strap, belt, satchel of vials -->
+  <g id="part-torso" data-pivot="128 152" data-parent="root" data-z="30">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M101.4,134 C97.4,122 98.4,108 105,100.6 C110.4,94.8 120,93.2 128,95 C133,96.4 136,98 138.4,99.8 C141,100.6 146,105 150,109.6 C155,114 158.6,120 159.4,127 C160,133 158.6,138 156.6,143 C158.4,153 159,163 161,176 C161.8,181 161.6,185 160.4,188 L154.6,186 L150,190.6 L145,186.4 L139.6,191 L134.4,186.6 L129,190.8 L124,186.4 L118.6,190.4 L113.6,186 L108.4,189 L102.4,187 C101.8,176 102,164 102.4,152 C101.8,145 101.2,139 101.4,134 Z"/>
+    <path d="M138,111 C144,109 150,110 154,112.6 C157.4,120 158,129 156,139 C157.6,150 159.4,162 160.6,175 C153.4,178 145.4,178.6 138.6,177 C137,163 136.4,150 136.8,138 C135.8,128 136.2,118 138,111 Z"/>
+    <path d="M116,104 L122.4,101.6 C132,114 142,126 152,137.4 L149.4,142 C138.6,130 127.6,117.6 116,104 Z"/>
+    <path d="M105,135.4 C120,139.6 140,139.6 155.8,134.6 L156.6,141.4 C140,146.2 120,146.2 105.4,142.2 Z"/>
+    <path d="M128,133.6 L132,133.8 L132,144.4 C132,146.4 128,146.4 128,144.4 Z" stroke-width="4"/>
+    <path d="M134.4,133.6 L138.4,133.8 L138.4,144.4 C138.4,146.4 134.4,146.4 134.4,144.4 Z" stroke-width="4"/>
+    <path d="M101.6,145 C103,141.6 107,140.8 111,141.2 L123.4,142.6 C125.4,148 125.4,155 123,161.6 C117,163.4 110.4,163.2 104.4,161.4 C102,156.4 101,150 101.6,145 Z"/>
+    <path d="M105.2,135.6 L108.8,135.6 L109.0,142.6 L105.0,142.6 Z" stroke-width="4"/>
+    <path d="M109.6,133.8 L113.19999999999999,133.8 L113.39999999999999,142.4 L109.39999999999999,142.4 Z" stroke-width="4"/>
+    <path d="M114.2,135 L117.8,135 L118.0,142.4 L114.0,142.4 Z" stroke-width="4"/>
+    <path d="M128,104.4 C134,100.4 144,101 151,105.8 L153,114 C145,117 135,116.4 127.4,113 C126.8,110.4 127,107 128,104.4 Z"/>
+   </g>
+   <!-- hunched long coat -->
+   <path d="M101.4,134 C97.4,122 98.4,108 105,100.6 C110.4,94.8 120,93.2 128,95 C133,96.4 136,98 138.4,99.8 C141,100.6 146,105 150,109.6 C155,114 158.6,120 159.4,127 C160,133 158.6,138 156.6,143 C158.4,153 159,163 161,176 C161.8,181 161.6,185 160.4,188 L154.6,186 L150,190.6 L145,186.4 L139.6,191 L134.4,186.6 L129,190.8 L124,186.4 L118.6,190.4 L113.6,186 L108.4,189 L102.4,187 C101.8,176 102,164 102.4,152 C101.8,145 101.2,139 101.4,134 Z" fill="url(#enemy_plague_alchemist-coat-grad)" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-1)">
+    <path d="M152,110 C159.6,120 160,132 155.6,144 C157.6,156 159.4,170 159.6,192 L170,192 L170,110 Z" fill="#353230"/>
+    <path d="M100.8,114 C102.4,106 107,99.6 114.4,96.8 C109.4,101.6 105.8,108 104.4,116 C103.6,125 104,134 105.6,142 L103,142 C101,132 100,122 100.8,114 Z" fill="#6D675F"/>
+    <path d="M105.2,104 C108.2,100 112.8,97.2 117.8,96.2 C113.4,98.6 110,101.6 107.6,105.6 Z" fill="#938B7E"/>
+    <path d="M118,160 C121,158.4 124.4,159.6 124.4,162.6 C121.6,165 118.4,163.6 118,160 Z" fill="#3E4A2C" opacity="0.8"/>
+    <path d="M120,148 C119.6,160 120,172 121.4,186" fill="none" stroke="#353230" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M131,150 C131.2,162 131.6,174 132.4,187" fill="none" stroke="#353230" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106.4,150 C110,151.6 113,152 116,152" fill="none" stroke="#353230" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M104,106.4 C107.6,102.6 112,100.2 116.6,99.2" fill="none" stroke="#938B7E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+   </g>
+   <!-- stained leather apron -->
+   <path d="M138,111 C144,109 150,110 154,112.6 C157.4,120 158,129 156,139 C157.6,150 159.4,162 160.6,175 C153.4,178 145.4,178.6 138.6,177 C137,163 136.4,150 136.8,138 C135.8,128 136.2,118 138,111 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-2)">
+    <path d="M150.6,110 C155,121 154.4,133 152,143 C154,154 156,166 157,181 L166,181 L166,110 Z" fill="#643F28"/>
+    <path d="M140,150 C143,147 148,147.4 150,150.6 C151.6,154 149,157.6 145,157.6 C143,159.6 139.4,158.4 139.4,155.6 C138.4,154 138.6,151.6 140,150 Z" fill="#7DAA4E" opacity="0.55"/>
+    <path d="M144,160 C146,159.4 148,160.4 148,162.4 L147,168 C146,165.6 144.6,163.4 144,160 Z" fill="#7DAA4E" opacity="0.55"/>
+    <path d="M137.6,118 C139.6,117 141.6,117.8 141.8,119.8 C140.6,121 138.4,120.6 137.6,118 Z" fill="#3A2D22" opacity="0.6"/>
+    <path d="M139,114 C138.6,124 138.8,134 139.4,144 L141.2,144 C140.4,134 140.2,124 140.6,114 Z" fill="#8E7356"/>
+    <path d="M136.6,174 C143,175.6 150,175.4 158.4,172.6" fill="none" stroke="#643F28" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- satchel strap -->
+   <path d="M116,104 L122.4,101.6 C132,114 142,126 152,137.4 L149.4,142 C138.6,130 127.6,117.6 116,104 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-3)">
+    <path d="M119.4,103.6 C129.4,115.4 139,127 148.4,138" fill="none" stroke="#643F28" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- belt -->
+   <path d="M105,135.4 C120,139.6 140,139.6 155.8,134.6 L156.6,141.4 C140,146.2 120,146.2 105.4,142.2 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-4)">
+    <path d="M106,137.2 C121,141 139,141 155.4,136.6" fill="none" stroke="#643F28" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M128,133.6 L132,133.8 L132,144.4 C132,146.4 128,146.4 128,144.4 Z" fill="#98A3AE" stroke="#3E4652" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-5)">
+    <path d="M127,138.6 L133,138.8 L133,147 L127,147 Z" fill="#7DAA4E"/>
+    <path d="M127,138.6 L133,138.8 L133,140 L127,139.8 Z" fill="#B6D774"/>
+   </g>
+   <path d="M127.6,131.6 L132.4,131.6 L132.2,134.4 L127.8,134.4 Z" fill="#725840" stroke="#1E1813" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M134.4,133.6 L138.4,133.8 L138.4,144.4 C138.4,146.4 134.4,146.4 134.4,144.4 Z" fill="#98A3AE" stroke="#3E4652" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-6)">
+    <path d="M133.4,138.6 L139.4,138.8 L139.4,147 L133.4,147 Z" fill="#7DAA4E"/>
+    <path d="M133.4,138.6 L139.4,138.8 L139.4,140 L133.4,139.8 Z" fill="#B6D774"/>
+   </g>
+   <path d="M134.0,131.6 L138.8,131.6 L138.6,134.4 L134.20000000000002,134.4 Z" fill="#725840" stroke="#1E1813" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke"/>
+   <!-- satchel -->
+   <path d="M101.6,145 C103,141.6 107,140.8 111,141.2 L123.4,142.6 C125.4,148 125.4,155 123,161.6 C117,163.4 110.4,163.2 104.4,161.4 C102,156.4 101,150 101.6,145 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-7)">
+    <path d="M118,141 C120.6,148 120.4,156 118,164 L128,164 L128,141 Z" fill="#643F28"/>
+    <path d="M101,149.6 C108,151 116,151.6 124.4,151 L124.4,153 C116,153.6 108,153 101,151.6 Z" fill="#3A2D22"/>
+    <path d="M102.6,147 C103.4,144.4 106,143 109,142.8" fill="none" stroke="#8E7356" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M110.6,149.6 L114.6,149.8 L114.4,154.4 L110.4,154.2 Z" fill="#A57A33" stroke="#3A2D22" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M105.2,135.6 L108.8,135.6 L109.0,142.6 L105.0,142.6 Z" fill="#98A3AE" stroke="#3E4652" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-8)">
+    <path d="M104.2,138.6 L110.2,138.6 L110.2,143.6 L104.2,143.6 Z" fill="#7DAA4E"/>
+    <path d="M105.60000000000001,136.2 L106.4,136.2 L106.4,141.6 L105.60000000000001,141.6 Z" fill="#D2D9DE"/>
+   </g>
+   <path d="M104.8,133.2 L109.2,133.2 L109.0,136.0 L105.0,136.0 Z" fill="#725840" stroke="#1E1813" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M109.6,133.8 L113.19999999999999,133.8 L113.39999999999999,142.4 L109.39999999999999,142.4 Z" fill="#98A3AE" stroke="#3E4652" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-9)">
+    <path d="M108.6,136.8 L114.6,136.8 L114.6,143.4 L108.6,143.4 Z" fill="#7DAA4E"/>
+    <path d="M110.0,134.4 L110.8,134.4 L110.8,141.4 L110.0,141.4 Z" fill="#D2D9DE"/>
+   </g>
+   <path d="M109.19999999999999,131.4 L113.6,131.4 L113.39999999999999,134.20000000000002 L109.39999999999999,134.20000000000002 Z" fill="#725840" stroke="#1E1813" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M114.2,135 L117.8,135 L118.0,142.4 L114.0,142.4 Z" fill="#98A3AE" stroke="#3E4652" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-10)">
+    <path d="M113.2,138 L119.2,138 L119.2,143.4 L113.2,143.4 Z" fill="#7DAA4E"/>
+    <path d="M114.60000000000001,135.6 L115.4,135.6 L115.4,141.4 L114.60000000000001,141.4 Z" fill="#D2D9DE"/>
+   </g>
+   <path d="M113.8,132.6 L118.2,132.6 L118.0,135.4 L114.0,135.4 Z" fill="#725840" stroke="#1E1813" stroke-width="1.4" stroke-linejoin="round" paint-order="stroke"/>
+   <!-- standing collar -->
+   <path d="M128,104.4 C134,100.4 144,101 151,105.8 L153,114 C145,117 135,116.4 127.4,113 C126.8,110.4 127,107 128,104.4 Z" fill="#4E4A45" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-torso-11)">
+    <path d="M145,99 L158,99 L158,118 L144,118 C145.4,112 145.6,106 145,99 Z" fill="#353230"/>
+    <path d="M129.4,105.6 C135,103 142,102.6 148,104" fill="none" stroke="#6D675F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- HEAD: beaked leather mask with glowing lenses, wide-brimmed hat -->
+  <g id="part-head" data-pivot="145 110" data-parent="torso" data-z="40">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M132,106 C131,100 134,95 140,94 L157,94 C161,96 163,100 162.6,104 C167,106 172,110 175.6,115.6 C176,116.6 175.4,117.2 174.4,117 C169,115.6 163,114 159,112.4 C156,114 152,115.6 147,115.4 C141,115 136,112 132,106 Z"/>
+    <path d="M162.7,100.6 C162.7,102.3 161.8,103.6 160.6,103.6 C159.4,103.6 158.5,102.3 158.5,100.6 C158.5,98.9 159.4,97.6 160.6,97.6 C161.8,97.6 162.7,98.9 162.7,100.6 Z" stroke-width="4"/>
+    <path d="M157.0,101.2 C157.0,103.7 155.0,105.8 152.6,105.8 C150.2,105.8 148.2,103.7 148.2,101.2 C148.2,98.7 150.2,96.6 152.6,96.6 C155.0,96.6 157.0,98.7 157.0,101.2 Z" stroke-width="4.5"/>
+    <path d="M111,94 C115,90.4 129,88.6 145,88.6 C157,88.6 167,90 172.6,93 C174.2,94.4 173.2,96 170.2,96.6 C157,98.4 133,98 115,97.4 C111.4,97 110,95.6 111,94 Z"/>
+    <path d="M128,90 C127.4,83 128.6,79.6 132,78.4 C138,77.4 148,77.6 154,78.8 C157,79.6 158,82.6 157.6,90.6 C148,92 137,92 128,90 Z"/>
+    <path d="M127.8,86.2 C137,88 148,88 157.8,86.4 L157.7,90.6 C148,92 137,92 128,90 Z"/>
+   </g>
+   <!-- beaked mask -->
+   <path d="M132,106 C131,100 134,95 140,94 L157,94 C161,96 163,100 162.6,104 C167,106 172,110 175.6,115.6 C176,116.6 175.4,117.2 174.4,117 C169,115.6 163,114 159,112.4 C156,114 152,115.6 147,115.4 C141,115 136,112 132,106 Z" fill="#BFA77C" stroke="#725840" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-1)">
+    <path d="M159.6,109.4 C165,110.6 170,112.6 176,116 L176,120 L155,120 Z" fill="#8E7356"/>
+    <path d="M133,107 C139,111.6 147,113.6 157,112 L157,119 L131,119 Z" fill="#8E7356"/>
+    <path d="M162.4,104.6 C166.6,106.4 170.4,109.4 173.6,113.4 C169.4,110.8 165.4,108.6 161.4,107.4 Z" fill="#D8C7A1"/>
+    <path d="M134.4,102 C135,98.6 137.4,96.4 141,95.8 C138.6,97.6 137.4,99.6 137,102.4 Z" fill="#D8C7A1"/>
+    <path d="M162.4,106.4 C166.4,108.2 170.6,111.4 174.6,115.8" fill="none" stroke="#725840" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M163.6,104.8 L164.4,107 M166.6,106.2 L167.2,108.4 M169.4,108 L169.8,110.2 M172,110.2 L172.2,112.2" fill="none" stroke="#725840" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M135.8,107.6 C138,106.8 140.2,107 142.2,108" fill="none" stroke="#725840" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M162.7,100.6 C162.7,102.3 161.8,103.6 160.6,103.6 C159.4,103.6 158.5,102.3 158.5,100.6 C158.5,98.9 159.4,97.6 160.6,97.6 C161.8,97.6 162.7,98.9 162.7,100.6 Z" fill="#6A4B20" stroke="#3A2D22" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-2)">
+    <path d="M162.3,100.8 C162.3,102.0 161.7,103.0 161.0,103.0 C160.3,103.0 159.7,102.0 159.7,100.8 C159.7,99.6 160.3,98.6 161.0,98.6 C161.7,98.6 162.3,99.6 162.3,100.8 Z" fill="#7DAA4E"/>
+   </g>
+   <!-- near lens -->
+   <path d="M157.0,101.2 C157.0,103.7 155.0,105.8 152.6,105.8 C150.2,105.8 148.2,103.7 148.2,101.2 C148.2,98.7 150.2,96.6 152.6,96.6 C155.0,96.6 157.0,98.7 157.0,101.2 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1.2" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-3)">
+    <path d="M158.0,102.4 C158.0,104.9 156.0,107.0 153.6,107.0 C151.2,107.0 149.2,104.9 149.2,102.4 C149.2,99.9 151.2,97.8 153.6,97.8 C156.0,97.8 158.0,99.9 158.0,102.4 Z" fill="#6A4B20"/>
+   </g>
+   <path d="M155.7,101.4 C155.7,103.1 154.4,104.5 152.8,104.5 C151.2,104.5 149.9,103.1 149.9,101.4 C149.9,99.7 151.2,98.3 152.8,98.3 C154.4,98.3 155.7,99.7 155.7,101.4 Z" fill="#7DAA4E"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-4)">
+    <path d="M154.4,100.6 C154.4,101.9 153.4,102.9 152.2,102.9 C151.0,102.9 150.0,101.9 150.0,100.6 C150.0,99.3 151.0,98.3 152.2,98.3 C153.4,98.3 154.4,99.3 154.4,100.6 Z" fill="#B6D774"/>
+    <path d="M152.5,99.8 C152.5,100.3 152.1,100.7 151.6,100.7 C151.1,100.7 150.7,100.3 150.7,99.8 C150.7,99.3 151.1,98.9 151.6,98.9 C152.1,98.9 152.5,99.3 152.5,99.8 Z" fill="#EEE4CC"/>
+   </g>
+   <circle cx="158.6" cy="105.6" r="0.95" fill="#A57A33"/>
+   <circle cx="161.4" cy="107.6" r="0.95" fill="#A57A33"/>
+   <!-- hat brim -->
+   <path d="M111,94 C115,90.4 129,88.6 145,88.6 C157,88.6 167,90 172.6,93 C174.2,94.4 173.2,96 170.2,96.6 C157,98.4 133,98 115,97.4 C111.4,97 110,95.6 111,94 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-5)">
+    <path d="M109,95.4 C125,96.6 151,96.8 175,94.4 L175,100 L109,100 Z" fill="#2B231D"/>
+    <path d="M115,92.6 C125,90.4 137,89.6 147,89.6 C135,90.6 125,92 116.4,93.8 Z" fill="#56412F"/>
+   </g>
+   <!-- hat crown -->
+   <path d="M128,90 C127.4,83 128.6,79.6 132,78.4 C138,77.4 148,77.6 154,78.8 C157,79.6 158,82.6 157.6,90.6 C148,92 137,92 128,90 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-6)">
+    <path d="M150,79 C152.6,83 153.4,87 153,93 L161,93 L161,79 Z" fill="#2B231D"/>
+    <path d="M130.4,87 C130,83.6 131.2,81.8 133.8,81.2 C132.6,82.8 132.2,84.6 132.4,87 Z" fill="#56412F"/>
+   </g>
+   <!-- hat band -->
+   <path d="M127.8,86.2 C137,88 148,88 157.8,86.4 L157.7,90.6 C148,92 137,92 128,90 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-head-7)">
+    <path d="M128.6,87.2 C137,88.8 148,88.8 157.2,87.4" fill="none" stroke="#8E5E3B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M140.4,86.6 L145.6,86.8 L145.4,91.6 L140.2,91.4 Z M141.8,88 L141.7,90.2 L144.1,90.3 L144.2,88.1 Z" fill="#A57A33" stroke="#2B231D" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke"/>
+  </g>
+  <!-- SMOKING VESSEL: round glass flask of glowing corruption held by the neck, green smoke from the cork -->
+  <g id="part-weapon" data-pivot="164 149.6" data-parent="arm-front" data-z="45" data-grip="164 149.6">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M162,139.4 C159.6,136 159.2,132.6 161,129.6 C162.6,127 162.6,124.6 160.8,122 C164.8,123.6 166.6,127 165,130.4 C163.6,133.2 164,135.8 165.8,138.2 Z" stroke-width="3.5"/>
+    <path d="M166.6,137.4 C169,134.8 169.6,132 168.6,129 C167.8,126.4 168.4,124 170.6,122 C171.4,125 172.8,127 173.2,129.8 C173.6,133.4 171.2,136.2 168.2,138.4 Z" stroke-width="3.5"/>
+    <path d="M162.4,119.6 C162.4,120.8 161.3,121.8 160.0,121.8 C158.7,121.8 157.6,120.8 157.6,119.6 C157.6,118.4 158.7,117.4 160.0,117.4 C161.3,117.4 162.4,118.4 162.4,119.6 Z" stroke-width="3"/>
+    <path d="M173.7,122.0 C173.7,122.9 172.9,123.6 172.0,123.6 C171.1,123.6 170.3,122.9 170.3,122.0 C170.3,121.1 171.1,120.4 172.0,120.4 C172.9,120.4 173.7,121.1 173.7,122.0 Z" stroke-width="3"/>
+   </g>
+   <!-- smoke wisps -->
+   <path d="M162,139.4 C159.6,136 159.2,132.6 161,129.6 C162.6,127 162.6,124.6 160.8,122 C164.8,123.6 166.6,127 165,130.4 C163.6,133.2 164,135.8 165.8,138.2 Z" fill="#7DAA4E" opacity="0.85"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-weapon-1)">
+    <path d="M161.2,129.6 C162,127.6 162.2,125.6 161.6,123.6 C163.2,125.2 163.8,127.4 162.8,130 Z" fill="#B6D774"/>
+   </g>
+   <path d="M166.6,137.4 C169,134.8 169.6,132 168.6,129 C167.8,126.4 168.4,124 170.6,122 C171.4,125 172.8,127 173.2,129.8 C173.6,133.4 171.2,136.2 168.2,138.4 Z" fill="#7DAA4E" opacity="0.85"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-weapon-2)">
+    <path d="M169.6,129 C169,126.8 169.4,125 170.6,123.6 C171,125.4 171.6,127 171.6,129 Z" fill="#B6D774"/>
+   </g>
+   <path d="M162.4,119.6 C162.4,120.8 161.3,121.8 160.0,121.8 C158.7,121.8 157.6,120.8 157.6,119.6 C157.6,118.4 158.7,117.4 160.0,117.4 C161.3,117.4 162.4,118.4 162.4,119.6 Z" fill="#B6D774" opacity="0.75"/>
+   <path d="M173.7,122.0 C173.7,122.9 172.9,123.6 172.0,123.6 C171.1,123.6 170.3,122.9 170.3,122.0 C170.3,121.1 171.1,120.4 172.0,120.4 C172.9,120.4 173.7,121.1 173.7,122.0 Z" fill="#B6D774" opacity="0.75"/>
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M174.4,166.6 C174.4,172.1 169.7,176.6 164.0,176.6 C158.3,176.6 153.6,172.1 153.6,166.6 C153.6,161.1 158.3,156.6 164.0,156.6 C169.7,156.6 174.4,161.1 174.4,166.6 Z" stroke-width="5"/>
+    <path d="M161.6,142.4 L166.4,142.4 L166.8,157.6 L161.2,157.6 Z" stroke-width="5"/>
+    <path d="M160.4,142.6 L167.6,142.6 L167.6,145 L160.4,145 Z" stroke-width="4"/>
+    <path d="M161.4,137.4 L166.6,137.4 L166.2,142.8 L161.8,142.8 Z" stroke-width="4"/>
+   </g>
+   <!-- glass bulb -->
+   <path d="M174.4,166.6 C174.4,172.1 169.7,176.6 164.0,176.6 C158.3,176.6 153.6,172.1 153.6,166.6 C153.6,161.1 158.3,156.6 164.0,156.6 C169.7,156.6 174.4,161.1 174.4,166.6 Z" fill="#98A3AE"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-weapon-3)">
+    <path d="M152,164.4 C158,166.4 170,166.4 176,164 L176,178 L152,178 Z" fill="#7DAA4E"/>
+    <path d="M152,164.4 C158,166.4 170,166.4 176,164 L176,166 C170,168.2 158,168.2 152,166.2 Z" fill="#B6D774"/>
+    <path d="M168,158 C173,161 175,167 172.6,173 L178,176 L178,156 Z" fill="#5B6A3A" opacity="0.6"/>
+    <path d="M156.6,162.6 C157,159.6 159,157.6 162,157 C159.6,158.8 158.4,160.6 158.2,163.2 Z" fill="#D2D9DE"/>
+    <path d="M162.3,171.0 C162.3,171.7 161.7,172.3 161.0,172.3 C160.3,172.3 159.7,171.7 159.7,171.0 C159.7,170.3 160.3,169.7 161.0,169.7 C161.7,169.7 162.3,170.3 162.3,171.0 Z" fill="#B6D774"/>
+    <path d="M167.3,169.6 C167.3,170.1 166.9,170.5 166.4,170.5 C165.9,170.5 165.5,170.1 165.5,169.6 C165.5,169.1 165.9,168.7 166.4,168.7 C166.9,168.7 167.3,169.1 167.3,169.6 Z" fill="#B6D774"/>
+    <path d="M164.4,174.0 C164.4,174.4 164.0,174.8 163.6,174.8 C163.2,174.8 162.8,174.4 162.8,174.0 C162.8,173.6 163.2,173.2 163.6,173.2 C164.0,173.2 164.4,173.6 164.4,174.0 Z" fill="#B6D774"/>
+   </g>
+   <!-- neck -->
+   <path d="M161.6,142.4 L166.4,142.4 L166.8,157.6 L161.2,157.6 Z" fill="#98A3AE"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-weapon-4)">
+    <path d="M164.8,141 L168,141 L168,159 L164.8,159 Z" fill="#66717E"/>
+    <path d="M162.8,144 L162.6,156" fill="none" stroke="#D2D9DE" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M160.4,142.6 L167.6,142.6 L167.6,145 L160.4,145 Z" fill="#66717E"/>
+   <!-- cork -->
+   <path d="M161.4,137.4 L166.6,137.4 L166.2,142.8 L161.8,142.8 Z" fill="#725840"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-weapon-5)">
+    <path d="M164.6,136 L168,136 L168,144 L164.6,144 Z" fill="#56412F"/>
+   </g>
+  </g>
+  <!-- NEAR ARM: coat sleeve with turned-back cuff, black glove gripping the vessel neck, leather shoulder cape -->
+  <g id="part-arm-front" data-pivot="128 116" data-parent="torso" data-z="50" data-hand="164 149.6">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M120,116 C119,125 120,133 122.4,140 L134.4,138 C135,130 135.4,122 134.4,114 Z"/>
+    <path d="M122.6,140.6 C124.4,136 131,134 135.6,135.6 C142,139.4 149,142.4 159,144.4 L156,153 C147,151.4 136,148.6 127.4,145.6 C125,144.4 123.4,142.8 122.6,140.6 Z"/>
+    <path d="M158.6,144.4 C161.6,142.8 167,143.2 169.4,145.6 C171.4,148 171,152.4 168.6,154.2 C165.8,156 160.8,155.6 158.8,153.6 C156.8,151.6 156.6,146.6 158.6,144.4 Z"/>
+    <path d="M152,140.4 C155,138.6 158.8,139.2 160,142 L158.8,153.6 C156.2,154.8 153,154.2 151.4,152.4 C150.6,148.4 150.8,144.2 152,140.4 Z"/>
+    <path d="M117.4,118 C116.4,110.4 121.4,105.6 128.4,105.2 C135.2,104.8 139.8,108.8 139.8,114.4 C139.8,117.8 138.4,120.4 136,122 C129.4,121.6 123,120.4 117.4,118 Z"/>
+   </g>
+   <!-- sleeve -->
+   <path d="M120,116 C119,125 120,133 122.4,140 L134.4,138 C135,130 135.4,122 134.4,114 Z" fill="#4E4A45"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-front-1)">
+    <path d="M130,112 C131.6,122 131.6,131 130.6,141 L138,141 L138,112 Z" fill="#353230"/>
+    <path d="M121.4,120 C121.2,126 121.6,132 123,137 L124.8,137 C123.8,132 123.4,126 123.6,120 Z" fill="#6D675F"/>
+   </g>
+   <path d="M122.6,140.6 C124.4,136 131,134 135.6,135.6 C142,139.4 149,142.4 159,144.4 L156,153 C147,151.4 136,148.6 127.4,145.6 C125,144.4 123.4,142.8 122.6,140.6 Z" fill="#4E4A45"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-front-2)">
+    <path d="M124,144 C134,147.8 144,150.8 158,153 L158,156 L122,156 Z" fill="#353230"/>
+    <path d="M126.4,139.4 C134,140.8 142,143 152,145.4" fill="none" stroke="#6D675F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- black glove -->
+   <path d="M158.6,144.4 C161.6,142.8 167,143.2 169.4,145.6 C171.4,148 171,152.4 168.6,154.2 C165.8,156 160.8,155.6 158.8,153.6 C156.8,151.6 156.6,146.6 158.6,144.4 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-front-3)">
+    <path d="M171.6,148 C171.6,153 168.6,156.2 162.6,156.8 L172,159 Z" fill="#2B231D"/>
+    <path d="M166.4,144.2 C167,147.2 165.8,150.2 163.8,152.6" fill="none" stroke="#2B231D" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M159.2,146.6 C160.4,144.8 162.4,144 164.4,144" fill="none" stroke="#643F28" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- turned-back cuff -->
+   <path d="M152,140.4 C155,138.6 158.8,139.2 160,142 L158.8,153.6 C156.2,154.8 153,154.2 151.4,152.4 C150.6,148.4 150.8,144.2 152,140.4 Z" fill="#353230" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-front-4)">
+    <path d="M153.2,141.6 C154.8,140.6 156.6,140.6 158,141.6" fill="none" stroke="#4E4A45" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- shoulder cape -->
+   <path d="M117.4,118 C116.4,110.4 121.4,105.6 128.4,105.2 C135.2,104.8 139.8,108.8 139.8,114.4 C139.8,117.8 138.4,120.4 136,122 C129.4,121.6 123,120.4 117.4,118 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_plague_alchemist-k-arm-front-5)">
+    <path d="M140.4,112 C140.6,117 138.6,121 134.4,122.8 L144,124 Z" fill="#3A2D22"/>
+    <path d="M119.6,114 C119.8,110 122.8,107.4 127.4,107 C124,108.6 122,111 121.6,114.6 Z" fill="#8E5E3B"/>
+    <path d="M118.6,117.4 C124.6,119.4 130.6,120.6 137,121" fill="none" stroke="#3A2D22" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+</svg>

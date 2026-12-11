@@ -1,0 +1,45 @@
+<!-- icon_ability_returning_hatchet : ability icon, Returning Hatchet. A bearded hatchet (oak haft, steel head)
+     spinning inside two holy_white / sun-gold swooshes that circle it clockwise, each ending in a small chevron,
+     so the throw reads as coming back. Hatchet authored haft along +x, rotated -45 degrees about the centre.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840, earth_200 #8E7356, leather_600 #643F28,
+              leather_400 #8E5E3B, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_returning_hatchet">
+  <!-- return swooshes (clockwise) -->
+  <path d="M16.7,72.3 A48,48 0 0 1 55.7,16.7 A64,64 0 0 0 16.7,72.3 Z" fill="#F4D57E" opacity="0.55"/>
+  <path d="M18.6,68 A46,46 0 0 1 55.7,16.7 A58,58 0 0 0 18.6,68 Z" fill="#FFF6DE" opacity="0.9"/>
+  <path d="M50,10.6 L60,16.4 L51,23.4" fill="none" stroke="#FFF6DE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M111.3,55.7 A48,48 0 0 1 72.3,111.3 A64,64 0 0 0 111.3,55.7 Z" fill="#F4D57E" opacity="0.55"/>
+  <path d="M109.4,60 A46,46 0 0 1 72.3,111.3 A58,58 0 0 0 109.4,60 Z" fill="#FFF6DE" opacity="0.9"/>
+  <path d="M78,117.4 L68,111.6 L77,104.6" fill="none" stroke="#FFF6DE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(64 64) rotate(-45) translate(2 8)">
+    <!-- ink silhouette -->
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-48,-3.6 C-30,-4 0,-3.6 44,-3 L44,3 C0,3.6 -30,4 -48,3.6 C-50,2 -50,-2 -48,-3.6 Z"/>
+      <path d="M16,-5 C14,-12 10,-20 3,-28 C12,-37 31,-39 43,-29 C38,-20 36,-12 36,-5 L36,5 L16,5 Z"/>
+      <path d="M20,4 L34,4 L33,10 L21,10 Z"/>
+    </g>
+    <!-- haft -->
+    <path d="M-48,-3.6 C-30,-4 0,-3.6 44,-3 L44,3 C0,3.6 -30,4 -48,3.6 C-50,2 -50,-2 -48,-3.6 Z" fill="#725840"/>
+    <path d="M-48,-3.6 C-30,-4 0,-3.6 44,-3 L44,-0.4 L-49,-0.4 C-49.2,-1.6 -48.8,-2.8 -48,-3.6 Z" fill="#8E7356"/>
+    <path d="M-30,1.8 C-14,2 2,1.8 14,1.6" fill="none" stroke="#56412F" stroke-width="1" stroke-linecap="round"/>
+    <!-- grip wrap -->
+    <path d="M-46,-3.8 L-30,-4 L-30,4 L-46,3.8 Z" fill="#643F28"/>
+    <path d="M-46,-3.8 L-30,-4 L-30,-0.4 L-46,-0.4 Z" fill="#8E5E3B"/>
+    <path d="M-42,-3.8 L-40.4,3.8 M-37,-3.9 L-35.4,3.9" stroke="#3A2D22" stroke-width="1" stroke-linecap="round"/>
+    <!-- head -->
+    <path d="M16,-5 C14,-12 10,-20 3,-28 C12,-37 31,-39 43,-29 C38,-20 36,-12 36,-5 L36,5 L16,5 Z" fill="#98A3AE"/>
+    <path d="M28,-5 C28,-14 32,-24 43,-29 C38,-20 36,-12 36,-5 L36,5 L28,5 Z" fill="#66717E"/>
+    <path d="M6,-28.6 C14,-35 30,-36.4 40.4,-29.4" fill="none" stroke="#D2D9DE" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M14,-22 C12,-19 13.6,-12 17.4,-5" fill="none" stroke="#3E4652" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+    <path d="M20,4 L34,4 L33,10 L21,10 Z" fill="#66717E"/>
+    <path d="M20,4 L34,4 L33.6,6 L20.4,6 Z" fill="#98A3AE"/>
+    <circle cx="26" cy="-1" r="1.6" fill="#3E4652"/>
+  </g>
+  <g transform="translate(40 32)">
+    <path d="M0,-9 C0.8,-2.8 2.2,-1.8 7.5,0 C2.2,1.8 0.8,2.8 0,9 C-0.8,2.8 -2.2,1.8 -7.5,0 C-2.2,-1.8 -0.8,-2.8 0,-9 Z" fill="#F4D57E" opacity="0.8"/>
+    <path d="M0,-5.6 C0.5,-1.8 1.4,-1.1 4.8,0 C1.4,1.1 0.5,1.8 0,5.6 C-0.5,1.8 -1.4,1.1 -4.8,0 C-1.4,-1.1 -0.5,-1.8 0,-5.6 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

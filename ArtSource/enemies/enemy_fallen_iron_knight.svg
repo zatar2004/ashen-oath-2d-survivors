@@ -1,0 +1,417 @@
+<!-- enemy_fallen_iron_knight : Fallen Iron Knight, melee tier 3, heaviest regular enemy (rig master, 256 canvas, faces right).
+     A massive fallen knight in blackened, battered plate with rust: flat-topped great helm with a keeled
+     face plate, reinforcing cross and one dark eye slit leaking a faint corruption-green glow; standing
+     haute-piece and huge square three-lame pauldrons; dented breastplate and plackart; leather belt; torn
+     crimson cloth over three fauld lames; heavy cuisses, winged poleyns, greaves and sabatons. A notched
+     greatsword with a blackened cross guard and wheel pommel is held low in the near hand, tip near the
+     ground. Light from the upper left; far limbs one ramp step darker.
+     Proportion skeleton (~198 px tall, ~5.5 heads, shoulders much wider than the height suggests):
+       helm crown 30 | eye slit 45.5-48.5 | helm rim 64-67 | gorget 60-78 | haute-piece tops 64
+       pauldron tops 70, shoulder line 80-84 | chest widest 92 (w 63) | belt 125-136 (w 48)
+       hips / crotch 138-142 | faulds and cloth to 158-177 | knees 182 | ankles 213 | soles 224
+       pauldron span 84-173 (89 px)
+     Joints: neck 130 64, near shoulder 104 84, far shoulder 152 84, near hip 116 140, far hip 140 139,
+     near hand / sword grip 122 147.4. Ground anchor 128 224.
+     Construction: one ink underlay (stroke 6 = 3 px visible) per part layer, 1.5 px darker inner lines.
+     palette: ink #1E1813, shadow_deep #2B231D, earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840,
+              iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              leather_600 #643F28, leather_400 #8E5E3B, crimson_800 #4E1717, crimson_600 #7E2622,
+              crimson_400 #B03E33, corruption_500 #7DAA4E, corruption_300 #B6D774 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="enemy_fallen_iron_knight" data-anchor="128 224" data-rig="humanoid">
+  <defs>
+    <linearGradient id="enemy_fallen_iron_knight-plate-grad" gradientUnits="userSpaceOnUse" x1="104" y1="76" x2="158" y2="126"><stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/></linearGradient>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-back-1"><path d="M146,88 C146,98 147.6,108 150.6,116 L162.4,114.4 C162.6,106 162.4,97 161,88 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-back-2"><path d="M151.6,121.4 C154,117.6 161,117.2 164,119.6 C167.4,125.4 170.2,130.6 172.4,136 L164.4,140.4 C160.6,134.8 156,128.4 151.6,121.4 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-back-3"><path d="M149.6,113.4 C152.6,110 160.6,109.8 163.6,114 C165.2,117.8 163.4,122.4 159.4,123.4 C155,124.4 150.8,122.8 149.8,119 C149.4,117 149.2,115.2 149.6,113.4 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-back-4"><path d="M164,135.4 C167.4,133.8 172.6,134.2 175,136.8 C177,139.4 176.6,143.8 174,145.8 C171.2,147.6 166.4,147.2 164.4,145 C162.6,143 162.4,138 164,135.4 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-back-5"><path d="M140.4,89 C150,88 160,88.4 170.8,90 L169.6,97.6 C160,96.4 150.6,96.2 141.4,97.2 C140.6,94.6 140.3,91.8 140.4,89 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-back-6"><path d="M138,74 C148,71 160,70.6 168,72.6 C171.6,73.6 173,76.4 172.4,80 L170.6,92 C160,90.4 150,90 140.4,91 C138.4,85.6 137.6,79.6 138,74 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-back-1"><path d="M127,132 L153,132 C154,148 152.6,163 150,178 L133.5,179 C131,164 128.6,148 127,132 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-back-2"><path d="M133.5,186 L150,186 C151,195 150.2,204 149,213 L137,213 C134,204 132.4,195 133.5,186 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-back-3"><path d="M136,210 L149,210 C153,212 157,214.4 160,216.4 C163,217.8 164,220.6 163,223.6 L134.4,223.6 C132.8,222.6 132.6,218 133.4,214.6 C133.8,212.6 134.8,211 136,210 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-back-4"><path d="M132,177 C135,172.5 146,172 151,176 C153.4,180 152.8,187 148.4,190 C143.4,193 136,192 133,188 C131.4,184.6 131.2,180.6 132,177 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-front-1"><path d="M103,132 L129,132 C130,148 128.6,163 126,178 L109.5,179 C107,164 104.6,148 103,132 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-front-2"><path d="M109.5,186 L126,186 C127,195 126.2,204 125,213 L113,213 C110,204 108.4,195 109.5,186 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-front-3"><path d="M112,210 L125,210 C129,212 133,214.4 136,216.4 C139,217.8 140,220.6 139,223.6 L110.4,223.6 C108.8,222.6 108.6,218 109.4,214.6 C109.8,212.6 110.8,211 112,210 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-front-4"><path d="M111.6,209.4 C116,208.6 121,208.6 125.6,209.4 L126,213.6 C121,212.8 116,212.8 111.2,213.6 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-leg-front-5"><path d="M108,177 C111,172.5 122,172 127,176 C129.4,180 128.8,187 124.4,190 C119.4,193 112,192 109,188 C107.4,184.6 107.2,180.6 108,177 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-1"><path d="M104,147 C118,150 138,151 155.6,147 L157,157 C138,161.5 118,160.5 103,157 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-2"><path d="M105,139 C118,142 138,143 154.6,139 L156,149 C138,153 118,152 104,149 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-3"><path d="M105.6,131 C118,134 138,135 153.4,131 L155,141 C138,145 118,144 104.8,141 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-4"><path d="M125,131 C131,133 140,133 147,130.5 C148.5,142 150,155 151.5,168 L148,166 L146,174 L142,168 L139,177 L135.5,169 L132,175 L129.5,167 L126,171 C125,158 124.6,145 125,131 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-5"><path d="M104,78 C112,73.5 122,72.5 130,74 C138,75 145,74 151,73.5 C157,74.5 160,78 161,83 C163.5,92 163,102 159,112 C156,119 153.5,124 152,129 L107,129 C104,121 101,112 100,102 C99.4,93 100.6,84 104,78 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-6"><path d="M105,125 C118,128.5 138,129.5 154,125 L155,133 C138,137.5 118,136.5 104.5,133 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-torso-7"><path d="M113,61.6 C121,59.2 137,59.2 145,61.6 L148.5,76 C139,79.6 120,79.6 109.5,76 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-head-1"><path d="M115,41 C115,34.6 120,30.8 127,30.2 C135,29.6 142.6,30.6 147.4,33.4 C150.2,35 151.4,37.8 151.6,41 L152,45 C153.4,45.6 154.2,46.6 154.2,47.6 C154.2,48.8 153.4,49.6 152.2,50 L152.4,58 C152.4,60.6 151.2,62.6 148.8,63.8 C143,66.2 136,67 129,66.8 C123,66.6 118,65.6 114.8,64 C113.4,57 113.6,49 115,41 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-weapon-1"><path d="M14,-5 L39,-4.8 L41.4,-3 L43.8,-4.7 L70,-4.4 L72,-2.9 L74.2,-4.4 L96,-4.2 C102,-3.4 107,-1.8 112,0 C107,1.8 102,3.4 96,4.2 L58,4.6 L56,3.2 L54,4.7 L14,5 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-weapon-2"><path d="M-18,-2.8 C-8,-3 2,-3 11,-2.8 L11,2.8 C2,3 -8,3 -18,2.8 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-weapon-3"><path d="M10.4,-15 C10.2,-17.4 11.8,-18.6 13.6,-18.2 C15.2,-17.8 15.8,-16.4 15.2,-15 C14.6,-10 14.4,-5 14.4,0 C14.4,5 14.6,10 15.2,15 C15.8,16.4 15.2,17.8 13.6,18.2 C11.8,18.6 10.2,17.4 10.4,15 C10.8,10 11,5 11,0 C11,-5 10.8,-10 10.4,-15 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-weapon-4"><path d="M9.6,-4.6 L16.4,-4.8 L18.6,0 L16.4,4.8 L9.6,4.6 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-weapon-5"><path d="M-17.6,0.0 C-17.6,3.2 -19.6,5.8 -22.0,5.8 C-24.4,5.8 -26.4,3.2 -26.4,0.0 C-26.4,-3.2 -24.4,-5.8 -22.0,-5.8 C-19.6,-5.8 -17.6,-3.2 -17.6,0.0 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-1"><path d="M96,86 C95,97 96,108 98.5,117 L113,117 C114,108 115,97 114.4,86 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-2"><path d="M100,122 C101.4,118 108,115.8 113,117.4 C115.8,124.6 118.6,131 120.6,137.6 L111,142 C106.6,136 102.4,129 100,122 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-3"><path d="M98,114.5 C101,110.6 110.4,110.4 113.6,114.6 C115.6,118.6 113.6,123.6 109.4,124.8 C104.4,126 99.4,124 98.2,120 C97.6,118 97.6,116.2 98,114.5 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-4"><path d="M116,142 C119.4,140.2 125.2,140.6 127.8,143.2 C130,145.8 129.6,150.6 127,152.6 C124,154.6 118.6,154.2 116.4,152 C114.4,150 114.2,144.6 116,142 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-5"><path d="M107,138.6 L121,132.4 C122.4,135 123,137.8 122.4,140.4 L112,145 C109.6,143.4 108,141.2 107,138.6 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-6"><path d="M115.6,73 C116.4,67.6 119.6,64.4 124.4,64 C127.2,63.8 128.8,65.6 128.6,68.4 L127.8,76 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-7"><path d="M85.4,96.6 C98,93.8 111,93.6 124.6,95 L123.2,102.6 C111,101.4 99,101.8 87.2,104.4 C86,101.8 85.4,99.2 85.4,96.6 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-8"><path d="M84.4,90 C98,87 112,86.8 126.6,88.4 L125.4,96.6 C112,95.2 98.6,95.6 85.6,98.6 C84.6,95.8 84.2,93 84.4,90 Z"/></clipPath>
+    <clipPath id="enemy_fallen_iron_knight-k-arm-front-9"><path d="M86,74 C94,70.4 112,69.6 124,71.6 C127.6,72.4 129,75 128.4,78.6 L126.4,90 C112,88.6 98,89 84.6,92 C83.2,86 83.6,79.6 86,74 Z"/></clipPath>
+  </defs>
+  <!-- ground shadow placement reference (not exported as a part) -->
+  <g id="shadow"><ellipse cx="129" cy="224" rx="28" ry="8" fill="#1E1813" opacity="0.35"/></g>
+  <!-- FAR ARM: blackened plate, square pauldron (one step darker) -->
+  <g id="part-arm-back" data-pivot="152 84" data-parent="torso" data-z="5">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M146,88 C146,98 147.6,108 150.6,116 L162.4,114.4 C162.6,106 162.4,97 161,88 Z"/>
+    <path d="M151.6,121.4 C154,117.6 161,117.2 164,119.6 C167.4,125.4 170.2,130.6 172.4,136 L164.4,140.4 C160.6,134.8 156,128.4 151.6,121.4 Z"/>
+    <path d="M149.6,113.4 C152.6,110 160.6,109.8 163.6,114 C165.2,117.8 163.4,122.4 159.4,123.4 C155,124.4 150.8,122.8 149.8,119 C149.4,117 149.2,115.2 149.6,113.4 Z"/>
+    <path d="M164,135.4 C167.4,133.8 172.6,134.2 175,136.8 C177,139.4 176.6,143.8 174,145.8 C171.2,147.6 166.4,147.2 164.4,145 C162.6,143 162.4,138 164,135.4 Z"/>
+    <path d="M140.4,89 C150,88 160,88.4 170.8,90 L169.6,97.6 C160,96.4 150.6,96.2 141.4,97.2 C140.6,94.6 140.3,91.8 140.4,89 Z"/>
+    <path d="M138,74 C148,71 160,70.6 168,72.6 C171.6,73.6 173,76.4 172.4,80 L170.6,92 C160,90.4 150,90 140.4,91 C138.4,85.6 137.6,79.6 138,74 Z"/>
+   </g>
+   <path d="M146,88 C146,98 147.6,108 150.6,116 L162.4,114.4 C162.6,106 162.4,97 161,88 Z" fill="#262B33"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-back-1)">
+    <path d="M147.8,94 C148,102 149.2,109 151.4,115 L153.2,114.8 C151.2,109 150.2,102 150,94 Z" fill="#3E4652"/>
+   </g>
+   <path d="M151.6,121.4 C154,117.6 161,117.2 164,119.6 C167.4,125.4 170.2,130.6 172.4,136 L164.4,140.4 C160.6,134.8 156,128.4 151.6,121.4 Z" fill="#262B33"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-back-2)">
+    <path d="M154,122.8 C157.6,128.4 161,133.6 164.6,138.6" fill="none" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M149.6,113.4 C152.6,110 160.6,109.8 163.6,114 C165.2,117.8 163.4,122.4 159.4,123.4 C155,124.4 150.8,122.8 149.8,119 C149.4,117 149.2,115.2 149.6,113.4 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-back-3)">
+    <path d="M151.4,115 C153.2,112.6 156.6,112 159.6,112.6" fill="none" stroke="#3E4652" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M164,135.4 C167.4,133.8 172.6,134.2 175,136.8 C177,139.4 176.6,143.8 174,145.8 C171.2,147.6 166.4,147.2 164.4,145 C162.6,143 162.4,138 164,135.4 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-back-4)">
+    <path d="M165,137.8 C166.4,136.2 168.6,135.6 170.6,135.8" fill="none" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M140.4,89 C150,88 160,88.4 170.8,90 L169.6,97.6 C160,96.4 150.6,96.2 141.4,97.2 C140.6,94.6 140.3,91.8 140.4,89 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-back-5)">
+    <path d="M141.4,90.8 C150.6,89.8 160,90.2 169.8,91.8" fill="none" stroke="#3E4652" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M138,74 C148,71 160,70.6 168,72.6 C171.6,73.6 173,76.4 172.4,80 L170.6,92 C160,90.4 150,90 140.4,91 C138.4,85.6 137.6,79.6 138,74 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-back-6)">
+    <path d="M136,70 L174,70 L174,78.6 C164,76.6 150,76.6 138,79.6 Z" fill="#3E4652"/>
+    <path d="M173,78 L171,93 L178,93 L178,78 Z" fill="#2B231D"/>
+    <path d="M156,79 C158.4,78.4 160.6,79.6 160.4,81.8 C158.6,83 156.4,82.2 156,79 Z" fill="#3A2D22"/>
+   </g>
+   <circle cx="146" cy="87.6" r="1.1" fill="#3E4652"/>
+   <circle cx="162" cy="87.6" r="1.1" fill="#3E4652"/>
+  </g>
+  <!-- FAR LEG: cuisse, winged poleyn, greave, sabaton (one step darker) -->
+  <g id="part-leg-back" data-pivot="140 139" data-parent="root" data-z="10">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M127,132 L153,132 C154,148 152.6,163 150,178 L133.5,179 C131,164 128.6,148 127,132 Z"/>
+    <path d="M133.5,186 L150,186 C151,195 150.2,204 149,213 L137,213 C134,204 132.4,195 133.5,186 Z"/>
+    <path d="M136,210 L149,210 C153,212 157,214.4 160,216.4 C163,217.8 164,220.6 163,223.6 L134.4,223.6 C132.8,222.6 132.6,218 133.4,214.6 C133.8,212.6 134.8,211 136,210 Z"/>
+    <path d="M135.6,209.4 C140,208.6 145,208.6 149.6,209.4 L150,213.6 C145,212.8 140,212.8 135.2,213.6 Z"/>
+    <path d="M132,177 C135,172.5 146,172 151,176 C153.4,180 152.8,187 148.4,190 C143.4,193 136,192 133,188 C131.4,184.6 131.2,180.6 132,177 Z"/>
+   </g>
+   <path d="M127,132 L153,132 C154,148 152.6,163 150,178 L133.5,179 C131,164 128.6,148 127,132 Z" fill="#262B33"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-back-1)">
+    <path d="M129.6,136 C130.4,150 131.6,163 134,175 L136,175 C133.8,163 132.6,150 132,136 Z" fill="#3E4652"/>
+    <path d="M131.6,171.4 C137.6,172.6 143.6,172.6 150.2,171.4" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M133.5,186 L150,186 C151,195 150.2,204 149,213 L137,213 C134,204 132.4,195 133.5,186 Z" fill="#262B33"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-back-2)">
+    <path d="M135,191 C134.6,198 135.2,205 136.8,211 L138.6,211 C137.2,205 136.8,198 137.2,191 Z" fill="#3E4652"/>
+   </g>
+   <path d="M136,210 L149,210 C153,212 157,214.4 160,216.4 C163,217.8 164,220.6 163,223.6 L134.4,223.6 C132.8,222.6 132.6,218 133.4,214.6 C133.8,212.6 134.8,211 136,210 Z" fill="#262B33"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-back-3)">
+    <path d="M128,221 L168,221 L168,227 L128,227 Z" fill="#2B231D"/>
+    <path d="M149.4,211.6 C151.2,214.4 151.8,217.6 151.4,220.6" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M153.6,213.6 C155,216 155.4,218.6 155,221" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150,213 C153.2,214.4 156.4,216.2 159,218.2" fill="none" stroke="#3E4652" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M135.6,209.4 C140,208.6 145,208.6 149.6,209.4 L150,213.6 C145,212.8 140,212.8 135.2,213.6 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M132,177 C135,172.5 146,172 151,176 C153.4,180 152.8,187 148.4,190 C143.4,193 136,192 133,188 C131.4,184.6 131.2,180.6 132,177 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-back-4)">
+    <path d="M133.6,179.6 C135.4,175.6 140.4,174 145.4,174.4 C140.4,175.8 136.6,178.2 135.4,182 Z" fill="#3E4652"/>
+    <path d="M141,181 C143,180.4 145,181.4 144.8,183.4 C143.2,184.6 141.2,183.6 141,181 Z" fill="#3A2D22"/>
+   </g>
+  </g>
+  <!-- NEAR LEG: cuisse, winged poleyn, greave, sabaton -->
+  <g id="part-leg-front" data-pivot="116 140" data-parent="root" data-z="20">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M103,132 L129,132 C130,148 128.6,163 126,178 L109.5,179 C107,164 104.6,148 103,132 Z"/>
+    <path d="M109.5,186 L126,186 C127,195 126.2,204 125,213 L113,213 C110,204 108.4,195 109.5,186 Z"/>
+    <path d="M112,210 L125,210 C129,212 133,214.4 136,216.4 C139,217.8 140,220.6 139,223.6 L110.4,223.6 C108.8,222.6 108.6,218 109.4,214.6 C109.8,212.6 110.8,211 112,210 Z"/>
+    <path d="M111.6,209.4 C116,208.6 121,208.6 125.6,209.4 L126,213.6 C121,212.8 116,212.8 111.2,213.6 Z"/>
+    <path d="M108.6,178 C103,176.4 99.6,180.6 101,186 C103.6,186.6 106.4,186 108.8,185 Z"/>
+    <path d="M108,177 C111,172.5 122,172 127,176 C129.4,180 128.8,187 124.4,190 C119.4,193 112,192 109,188 C107.4,184.6 107.2,180.6 108,177 Z"/>
+   </g>
+   <path d="M103,132 L129,132 C130,148 128.6,163 126,178 L109.5,179 C107,164 104.6,148 103,132 Z" fill="#3E4652"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-front-1)">
+    <path d="M121,132 C122,148 121.4,163 119.6,180 L134,180 L134,132 Z" fill="#262B33"/>
+    <path d="M105.6,140 C106.2,152 107.6,163 109.6,173 L111.8,173 C109.8,163 108.6,152 108.2,140 Z" fill="#66717E"/>
+    <path d="M112,150 C114.4,149.2 116.8,150.4 116.6,153 C114.6,154.6 112.2,153.6 112,150 Z" fill="#56412F"/>
+    <path d="M107.6,171.4 C113.6,172.6 119.6,172.6 126.2,171.4" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106.6,160 C107.4,161.2 108.6,162 110,162.2" fill="none" stroke="#98A3AE" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M109.5,186 L126,186 C127,195 126.2,204 125,213 L113,213 C110,204 108.4,195 109.5,186 Z" fill="#3E4652"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-front-2)">
+    <path d="M120.6,185 C122,195 121.6,204 120,214 L130,214 L130,185 Z" fill="#262B33"/>
+    <path d="M111,191 C110.4,198 111,205 112.6,211 L114.6,211 C113.2,205 112.8,198 113.2,191 Z" fill="#66717E"/>
+   </g>
+   <path d="M112,210 L125,210 C129,212 133,214.4 136,216.4 C139,217.8 140,220.6 139,223.6 L110.4,223.6 C108.8,222.6 108.6,218 109.4,214.6 C109.8,212.6 110.8,211 112,210 Z" fill="#3E4652"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-front-3)">
+    <path d="M104,221 L144,221 L144,227 L104,227 Z" fill="#3A2D22"/>
+    <path d="M132,215.6 C135.6,217.6 138.4,219.4 138.2,221.2 L144,221.2 L144,212 Z" fill="#262B33"/>
+    <path d="M125.4,211.6 C127.2,214.4 127.8,217.6 127.4,220.6" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M129.6,213.6 C131,216 131.4,218.6 131,221" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M126,213 C129.2,214.4 132.4,216.2 135,218.2" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M111.6,209.4 C116,208.6 121,208.6 125.6,209.4 L126,213.6 C121,212.8 116,212.8 111.2,213.6 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-front-4)">
+    <path d="M112.4,210.4 C116.4,209.8 121,209.8 125,210.4" fill="none" stroke="#8E5E3B" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M108.6,178 C103,176.4 99.6,180.6 101,186 C103.6,186.6 106.4,186 108.8,185 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M108,177 C111,172.5 122,172 127,176 C129.4,180 128.8,187 124.4,190 C119.4,193 112,192 109,188 C107.4,184.6 107.2,180.6 108,177 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-leg-front-5)">
+    <path d="M109.6,179.6 C111.4,175.6 116.4,174 121.4,174.4 C116.4,175.8 112.6,178.2 111.4,182 Z" fill="#66717E"/>
+    <path d="M130,180 C129.4,186.4 126,191 119.4,192.4 L132,195 Z" fill="#262B33"/>
+    <path d="M112.6,177.8 C113.8,176.8 115.4,176.2 117,176.2" fill="none" stroke="#98A3AE" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <circle cx="118.6" cy="182.6" r="1.4" fill="#262B33"/>
+   <circle cx="118.2" cy="182.2" r="0.6" fill="#66717E"/>
+  </g>
+  <!-- TORSO: gorget, dented breastplate and plackart, belt, three fauld lames, torn crimson cloth -->
+  <g id="part-torso" data-pivot="128 140" data-parent="root" data-z="30">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M104,147 C118,150 138,151 155.6,147 L157,157 C138,161.5 118,160.5 103,157 Z"/>
+    <path d="M105,139 C118,142 138,143 154.6,139 L156,149 C138,153 118,152 104,149 Z"/>
+    <path d="M105.6,131 C118,134 138,135 153.4,131 L155,141 C138,145 118,144 104.8,141 Z"/>
+    <path d="M125,131 C131,133 140,133 147,130.5 C148.5,142 150,155 151.5,168 L148,166 L146,174 L142,168 L139,177 L135.5,169 L132,175 L129.5,167 L126,171 C125,158 124.6,145 125,131 Z"/>
+    <path d="M104,78 C112,73.5 122,72.5 130,74 C138,75 145,74 151,73.5 C157,74.5 160,78 161,83 C163.5,92 163,102 159,112 C156,119 153.5,124 152,129 L107,129 C104,121 101,112 100,102 C99.4,93 100.6,84 104,78 Z"/>
+    <path d="M105,125 C118,128.5 138,129.5 154,125 L155,133 C138,137.5 118,136.5 104.5,133 Z"/>
+    <path d="M113,61.6 C121,59.2 137,59.2 145,61.6 L148.5,76 C139,79.6 120,79.6 109.5,76 Z"/>
+   </g>
+   <!-- fauld lames (lowest first) -->
+   <path d="M104,147 C118,150 138,151 155.6,147 L157,157 C138,161.5 118,160.5 103,157 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-1)">
+    <path d="M103.4,149 C118,152 138,153 157.6,149" fill="none" stroke="#3E4652" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M105,139 C118,142 138,143 154.6,139 L156,149 C138,153 118,152 104,149 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-2)">
+    <path d="M146,138 L160,138 L160,152 L147,152 Z" fill="#262B33"/>
+    <path d="M104.4,141 C118,144 138,145 156.2,141" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M105.6,131 C118,134 138,135 153.4,131 L155,141 C138,145 118,144 104.8,141 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-3)">
+    <path d="M146,130 L160,130 L160,144 L147,144 Z" fill="#262B33"/>
+    <path d="M105.4,133 C118,136 138,137 154.2,133" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <circle cx="108.4" cy="137.4" r="1.1" fill="#262B33"/>
+   <circle cx="107.6" cy="145.4" r="1.1" fill="#262B33"/>
+   <circle cx="106.8" cy="153.4" r="1.1" fill="#262B33"/>
+   <!-- torn crimson cloth -->
+   <path d="M125,131 C131,133 140,133 147,130.5 C148.5,142 150,155 151.5,168 L148,166 L146,174 L142,168 L139,177 L135.5,169 L132,175 L129.5,167 L126,171 C125,158 124.6,145 125,131 Z" fill="#7E2622" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-4)">
+    <path d="M142,130 C144,142 145.4,154 146.4,170 L156,170 L156,130 Z" fill="#4E1717"/>
+    <path d="M126.4,135 C126.2,146 126.6,156 127.6,166 L129.6,166 C128.6,156 128.2,146 128.4,135 Z" fill="#B03E33"/>
+    <path d="M131,150 L134,149 L133,155 Z" fill="#4E1717"/>
+    <path d="M133.4,138 C133.2,148 133.4,158 134,168" fill="none" stroke="#4E1717" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M139.6,138 C140.2,148 140.8,158 141.2,168" fill="none" stroke="#4E1717" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- breastplate (keel shifted toward the facing side) -->
+   <path d="M104,78 C112,73.5 122,72.5 130,74 C138,75 145,74 151,73.5 C157,74.5 160,78 161,83 C163.5,92 163,102 159,112 C156,119 153.5,124 152,129 L107,129 C104,121 101,112 100,102 C99.4,93 100.6,84 104,78 Z" fill="url(#enemy_fallen_iron_knight-plate-grad)" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-5)">
+    <path d="M156,78 C161,90 160.6,104 155.6,115 C153,121 151,126 150.6,131 L170,131 L170,76 Z" fill="#262B33"/>
+    <path d="M103,80 C111,75.4 122,74.4 131,76 C122,81 115,90 111.6,104 L104,106 C102.6,96 102,88 103,80 Z" fill="#66717E"/>
+    <path d="M106,82 C111,79 117,77.6 122,77.4 C116.4,80 112.4,83.6 109.8,88 Z" fill="#98A3AE"/>
+    <path d="M126,74 C133,75.4 139,75 142,74.4 C143.4,88 142.6,102 138.4,116 C134,118 129,118 124,117 Z" fill="#66717E"/>
+    <path d="M138.6,76 C140.4,88 140,100 137,112 L138.8,112 C141.6,100 142,88 140.6,76 Z" fill="#98A3AE"/>
+    <path d="M120,94 C123,92.6 126.4,93.6 126.8,96.6 C127.2,99.6 123.8,101 121.4,100 C119.4,99.2 118.8,95.8 120,94 Z" fill="#262B33"/>
+    <path d="M112.4,103.6 C115.6,102.2 119.4,104 119.2,107.6 C116.6,110.2 112.6,108.4 112.4,103.6 Z" fill="#725840"/>
+    <path d="M114,104.8 C115.4,104.4 117,105.2 116.8,106.6 C115.6,107.4 114.2,106.8 114,104.8 Z" fill="#56412F"/>
+    <path d="M150,113 C152,112.4 154,113.4 153.8,115.2 C152.2,116.2 150.4,115.4 150,113 Z" fill="#56412F"/>
+    <path d="M148,96 C150.6,95.2 152.8,96.8 152.4,99.4 C150.6,100.6 148.4,99.6 148,96 Z" fill="#3A2D22"/>
+    <path d="M101,108 C116,113 140,113 160,106 L160,132 L101,132 Z" fill="#262B33" opacity="0.6"/>
+    <path d="M120.6,94.2 C122.6,93 125.2,93.2 126.6,95" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M102,108.4 C117,113.4 140,113.4 159.6,106.4" fill="none" stroke="#2B231D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M102.6,110 C117,114.8 139,114.8 159.4,108" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+    <path d="M128,82 L133,86 M131,100 L137.4,104" fill="none" stroke="#66717E" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M145,88 L147.6,92.4" fill="none" stroke="#262B33" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- belt -->
+   <path d="M105,125 C118,128.5 138,129.5 154,125 L155,133 C138,137.5 118,136.5 104.5,133 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-6)">
+    <path d="M106,127 C119,130.4 138,131.4 153.6,127" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M105.4,131.6 C118,135 138,136 154.6,131.6" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M137.4,126.4 L145.4,125.6 C146.4,125.6 147,126.2 147,127.2 L147.2,133.4 C147.2,134.4 146.6,135 145.6,135 L138,135.6 C137,135.6 136.4,135 136.4,134 L136.4,127.4 C136.4,126.8 136.8,126.4 137.4,126.4 Z M138.8,128.4 L138.8,133.4 L144.8,133 L144.8,128 Z" fill="#3E4652" stroke="#2B231D" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M137.6,133.6 L137.6,127.8 C137.6,127.4 137.9,127.2 138.4,127.2 L144.6,126.8" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   <!-- gorget -->
+   <path d="M113,61.6 C121,59.2 137,59.2 145,61.6 L148.5,76 C139,79.6 120,79.6 109.5,76 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-torso-7)">
+    <path d="M138,58 L152,58 L152,82 L136.6,82 C138,74 138.6,66 138,58 Z" fill="#262B33"/>
+    <path d="M111.6,67.4 C121,69.8 136,69.8 146.2,67.4" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M110.4,72 C120,74.6 136,74.6 147.4,72" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112.6,69.2 C117,70.4 122,71 127,71.2" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- HEAD: flat-topped great helm, keeled face plate, reinforcing cross, glowing eye slit -->
+  <g id="part-head" data-pivot="130 64" data-parent="torso" data-z="40">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M115,41 C115,34.6 120,30.8 127,30.2 C135,29.6 142.6,30.6 147.4,33.4 C150.2,35 151.4,37.8 151.6,41 L152,45 C153.4,45.6 154.2,46.6 154.2,47.6 C154.2,48.8 153.4,49.6 152.2,50 L152.4,58 C152.4,60.6 151.2,62.6 148.8,63.8 C143,66.2 136,67 129,66.8 C123,66.6 118,65.6 114.8,64 C113.4,57 113.6,49 115,41 Z"/>
+   </g>
+   <!-- helm shell -->
+   <path d="M115,41 C115,34.6 120,30.8 127,30.2 C135,29.6 142.6,30.6 147.4,33.4 C150.2,35 151.4,37.8 151.6,41 L152,45 C153.4,45.6 154.2,46.6 154.2,47.6 C154.2,48.8 153.4,49.6 152.2,50 L152.4,58 C152.4,60.6 151.2,62.6 148.8,63.8 C143,66.2 136,67 129,66.8 C123,66.6 118,65.6 114.8,64 C113.4,57 113.6,49 115,41 Z" fill="#3E4652" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-head-1)">
+    <path d="M145.6,31 C146.6,40 146.6,52 145.8,68 L158,68 L158,30 Z" fill="#262B33"/>
+    <path d="M124.6,36 C131,35.2 137,35.2 142.6,35.6 C143.2,44 143.2,52 142.6,60.6 C136,61.4 130,61.2 124.6,60.4 C124,52 124,44 124.6,36 Z" fill="#66717E" opacity="0.55"/>
+    <path d="M110,58 C120,60.4 134,61 146,59.6 L146,70 L110,70 Z" fill="#262B33"/>
+    <path d="M113,40.4 C116,33 124,30 133,30 C141,30 148,31.8 152,36.4 C142,34.6 127,34.8 113.6,41.6 Z" fill="#66717E"/>
+    <path d="M117.2,42 C117.2,37 120.4,33.4 126,32.6 C122.4,35 120.4,38.4 119.8,43 Z" fill="#66717E"/>
+    <path d="M119.4,36 C120,35 120.8,34.4 121.8,34 C121.2,34.8 120.6,35.6 120.2,36.4 Z" fill="#98A3AE"/>
+    <path d="M128.6,31.6 C131,33.6 132,36.4 131.4,39 C130.2,36.8 128.8,35.2 126.8,34.2 Z" fill="#262B33"/>
+    <path d="M119.6,51.6 C122.6,50.2 126,52 125.8,55.4 C123.4,57.6 119.8,56 119.6,51.6 Z" fill="#725840"/>
+    <path d="M121,52.6 C122.4,52.2 123.8,53 123.6,54.4 C122.4,55.2 121.2,54.6 121,52.6 Z" fill="#56412F"/>
+    <path d="M136,58 C137.6,57.6 139,58.4 138.8,60 C137.4,60.8 136.2,60 136,58 Z" fill="#3A2D22"/>
+    <path d="M124.2,32.6 C123.4,43 123.4,54 124.4,65.6" fill="none" stroke="#262B33" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M142.2,31.4 C143,42 143,53 142.4,66" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116,40.4 C126,38.6 140,38.4 151.4,40.6" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116.2,42 C126,40.2 139,40 151.4,42.2" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+    <path d="M115.2,60.6 C125,62.6 138,62.8 150.6,60.6" fill="none" stroke="#262B33" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M142.6,50 L146.4,50 L146.4,64.4 C145.2,65 143.8,65 142.6,64.4 Z" fill="#262B33" stroke="#2B231D" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M143.6,51 L143.6,63.6" fill="none" stroke="#66717E" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M125.4,45.6 C134,45 144,45 152.6,45.6 L152.8,49.4 C144,49 134,49.2 126,49.8 C125.2,48.6 125,46.8 125.4,45.6 Z" fill="#7DAA4E" opacity="0.35"/>
+   <path d="M126.4,46.2 C134.4,45.8 143.6,45.8 152,46.2 L152.2,48.8 C143.6,48.5 134.6,48.7 127,49.1 C126.3,48.2 126.1,47 126.4,46.2 Z" fill="#1E1813"/>
+   <path d="M128.6,47.6 C135,47.3 142,47.3 150.6,47.5" fill="none" stroke="#B6D774" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+   <circle cx="147.6" cy="47.5" r="1" fill="#B6D774"/>
+   <circle cx="147.8" cy="54.6" r="0.9" fill="#1E1813"/>
+   <circle cx="150.2" cy="55.2" r="0.9" fill="#1E1813"/>
+   <circle cx="147.8" cy="57.8" r="0.9" fill="#1E1813"/>
+   <circle cx="150.2" cy="58.4" r="0.9" fill="#1E1813"/>
+   <circle cx="119.6" cy="46.6" r="1.5" fill="#262B33"/>
+   <circle cx="119.2" cy="46.2" r="0.6" fill="#66717E"/>
+   <circle cx="144.5" cy="43.2" r="1" fill="#262B33"/>
+  </g>
+  <!-- GREATSWORD: drawn along +x from the grip, rotated 38 deg forward-down (held low, tip near the ground) -->
+  <g id="part-weapon" data-pivot="122 147.4" data-parent="arm-front" data-z="45" data-grip="122 147.4">
+   <g transform="translate(122 147.4) rotate(38)">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+     <path d="M14,-5 L39,-4.8 L41.4,-3 L43.8,-4.7 L70,-4.4 L72,-2.9 L74.2,-4.4 L96,-4.2 C102,-3.4 107,-1.8 112,0 C107,1.8 102,3.4 96,4.2 L58,4.6 L56,3.2 L54,4.7 L14,5 Z" stroke-width="5"/>
+     <path d="M-18,-2.8 C-8,-3 2,-3 11,-2.8 L11,2.8 C2,3 -8,3 -18,2.8 Z" stroke-width="5"/>
+     <path d="M10.4,-15 C10.2,-17.4 11.8,-18.6 13.6,-18.2 C15.2,-17.8 15.8,-16.4 15.2,-15 C14.6,-10 14.4,-5 14.4,0 C14.4,5 14.6,10 15.2,15 C15.8,16.4 15.2,17.8 13.6,18.2 C11.8,18.6 10.2,17.4 10.4,15 C10.8,10 11,5 11,0 C11,-5 10.8,-10 10.4,-15 Z" stroke-width="5"/>
+     <path d="M9.6,-4.6 L16.4,-4.8 L18.6,0 L16.4,4.8 L9.6,4.6 Z" stroke-width="5"/>
+     <path d="M-17.6,0.0 C-17.6,3.2 -19.6,5.8 -22.0,5.8 C-24.4,5.8 -26.4,3.2 -26.4,0.0 C-26.4,-3.2 -24.4,-5.8 -22.0,-5.8 C-19.6,-5.8 -17.6,-3.2 -17.6,0.0 Z" stroke-width="5"/>
+    </g>
+    <!-- notched blade -->
+    <path d="M14,-5 L39,-4.8 L41.4,-3 L43.8,-4.7 L70,-4.4 L72,-2.9 L74.2,-4.4 L96,-4.2 C102,-3.4 107,-1.8 112,0 C107,1.8 102,3.4 96,4.2 L58,4.6 L56,3.2 L54,4.7 L14,5 Z" fill="#66717E"/>
+    <g clip-path="url(#enemy_fallen_iron_knight-k-weapon-1)">
+     <path d="M10,0 L114,0 L114,8 L10,8 Z" fill="#3E4652"/>
+     <path d="M20,-3.4 L94,-3.1 C99,-2.6 103,-1.6 106,-0.6 L20,-1.6 Z" fill="#98A3AE"/>
+     <path d="M60,-1 C62,-1.6 64.4,-1.2 64.6,0.4 C63.4,1.6 61,1.4 60,-1 Z" fill="#56412F"/>
+     <path d="M30,1.4 C31.6,1 33.4,1.6 33.2,2.8 C32,3.6 30.4,3 30,1.4 Z" fill="#3A2D22"/>
+     <path d="M18,0 L86,0" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M24,-3.2 L60,-3.1" fill="none" stroke="#D2D9DE" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- two-hand grip -->
+    <path d="M-18,-2.8 C-8,-3 2,-3 11,-2.8 L11,2.8 C2,3 -8,3 -18,2.8 Z" fill="#643F28"/>
+    <g clip-path="url(#enemy_fallen_iron_knight-k-weapon-2)">
+     <path d="M-20,1 L12,1 L12,4 L-20,4 Z" fill="#3A2D22"/>
+     <path d="M-14,-2.8 L-15.6,2.8 M-10,-2.8 L-11.6,2.8 M-6,-2.8 L-7.6,2.8 M-2,-2.8 L-3.6,2.8 M2,-2.8 L0.4,2.8 M6,-2.8 L4.4,2.8" fill="none" stroke="#8E5E3B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- cross guard -->
+    <path d="M10.4,-15 C10.2,-17.4 11.8,-18.6 13.6,-18.2 C15.2,-17.8 15.8,-16.4 15.2,-15 C14.6,-10 14.4,-5 14.4,0 C14.4,5 14.6,10 15.2,15 C15.8,16.4 15.2,17.8 13.6,18.2 C11.8,18.6 10.2,17.4 10.4,15 C10.8,10 11,5 11,0 C11,-5 10.8,-10 10.4,-15 Z" fill="#3E4652"/>
+    <g clip-path="url(#enemy_fallen_iron_knight-k-weapon-3)">
+     <path d="M12.8,-19 L17,-19 L17,19 L12.8,19 Z" fill="#262B33"/>
+     <path d="M11.8,-15.4 C12.2,-10 12.4,-5 12.4,-1" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M9.6,-4.6 L16.4,-4.8 L18.6,0 L16.4,4.8 L9.6,4.6 Z" fill="#3E4652"/>
+    <g clip-path="url(#enemy_fallen_iron_knight-k-weapon-4)">
+     <path d="M10.6,-3.6 L15.8,-3.8" fill="none" stroke="#66717E" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- wheel pommel -->
+    <path d="M-17.6,0.0 C-17.6,3.2 -19.6,5.8 -22.0,5.8 C-24.4,5.8 -26.4,3.2 -26.4,0.0 C-26.4,-3.2 -24.4,-5.8 -22.0,-5.8 C-19.6,-5.8 -17.6,-3.2 -17.6,0.0 Z" fill="#3E4652"/>
+    <g clip-path="url(#enemy_fallen_iron_knight-k-weapon-5)">
+     <path d="M-16.2,1.6 C-16.2,4.8 -18.2,7.4 -20.6,7.4 C-23.0,7.4 -25.0,4.8 -25.0,1.6 C-25.0,-1.6 -23.0,-4.2 -20.6,-4.2 C-18.2,-4.2 -16.2,-1.6 -16.2,1.6 Z" fill="#262B33"/>
+     <path d="M-25,-1 C-25,-3.6 -23.6,-5 -21.6,-5 C-23,-3.8 -23.6,-2.6 -23.6,-0.6 Z" fill="#66717E"/>
+    </g>
+    <circle cx="-22" cy="0" r="1.3" fill="#56412F"/>
+   </g>
+  </g>
+  <!-- NEAR ARM: rerebrace, winged couter, vambrace, gauntlet, haute-piece and square three-lame pauldron -->
+  <g id="part-arm-front" data-pivot="104 84" data-parent="torso" data-z="50" data-hand="122 147.4">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M96,86 C95,97 96,108 98.5,117 L113,117 C114,108 115,97 114.4,86 Z"/>
+    <path d="M100,122 C101.4,118 108,115.8 113,117.4 C115.8,124.6 118.6,131 120.6,137.6 L111,142 C106.6,136 102.4,129 100,122 Z"/>
+    <path d="M98.8,115 C93.4,113.4 90,117.6 91.6,122.8 C94.2,123.4 96.8,122.8 99,121.8 Z"/>
+    <path d="M98,114.5 C101,110.6 110.4,110.4 113.6,114.6 C115.6,118.6 113.6,123.6 109.4,124.8 C104.4,126 99.4,124 98.2,120 C97.6,118 97.6,116.2 98,114.5 Z"/>
+    <path d="M116,142 C119.4,140.2 125.2,140.6 127.8,143.2 C130,145.8 129.6,150.6 127,152.6 C124,154.6 118.6,154.2 116.4,152 C114.4,150 114.2,144.6 116,142 Z"/>
+    <path d="M107,138.6 L121,132.4 C122.4,135 123,137.8 122.4,140.4 L112,145 C109.6,143.4 108,141.2 107,138.6 Z"/>
+    <path d="M115.6,73 C116.4,67.6 119.6,64.4 124.4,64 C127.2,63.8 128.8,65.6 128.6,68.4 L127.8,76 Z"/>
+    <path d="M85.4,96.6 C98,93.8 111,93.6 124.6,95 L123.2,102.6 C111,101.4 99,101.8 87.2,104.4 C86,101.8 85.4,99.2 85.4,96.6 Z"/>
+    <path d="M84.4,90 C98,87 112,86.8 126.6,88.4 L125.4,96.6 C112,95.2 98.6,95.6 85.6,98.6 C84.6,95.8 84.2,93 84.4,90 Z"/>
+    <path d="M86,74 C94,70.4 112,69.6 124,71.6 C127.6,72.4 129,75 128.4,78.6 L126.4,90 C112,88.6 98,89 84.6,92 C83.2,86 83.6,79.6 86,74 Z"/>
+   </g>
+   <path d="M96,86 C95,97 96,108 98.5,117 L113,117 C114,108 115,97 114.4,86 Z" fill="#3E4652"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-1)">
+    <path d="M109,84 C110.6,96 110.4,107 109,119 L118,119 L118,84 Z" fill="#262B33"/>
+    <path d="M97.6,92 C97.2,100 97.6,107 99,113 L101,113 C99.8,107 99.6,100 99.8,92 Z" fill="#66717E"/>
+   </g>
+   <path d="M100,122 C101.4,118 108,115.8 113,117.4 C115.8,124.6 118.6,131 120.6,137.6 L111,142 C106.6,136 102.4,129 100,122 Z" fill="#3E4652"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-2)">
+    <path d="M111.6,116 C114.4,124 117,131 119,139 L126,139 L126,116 Z" fill="#262B33"/>
+    <path d="M102.2,123.6 C104.4,129 107.2,134 110.4,138.6" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M98.8,115 C93.4,113.4 90,117.6 91.6,122.8 C94.2,123.4 96.8,122.8 99,121.8 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M98,114.5 C101,110.6 110.4,110.4 113.6,114.6 C115.6,118.6 113.6,123.6 109.4,124.8 C104.4,126 99.4,124 98.2,120 C97.6,118 97.6,116.2 98,114.5 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-3)">
+    <path d="M115.6,116 C115,121.6 112,125 107,126 L118,129 Z" fill="#262B33"/>
+    <path d="M99.6,116 C101.4,113 105,112 108.6,112.6" fill="none" stroke="#66717E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <circle cx="105.6" cy="118.6" r="1.3" fill="#262B33"/>
+   <!-- gauntlet -->
+   <path d="M116,142 C119.4,140.2 125.2,140.6 127.8,143.2 C130,145.8 129.6,150.6 127,152.6 C124,154.6 118.6,154.2 116.4,152 C114.4,150 114.2,144.6 116,142 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-4)">
+    <path d="M130.4,146 C130.4,151 127.4,154.6 121,155 L131,157 Z" fill="#262B33"/>
+    <path d="M124.4,141.6 C125,145 123.6,148.4 121.4,151" fill="none" stroke="#262B33" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M127.4,143.6 C127.6,146.6 126.4,149.4 124.4,151.6" fill="none" stroke="#262B33" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116.6,144.4 C117.8,142.6 120,141.8 122.2,141.8" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M107,138.6 L121,132.4 C122.4,135 123,137.8 122.4,140.4 L112,145 C109.6,143.4 108,141.2 107,138.6 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-5)">
+    <path d="M108.2,138.8 L120.4,133.4" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112.4,143.6 L121.8,139.4" fill="none" stroke="#262B33" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- haute-piece -->
+   <path d="M115.6,73 C116.4,67.6 119.6,64.4 124.4,64 C127.2,63.8 128.8,65.6 128.6,68.4 L127.8,76 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-6)">
+    <path d="M118.2,70 C119,67.6 121,66 123.6,65.6" fill="none" stroke="#3E4652" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- pauldron lames -->
+   <path d="M85.4,96.6 C98,93.8 111,93.6 124.6,95 L123.2,102.6 C111,101.4 99,101.8 87.2,104.4 C86,101.8 85.4,99.2 85.4,96.6 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-7)">
+    <path d="M86.4,98.4 C98,95.8 111,95.6 123.8,97" fill="none" stroke="#3E4652" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M84.4,90 C98,87 112,86.8 126.6,88.4 L125.4,96.6 C112,95.2 98.6,95.6 85.6,98.6 C84.6,95.8 84.2,93 84.4,90 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-8)">
+    <path d="M118,86 L130,86 L130,100 L117.4,100 Z" fill="#262B33"/>
+    <path d="M85.4,91.8 C98,89 112,88.8 125.8,90.4" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- pauldron cap -->
+   <path d="M86,74 C94,70.4 112,69.6 124,71.6 C127.6,72.4 129,75 128.4,78.6 L126.4,90 C112,88.6 98,89 84.6,92 C83.2,86 83.6,79.6 86,74 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_fallen_iron_knight-k-arm-front-9)">
+    <path d="M82,66 L132,66 L132,77.6 C116,75.8 98,76.2 84,79.4 Z" fill="#66717E"/>
+    <path d="M86.6,74 C95,71.4 110,70.8 122,72.4 L122,73.6 C110,72.4 96,73 87.4,75.6 Z" fill="#98A3AE"/>
+    <path d="M89,77.4 C89.6,77 90.4,76.8 91.2,76.6 L90.4,78.2 Z" fill="#98A3AE"/>
+    <path d="M129,76 L126.6,92 L134,92 L134,76 Z" fill="#262B33"/>
+    <path d="M83,86 C96,83 112,82.6 128,84.2 L128,94 L83,94 Z" fill="#262B33" opacity="0.55"/>
+    <path d="M100.4,79 C103.6,77.6 107.6,79.2 107.6,82.4 C105,85 101,83.4 100.4,79 Z" fill="#725840"/>
+    <path d="M102,80 C103.4,79.6 105,80.4 105,81.8 C103.8,82.6 102.4,82 102,80 Z" fill="#56412F"/>
+    <path d="M90,94 C92,93.4 94,94.4 94,96 C92.4,97 90.6,96.4 90,94 Z" fill="#725840"/>
+    <path d="M114,80.6 C115.6,80.2 117,81 116.8,82.6 C115.4,83.4 114.2,82.6 114,80.6 Z" fill="#3A2D22"/>
+    <path d="M95.6,80 L99,84.4" fill="none" stroke="#262B33" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M85,78.8 C98,76 114,75.6 128.6,77.6" fill="none" stroke="#98A3AE" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+   </g>
+   <circle cx="89" cy="88.4" r="1.1" fill="#262B33"/>
+   <circle cx="98" cy="87.4" r="1.1" fill="#262B33"/>
+   <circle cx="108" cy="87" r="1.1" fill="#262B33"/>
+   <circle cx="118" cy="87.4" r="1.1" fill="#262B33"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d071de3c60935e74d9f419e356dec730, type: 3}
+  m_Name: ability_chest
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.ChestDefinition
+  id: ability_chest
+  nameKey: chest.ability_chest.name
+  kind: 1
+  closedSprite: {fileID: 21300000, guid: bcd31e33fd01f3e4d9202f152d21d4c3, type: 3}
+  openSprite: {fileID: 21300000, guid: 945e25985c6c6e34e988a67bae402050, type: 3}
+  loot:
+    entries:
+    - type: 2
+      value: 50
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 50
+    - type: 3
+      value: 0
+      consumable: {fileID: 11400000, guid: 10f6519a562e812439b01c68f6385688, type: 2}
+      chest: {fileID: 0}
+      weight: 30
+    - type: 1
+      value: 50
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 20
+    rolls: 2
+  abilityChoices: 3
+  interactRadius: 1
+  openSound: {fileID: 11400000, guid: 6e4bbfe819aa3ea4eac88ebcf079a5fd, type: 2}

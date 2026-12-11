@@ -1,0 +1,56 @@
+<!-- icon_ability_steel_plating : ability icon (passive), Steel Plating. Three overlapping arched steel lames, riveted
+     at the ends with brass, stacked like the plates of a spaulder (each upper lame laps over the one below).
+     Passive motif: soft sun_gold halo disc and faint halo ring behind the object.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE,
+              steel_100 #D2D9DE, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, sun_gold #F4D57E,
+              holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_steel_plating">
+  <defs>
+    <radialGradient id="icon_ability_steel_plating-halo" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="50">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.32"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="icon_ability_steel_plating-steel" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="90" y2="100">
+      <stop offset="0" stop-color="#98A3AE"/><stop offset="1" stop-color="#66717E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_ability_steel_plating-halo)"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#F4D57E" stroke-width="1.4" opacity="0.3"/>
+
+  <!-- bottom lame -->
+  <g transform="translate(0 40)">
+    <path d="M22,40 C42,28 86,28 106,40 L102,62 C84,52 44,52 26,62 Z" fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M22,40 C42,28 86,28 106,40 L102,62 C84,52 44,52 26,62 Z" fill="url(#icon_ability_steel_plating-steel)"/>
+    <path d="M26,57.6 C44,48 84,48 102.4,57.6 L102,62 C84,52 44,52 26,62 Z" fill="#3E4652"/>
+    <path d="M25,40.4 C44,30 84,30 103,40.4" fill="none" stroke="#D2D9DE" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="31" cy="48" r="2.6" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+    <circle cx="97" cy="48" r="2.6" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+  </g>
+  <!-- middle lame -->
+  <g transform="translate(0 20)">
+    <path d="M20,38 C40,25 88,25 108,38 L103,62 C84,51 44,51 25,62 Z" fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M20,38 C40,25 88,25 108,38 L103,62 C84,51 44,51 25,62 Z" fill="url(#icon_ability_steel_plating-steel)"/>
+    <path d="M25,57.6 C44,47 84,47 103.6,57.6 L103,62 C84,51 44,51 25,62 Z" fill="#3E4652"/>
+    <path d="M23.4,38.4 C42,27 86,27 104.6,38.4" fill="none" stroke="#D2D9DE" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="30" cy="47" r="2.6" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+    <circle cx="98" cy="47" r="2.6" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+  </g>
+  <!-- top lame -->
+  <g>
+    <path d="M18,38 C38,22 90,22 110,38 L104,64 C84,52 44,52 24,64 Z" fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M18,38 C38,22 90,22 110,38 L104,64 C84,52 44,52 24,64 Z" fill="url(#icon_ability_steel_plating-steel)"/>
+    <path d="M24,59.6 C44,48 84,48 104.6,59.6 L104,64 C84,52 44,52 24,64 Z" fill="#3E4652"/>
+    <path d="M21.6,38.4 C40,24.4 88,24.4 106.4,38.4" fill="none" stroke="#D2D9DE" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- central ridge -->
+    <path d="M64,26 L64,52" stroke="#D2D9DE" stroke-width="2" stroke-linecap="round"/>
+    <path d="M66,27 L66,52" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="29" cy="47" r="2.8" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+    <circle cx="99" cy="47" r="2.8" fill="#A57A33" stroke="#6A4B20" stroke-width="1"/>
+    <circle cx="28.2" cy="46.2" r="0.9" fill="#D6AC5E"/>
+    <circle cx="98.2" cy="46.2" r="0.9" fill="#D6AC5E"/>
+  </g>
+  <!-- glint -->
+  <g transform="translate(44 31)">
+    <path d="M0,-8 C0.7,-2.4 2,-1.6 7,0 C2,1.6 0.7,2.4 0,8 C-0.7,2.4 -2,1.6 -7,0 C-2,-1.6 -0.7,-2.4 0,-8 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

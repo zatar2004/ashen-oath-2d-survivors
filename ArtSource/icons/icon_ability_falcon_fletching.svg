@@ -1,0 +1,64 @@
+<!-- icon_ability_falcon_fletching : ability icon (passive), Falcon Fletching. A large barred falcon flight feather lying
+     from lower right to upper left, crossed by a sun-gold-fletched arrow flying up to the right with a short speed
+     streak. Feather and arrow are each authored along +x and rotated into place.
+     Passive motif: soft sun_gold halo disc and faint halo ring behind the object.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, leather_600 #643F28, leather_400 #8E5E3B, earth_800 #3A2D22, earth_400 #725840,
+              earth_200 #8E7356, parchment_300 #D8C7A1, parchment_100 #EEE4CC, iron_700 #3E4652, steel_500 #66717E,
+              steel_300 #98A3AE, steel_100 #D2D9DE, ember_300 #F6B85A, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_falcon_fletching">
+  <defs>
+    <radialGradient id="icon_ability_falcon_fletching-halo" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="50">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.32"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="icon_ability_falcon_fletching-vane">
+      <path d="M-42,0 C-28,-16 0,-20 30,-14 C40,-11.6 48,-7 55,-1 C47,4 38,8 27,10.6 L22,6.4 L18,11.8 C-4,14.6 -26,12 -42,0 Z"/>
+    </clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_ability_falcon_fletching-halo)"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#F4D57E" stroke-width="1.4" opacity="0.3"/>
+
+  <!-- falcon feather: tip to the upper left -->
+  <g transform="translate(62 62) rotate(-140)">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-42,0 C-28,-16 0,-20 30,-14 C40,-11.6 48,-7 55,-1 C47,4 38,8 27,10.6 L22,6.4 L18,11.8 C-4,14.6 -26,12 -42,0 Z"/>
+      <path d="M-56,-1.2 L-38,-1.4 L-38,1.4 L-56,1.2 Z"/>
+    </g>
+    <path d="M-42,0 C-28,-16 0,-20 30,-14 C40,-11.6 48,-7 55,-1 C47,4 38,8 27,10.6 L22,6.4 L18,11.8 C-4,14.6 -26,12 -42,0 Z" fill="#8E5E3B"/>
+    <g clip-path="url(#icon_ability_falcon_fletching-vane)">
+      <path d="M-42,0 L55,-1 C47,4 38,8 27,10.6 L22,6.4 L18,11.8 C-4,14.6 -26,12 -42,0 Z" fill="#643F28"/>
+      <!-- barring -->
+      <g fill="none" stroke="#3A2D22" stroke-width="3.4" stroke-linecap="round">
+        <path d="M-26,-12 C-22,-6 -22,6 -26,12"/><path d="M-12,-16 C-8,-8 -8,8 -12,14"/>
+        <path d="M2,-18 C6,-8 6,8 2,14"/><path d="M16,-18 C20,-8 20,6 16,12"/><path d="M30,-14 C34,-6 34,4 30,9"/>
+      </g>
+      <path d="M42,-11 C47,-7 52,-3 57,0 L44,5 Z" fill="#EEE4CC"/>
+      <path d="M-32,-8 C-14,-15 10,-17 30,-12" fill="none" stroke="#D8C7A1" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <!-- rachis and quill -->
+    <path d="M-56,-1.2 L-38,-1.4 L-38,1.4 L-56,1.2 Z" fill="#D8C7A1"/>
+    <path d="M-38,0 C-10,-0.6 20,-1.4 50,-2" fill="none" stroke="#D8C7A1" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- arrow flying up-right -->
+  <g transform="translate(64 64) rotate(-45)">
+    <path d="M-62,0 C-52,-2.4 -44,-2.6 -36,-2.2 L-36,2.2 C-44,2.6 -52,2.4 -62,0 Z" fill="#FFF6DE" opacity="0.85"/>
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-46,-1.8 L40,-1.8 L40,1.8 L-46,1.8 Z"/>
+      <path d="M38,-6 L52,0 L38,6 Z"/>
+      <path d="M-48,-1.6 L-42,-9 L-30,-9 L-32,-1.6 Z"/>
+      <path d="M-48,1.6 L-42,9 L-30,9 L-32,1.6 Z"/>
+    </g>
+    <path d="M-46,-1.8 L40,-1.8 L40,1.8 L-46,1.8 Z" fill="#725840"/>
+    <path d="M-46,-1.8 L40,-1.8 L40,-0.2 L-46,-0.2 Z" fill="#8E7356"/>
+    <path d="M38,-6 L52,0 L38,6 Z" fill="#66717E"/>
+    <path d="M38,-6 L52,0 L38,0 Z" fill="#D2D9DE"/>
+    <path d="M-48,-1.6 L-42,-9 L-30,-9 L-32,-1.6 Z" fill="#F4D57E"/>
+    <path d="M-44.6,-3 L-41,-7.4 L-32,-7.4" fill="none" stroke="#FFF6DE" stroke-width="1" stroke-linecap="round"/>
+    <path d="M-48,1.6 L-42,9 L-30,9 L-32,1.6 Z" fill="#F6B85A"/>
+  </g>
+  <g transform="translate(101 27)">
+    <path d="M0,-9 C0.8,-2.8 2.2,-1.8 7.5,0 C2.2,1.8 0.8,2.8 0,9 C-0.8,2.8 -2.2,1.8 -7.5,0 C-2.2,-1.8 -0.8,-2.8 0,-9 Z" fill="#F4D57E" opacity="0.8"/>
+    <path d="M0,-5.6 C0.5,-1.8 1.4,-1.1 4.8,0 C1.4,1.1 0.5,1.8 0,5.6 C-0.5,1.8 -1.4,1.1 -4.8,0 C-1.4,-1.1 -0.5,-1.8 0,-5.6 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

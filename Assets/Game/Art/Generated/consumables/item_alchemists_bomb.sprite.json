@@ -1,0 +1,12 @@
+{
+  "asset": "item_alchemists_bomb",
+  "ppu": 128.0,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "size": [
+    96,
+    96
+  ]
+}

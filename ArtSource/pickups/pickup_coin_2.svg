@@ -1,0 +1,46 @@
+<!-- pickup_coin_2 : coins, value 2. Two brass coins standing in a staggered stack: the rear coin up and
+     to the right, partly hidden and one step darker; the front coin overlapping it at lower left.
+     Each coin shows its milled edge on the right (shadow side), a raised rim lit upper-left (brass_300)
+     and shaded lower-right (brass_700), and an embossed pellet-in-ring mark. sun_gold glint on the front coin.
+     Outline: ink 2 px visible (stroke-width 4) as one silhouette layer under the fills; the coins are
+     separated inside by a thin brass_700 line.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, sun_gold #F4D57E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" data-asset="pickup_coin_2">
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="4" stroke-linejoin="round">
+    <path d="M28.5,6 L31.5,6 A10.5,13 0 0 1 31.5,32 L28.5,32 A10.5,13 0 0 1 28.5,6 Z"/>
+    <path d="M19.5,15.5 L22.5,15.5 A10.5,13 0 0 1 22.5,41.5 L19.5,41.5 A10.5,13 0 0 1 19.5,15.5 Z"/>
+  </g>
+
+  <!-- ===== rear coin ===== -->
+  <path d="M28.5,6 L31.5,6 A10.5,13 0 0 1 31.5,32 L28.5,32 A10.5,13 0 0 1 28.5,6 Z" fill="#6A4B20"/>
+  <g stroke="#A57A33" stroke-width="0.9" stroke-linecap="round" opacity="0.7">
+    <path d="M37.5,11 L39.1,11"/><path d="M39.2,15 L40.8,15"/><path d="M39.7,19 L41.3,19"/><path d="M39.2,23 L40.8,23"/>
+  </g>
+  <ellipse cx="28.5" cy="19" rx="10.5" ry="13" fill="#A57A33"/>
+  <path d="M19.41,25.5 A10.5,13 0 0 1 36.54,10.64 L35.16,11.93 A8.7,11 0 0 0 20.97,24.5 Z" fill="#D6AC5E"/>
+  <path d="M38.64,15.64 A10.5,13 0 0 1 24.91,31.22 L25.52,29.34 A8.7,11 0 0 0 36.9,16.15 Z" fill="#6A4B20" opacity="0.7"/>
+  <ellipse cx="28.5" cy="19" rx="8.7" ry="11" fill="none" stroke="#6A4B20" stroke-width="0.8" opacity="0.6"/>
+  <ellipse cx="28.5" cy="19" rx="4.2" ry="5.2" fill="none" stroke="#6A4B20" stroke-width="1"/>
+  <path d="M24.4,19.6 A4.2,5.2 0 0 1 28.5,13.8" fill="none" stroke="#D6AC5E" stroke-width="0.9" stroke-linecap="round"/>
+  <!-- the rear coin sits one step deeper -->
+  <path d="M28.5,6 L31.5,6 A10.5,13 0 0 1 31.5,32 L28.5,32 A10.5,13 0 0 1 28.5,6 Z" fill="#6A4B20" opacity="0.3"/>
+
+  <!-- ===== front coin ===== -->
+  <path d="M19.5,15.5 L22.5,15.5 A10.5,13 0 0 1 22.5,41.5 L19.5,41.5 A10.5,13 0 0 1 19.5,15.5 Z" fill="#6A4B20" stroke="#6A4B20" stroke-width="1.2" stroke-linejoin="round"/>
+  <g stroke="#A57A33" stroke-width="0.9" stroke-linecap="round" opacity="0.8">
+    <path d="M28.5,20.5 L30.1,20.5"/><path d="M30.2,24.5 L31.8,24.5"/><path d="M30.7,28.5 L32.3,28.5"/>
+    <path d="M30.2,32.5 L31.8,32.5"/><path d="M28.5,36.5 L30.1,36.5"/>
+  </g>
+  <ellipse cx="19.5" cy="28.5" rx="10.5" ry="13" fill="#A57A33"/>
+  <path d="M10.41,35 A10.5,13 0 0 1 27.54,20.14 L26.16,21.43 A8.7,11 0 0 0 11.97,34 Z" fill="#D6AC5E"/>
+  <path d="M29.64,25.14 A10.5,13 0 0 1 15.91,40.72 L16.52,38.84 A8.7,11 0 0 0 27.9,25.65 Z" fill="#6A4B20" opacity="0.7"/>
+  <ellipse cx="19.5" cy="28.5" rx="8.7" ry="11" fill="none" stroke="#6A4B20" stroke-width="0.8" opacity="0.6"/>
+  <!-- embossed pellet-in-ring -->
+  <ellipse cx="19.5" cy="28.5" rx="4.2" ry="5.2" fill="none" stroke="#6A4B20" stroke-width="1"/>
+  <path d="M15.4,29.1 A4.2,5.2 0 0 1 19.5,23.3" fill="none" stroke="#D6AC5E" stroke-width="0.9" stroke-linecap="round"/>
+  <circle cx="19.5" cy="28.5" r="1.7" fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.7"/>
+
+  <!-- glint -->
+  <path d="M13.2,18 C13.5,20 14,20.5 16,20.9 C14,21.3 13.5,21.8 13.2,23.8 C12.9,21.8 12.4,21.3 10.4,20.9 C12.4,20.5 12.9,20 13.2,18 Z" fill="#F4D57E"/>
+</svg>

@@ -1,0 +1,76 @@
+<!-- icon_ability_alchemical_shatterflask : ability icon, Alchemical Shatterflask. A round-bellied flask of glowing
+     amber reagent, tilted as if thrown, its glass splitting along holy_white cracks while amber shards and droplets
+     burst out to the upper right.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, steel_300 #98A3AE, steel_100 #D2D9DE, earth_800 #3A2D22, earth_400 #725840,
+              earth_200 #8E7356, parchment_500 #BFA77C, brass_700 #6A4B20, ember_500 #E26A2C, ember_300 #F6B85A,
+              sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_alchemical_shatterflask">
+  <defs>
+    <linearGradient id="icon_ability_alchemical_shatterflask-liquid" gradientUnits="userSpaceOnUse" x1="34" y1="62" x2="76" y2="98">
+      <stop offset="0" stop-color="#F6B85A"/><stop offset="1" stop-color="#E26A2C"/>
+    </linearGradient>
+    <clipPath id="icon_ability_alchemical_shatterflask-body"><circle cx="54" cy="74" r="26"/></clipPath>
+  </defs>
+
+  <!-- burst glow -->
+  <path d="M76,52 L104,28 L92,58 L116,58 L88,70 Z" fill="#F4D57E" opacity="0.35"/>
+
+  <g transform="rotate(-14 54 74)">
+    <!-- ink silhouette -->
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <circle cx="54" cy="74" r="26"/>
+      <path d="M47,52 L47,34 L61,34 L61,52 Z"/>
+      <path d="M43.5,34 C43.5,31 45.5,29.5 48,29.5 L60,29.5 C62.5,29.5 64.5,31 64.5,34 C64.5,36 63,37 61,37 L47,37 C45,37 43.5,36 43.5,34 Z"/>
+      <path d="M47.5,30 L47.5,22.5 C47.5,19.5 50,18 54,18 C58,18 60.5,19.5 60.5,22.5 L60.5,30 Z"/>
+    </g>
+    <!-- glass -->
+    <circle cx="54" cy="74" r="26" fill="#D2D9DE" opacity="0.35"/>
+    <path d="M47.5,37 L60.5,37 L60.5,52 L47.5,52 Z" fill="#D2D9DE" opacity="0.35"/>
+    <!-- liquid -->
+    <g clip-path="url(#icon_ability_alchemical_shatterflask-body)">
+      <path d="M24,62 C34,65 74,65 84,62 L84,104 L24,104 Z" fill="url(#icon_ability_alchemical_shatterflask-liquid)"/>
+      <path d="M27,62.6 C36,65.6 72,65.6 81,62.6 C72,60.2 36,60.2 27,62.6 Z" fill="#F4D57E"/>
+      <path d="M76,68 C78,82 70,94 54,98 C66,98.6 82,88 76,68 Z" fill="#E26A2C"/>
+      <g fill="none" stroke="#FFF6DE" stroke-width="1" opacity="0.8">
+        <circle cx="44" cy="80" r="2.2"/><circle cx="50" cy="72" r="1.5"/><circle cx="60" cy="86" r="1.7"/>
+      </g>
+    </g>
+    <!-- neck and lip -->
+    <path d="M47.5,37 L50,37 L50,52 L47.5,52 Z" fill="#FFF6DE" opacity="0.5"/>
+    <path d="M43.5,34 C43.5,31 45.5,29.5 48,29.5 L60,29.5 C62.5,29.5 64.5,31 64.5,34 C64.5,36 63,37 61,37 L47,37 C45,37 43.5,36 43.5,34 Z" fill="#D2D9DE" opacity="0.75"/>
+    <path d="M45.5,32.6 C46.5,31.2 47.5,30.8 49,30.8 L59,30.8" fill="none" stroke="#FFF6DE" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- cork -->
+    <path d="M47.5,30 L47.5,22.5 C47.5,19.5 50,18 54,18 C58,18 60.5,19.5 60.5,22.5 L60.5,30 Z" fill="#8E7356"/>
+    <path d="M47.5,30 L47.5,22.5 C47.5,19.5 50,18 54,18 C52,19.5 51,21 51,23 L51,30 Z" fill="#BFA77C"/>
+    <path d="M57.5,30 L57.5,22.4 C57.5,20.6 56.6,19.2 55.2,18.4 C58.6,18.8 60.5,20.2 60.5,22.5 L60.5,30 Z" fill="#725840"/>
+    <!-- glass highlight -->
+    <path d="M36,66 C37.5,58.5 42.5,53.4 49,51.6 C44.5,55.2 41.4,60 40.6,67 C39.8,71.5 35.6,71 36,66 Z" fill="#FFF6DE" opacity="0.85"/>
+    <!-- cracks -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M79,66 L70,70 L66,64 L58,68 M70,70 L68,79 L60,82 M68,79 L76,86" stroke="#1E1813" stroke-width="3.4"/>
+      <path d="M79,66 L70,70 L66,64 L58,68 M70,70 L68,79 L60,82 M68,79 L76,86" stroke="#FFF6DE" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- flying shards -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round">
+    <path d="M92,40 L101,34 L97,46 Z"/>
+    <path d="M100,62 L111,58 L104,69 Z"/>
+    <path d="M84,26 L89,18 L91,28 Z"/>
+  </g>
+  <path d="M92,40 L101,34 L97,46 Z" fill="#F6B85A"/>
+  <path d="M92,40 L101,34 L96,40 Z" fill="#FFF6DE"/>
+  <path d="M100,62 L111,58 L104,69 Z" fill="#D2D9DE"/>
+  <path d="M100,62 L111,58 L104,63 Z" fill="#FFF6DE"/>
+  <path d="M84,26 L89,18 L91,28 Z" fill="#F6B85A"/>
+  <!-- droplets -->
+  <g fill="#F6B85A" stroke="#1E1813" stroke-width="2">
+    <circle cx="108" cy="44" r="3"/>
+    <circle cx="94" cy="76" r="2.4"/>
+  </g>
+  <g transform="translate(86 56)">
+    <path d="M0,-9 C0.8,-2.8 2.2,-1.8 7.5,0 C2.2,1.8 0.8,2.8 0,9 C-0.8,2.8 -2.2,1.8 -7.5,0 C-2.2,-1.8 -0.8,-2.8 0,-9 Z" fill="#F4D57E" opacity="0.85"/>
+    <path d="M0,-5.6 C0.5,-1.8 1.4,-1.1 4.8,0 C1.4,1.1 0.5,1.8 0,5.6 C-0.5,1.8 -1.4,1.1 -4.8,0 C-1.4,-1.1 -0.5,-1.8 0,-5.6 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

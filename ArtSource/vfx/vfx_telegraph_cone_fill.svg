@@ -1,0 +1,18 @@
+<!-- vfx_telegraph_cone_fill : danger telegraph, 60-degree cone fill (Telegraph layer). A solid, uniform
+     danger_500 wedge from the pivot / data-anchor (0, 128), radius 240, +/-30 degrees (identical to
+     vfx_telegraph_cone), with a soft whitish rim along the arc, so a sweep that scales the wedge from the
+     apex shows a bright advancing edge. Authored fully opaque: the runtime sets the translucency (about
+     25-30 % for the static zone) and any tint.
+     palette: danger_500 #E0443A, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="vfx_telegraph_cone_fill" data-anchor="0 128">
+  <defs>
+    <radialGradient id="vfx_telegraph_cone_fill-rim" gradientUnits="userSpaceOnUse" cx="0" cy="128" r="240">
+      <stop offset="0.92" stop-color="#FFF6DE" stop-opacity="0"/>
+      <stop offset="0.98" stop-color="#FFF6DE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFF6DE" stop-opacity="0.3"/>
+    </radialGradient>
+  </defs>
+  <path d="M0,128 L207.85,8 A240,240 0 0 1 207.85,248 Z" fill="#E0443A"/>
+  <path d="M0,128 L207.85,8 A240,240 0 0 1 207.85,248 Z" fill="url(#vfx_telegraph_cone_fill-rim)"/>
+</svg>

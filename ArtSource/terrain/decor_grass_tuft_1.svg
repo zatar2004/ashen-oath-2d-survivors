@@ -1,0 +1,37 @@
+<!-- decor_grass_tuft_1 : dry grass tuft (GroundDecor), a fan of eight blades rising from one root clump,
+     tips bending outward, the tallest bent to the right. Blades in grass_700 (far / shadow side, right),
+     grass_500 (base) and grass_300 (lit tips, left); a soft earth_800 contact shadow under the root.
+     Decal-class line: 1.5 px visible grass_700 rim (stroke-width 3 under the fills), no ink.
+     Anchor (32, 56) = root on the ground.
+     palette: earth_800 #3A2D22, grass_700 #3E4A2C, grass_500 #5B6A3A, grass_300 #8A8A4E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" data-asset="decor_grass_tuft_1" data-anchor="32 56">
+  <defs>
+    <radialGradient id="decor_grass_tuft_1-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3A2D22" stop-opacity="0.55"/><stop offset="1" stop-color="#3A2D22" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="33" cy="56" rx="17" ry="4.5" fill="url(#decor_grass_tuft_1-shadow)"/>
+  <!-- rim layer -->
+  <g fill="#3E4A2C" stroke="#3E4A2C" stroke-width="3" stroke-linejoin="round">
+    <path d="M30,56 C27,48 21,42 12,39 C19,44 24,50 27,57 Z"/>
+    <path d="M31,56 C29,46 25,36 19,29 C23,37 26,47 28,57 Z"/>
+    <path d="M33,56 C33,45 31,32 28,22 C33,32 35,45 35,56 Z"/>
+    <path d="M34,56 C36,44 40,33 47,25 C42,35 39,46 37,57 Z"/>
+    <path d="M35,57 C38,50 44,45 53,43 C46,47 41,52 38,57 Z"/>
+    <path d="M32,56 C31,49 29,43 25,38 C29,42 32,48 34,56 Z"/>
+    <path d="M34,56 C35,50 37,45 41,41 C39,46 37,51 36,57 Z"/>
+    <path d="M28,57 C25,53 20,51 14,51 C20,53 24,55 26,58 Z"/>
+  </g>
+  <!-- blades back to front -->
+  <path d="M35,57 C38,50 44,45 53,43 C46,47 41,52 38,57 Z" fill="#3E4A2C"/>
+  <path d="M34,56 C36,44 40,33 47,25 C42,35 39,46 37,57 Z" fill="#5B6A3A"/>
+  <path d="M35.5,50 C37,42 40,34 47,25 C41,34 38.5,42 37.2,51 Z" fill="#3E4A2C" opacity="0.6"/>
+  <path d="M31,56 C29,46 25,36 19,29 C23,37 26,47 28,57 Z" fill="#5B6A3A"/>
+  <path d="M28.5,52 C27,44 23.5,36 19,29 C22.5,35 25.5,43 27,52 Z" fill="#8A8A4E"/>
+  <path d="M33,56 C33,45 31,32 28,22 C33,32 35,45 35,56 Z" fill="#8A8A4E"/>
+  <path d="M34,52 C34,43 32.5,32 28,22 C33.5,31 35.4,43 35.2,53 Z" fill="#5B6A3A"/>
+  <path d="M30,56 C27,48 21,42 12,39 C19,44 24,50 27,57 Z" fill="#8A8A4E"/>
+  <path d="M34,56 C35,50 37,45 41,41 C39,46 37,51 36,57 Z" fill="#3E4A2C"/>
+  <path d="M32,56 C31,49 29,43 25,38 C29,42 32,48 34,56 Z" fill="#5B6A3A"/>
+  <path d="M28,57 C25,53 20,51 14,51 C20,53 24,55 26,58 Z" fill="#5B6A3A"/>
+</svg>

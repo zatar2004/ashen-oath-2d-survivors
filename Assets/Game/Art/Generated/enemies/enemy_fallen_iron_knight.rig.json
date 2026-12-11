@@ -1,0 +1,149 @@
+{
+  "asset": "enemy_fallen_iron_knight",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "enemy_fallen_iron_knight__arm-back.png",
+      "pivotCanvas": [
+        152.0,
+        84.0
+      ],
+      "pivot": [
+        0.4074074074074074,
+        0.7777777777777778
+      ],
+      "size": [
+        54,
+        90
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "enemy_fallen_iron_knight__leg-back.png",
+      "pivotCanvas": [
+        140.0,
+        139.0
+      ],
+      "pivot": [
+        0.39215686274509803,
+        0.8679245283018868
+      ],
+      "size": [
+        51,
+        106
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "enemy_fallen_iron_knight__leg-front.png",
+      "pivotCanvas": [
+        116.0,
+        140.0
+      ],
+      "pivot": [
+        0.42592592592592593,
+        0.8584905660377359
+      ],
+      "size": [
+        54,
+        106
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "enemy_fallen_iron_knight__torso.png",
+      "pivotCanvas": [
+        128.0,
+        140.0
+      ],
+      "pivot": [
+        0.46153846153846156,
+        0.33333333333333337
+      ],
+      "size": [
+        78,
+        132
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "enemy_fallen_iron_knight__head.png",
+      "pivotCanvas": [
+        130.0,
+        64.0
+      ],
+      "pivot": [
+        0.42857142857142855,
+        0.196078431372549
+      ],
+      "size": [
+        56,
+        51
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "enemy_fallen_iron_knight__weapon.png",
+      "pivotCanvas": [
+        122.0,
+        147.4
+      ],
+      "pivot": [
+        0.23387096774193547,
+        0.7485148514851485
+      ],
+      "size": [
+        124,
+        101
+      ],
+      "grip": [
+        122.0,
+        147.4
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "enemy_fallen_iron_knight__arm-front.png",
+      "pivotCanvas": [
+        104.0,
+        84.0
+      ],
+      "pivot": [
+        0.45901639344262296,
+        0.7403846153846154
+      ],
+      "size": [
+        61,
+        104
+      ],
+      "hand": [
+        122.0,
+        147.4
+      ]
+    }
+  ]
+}

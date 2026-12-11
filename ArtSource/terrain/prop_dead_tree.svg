@@ -1,0 +1,72 @@
+<!-- prop_dead_tree : dead leafless tree stump (GroundDecor set dressing). A thick, weathered trunk snapped
+     two-thirds up (jagged top with one tall splinter and pale heartwood), one gnarled bare branch reaching
+     up-right with a forked tip, a shorter broken branch to the left, and three roots splaying over the ground.
+     Grey, sun-bleached wood so it stays out of the actors' range: stone_700 base, stone_500 lit side (left),
+     stone_900 shadow side (right) and bark fissures, earth_200 heartwood only on the broken top.
+     Three-quarter view: the root flare and contact shadow sit on the ground plane.
+     Outline: ink 3 px visible (stroke-width 6, paint-order stroke). Interior lines 1-1.5 px stone_900.
+     Anchor (80, 208) = trunk centre on the ground.
+     palette: ink #1E1813, shadow_deep #2B231D, earth_800 #3A2D22, earth_400 #725840, earth_200 #8E7356,
+              stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F, grass_700 #3E4A2C, grass_300 #8A8A4E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="224" viewBox="0 0 160 224" data-asset="prop_dead_tree" data-anchor="80 208">
+  <defs>
+    <radialGradient id="prop_dead_tree-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.42"/><stop offset="0.7" stop-color="#1E1813" stop-opacity="0.26"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="84" cy="208" rx="66" ry="13" fill="url(#prop_dead_tree-shadow)"/>
+
+  <!-- ===== silhouette with outline: trunk, branches, roots ===== -->
+  <g fill="#4E4A45" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <!-- right branch -->
+    <path d="M90,120 C100,108 110,100 118,86 C122,78 124,70 130,58 L127,48 L134,56 L138,46 L137,60 C134,68 131,74 128,82 C136,80 142,74 148,70 C144,78 136,84 126,90 C118,104 108,116 98,130 Z"/>
+    <!-- left branch -->
+    <path d="M70,138 C62,130 52,124 44,112 C40,106 36,104 30,104 C36,100 42,102 46,104 C44,96 44,90 46,84 C48,92 50,100 54,108 C60,116 68,122 74,128 Z"/>
+    <!-- trunk -->
+    <path d="M60,204 C64,186 66,166 65,146 C64,128 62,110 64,92 L62,62 L70,80 L73,70 L78,82 L84,74 L88,86 L94,78 L95,96 C96,114 94,132 95,150 C96,170 98,188 102,204 Z"/>
+    <!-- roots -->
+    <path d="M64,196 C56,202 46,206 32,210 C26,212 22,214 18,214 C26,208 36,204 46,198 C52,194 58,190 62,186 Z"/>
+    <path d="M96,192 C104,198 116,202 128,204 C134,205 140,208 144,210 C136,212 128,211 118,210 C108,208 100,204 94,200 Z"/>
+    <path d="M76,200 C78,206 80,212 86,218 C80,218 74,214 72,206 Z"/>
+  </g>
+
+  <!-- ===== shading ===== -->
+  <!-- trunk shadow side (right) -->
+  <path d="M84,96 C86,114 85,132 86,150 C87,170 90,188 94,204 L102,204 C98,188 96,170 95,150 C94,132 96,114 95,96 L94,78 L88,86 Z" fill="#353230"/>
+  <!-- trunk lit side (left) -->
+  <path d="M60,204 C64,186 66,166 65,146 C64,128 62,110 64,92 L63,70 L67,80 C68,96 69,112 70,128 C71,150 70,176 67,204 Z" fill="#6D675F"/>
+  <!-- bark fissures -->
+  <g fill="none" stroke="#353230" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76,98 C77,116 75,132 77,150 C78,166 77,180 79,196"/>
+    <path d="M70,140 C71,154 70,168 72,184"/>
+    <path d="M82,110 C84,124 82,138 84,152"/>
+    <path d="M73,104 C72,112 73,120 72,128"/>
+  </g>
+  <g fill="none" stroke="#6D675F" stroke-width="1" stroke-linecap="round" opacity="0.7">
+    <path d="M77.4,100 C78.4,116 76.4,132 78.4,150"/>
+  </g>
+  <!-- knot hole -->
+  <path d="M74,160 C76,155 81,155 82,160 C82,165 77,167 75,164 C74,163 73.8,161.4 74,160 Z" fill="#2B231D"/>
+  <path d="M74.4,159 C76,156 79.6,155.6 81.2,158" fill="none" stroke="#6D675F" stroke-width="1" stroke-linecap="round"/>
+  <!-- broken top: pale heartwood with splinters -->
+  <path d="M64,92 L62,62 L70,80 L73,70 L78,82 L84,74 L88,86 L94,78 L95,96 C88,92 72,92 64,92 Z" fill="#4E4A45"/>
+  <path d="M66,92 L68,84 L73,90 L78,84 L84,90 L88,86 L94,90 L94.6,95 C88,92.4 74,92.2 66,92 Z" fill="#8E7356"/>
+  <path d="M68,90.4 C76,89 86,89.4 93,92" fill="none" stroke="#725840" stroke-width="1" stroke-linecap="round"/>
+  <path d="M63,66 L66.6,80 L64.4,86 Z" fill="#6D675F"/>
+  <!-- right branch shading -->
+  <path d="M98,130 C108,116 118,104 126,90 C136,84 144,78 148,70 C142,74 136,80 128,82 C131,74 134,68 137,60 L136,58 C131,70 126,82 120,92 C112,106 102,118 94,126 Z" fill="#353230"/>
+  <path d="M92,118 C102,106 110,98 116,86 C120,78 123,70 128,60 L129,62 C125,72 122,80 118,88 C112,100 104,110 94,121 Z" fill="#6D675F"/>
+  <!-- left branch shading -->
+  <path d="M74,128 C68,122 60,116 54,108 C50,100 48,92 46,84 L47,92 C48,100 50,108 52,112 C58,120 64,126 70,132 Z" fill="#353230"/>
+  <path d="M68,134 C60,128 52,122 46,112 C42,106 37,104 32,104 C38,102 43,104 46,108 C52,118 60,124 70,130 Z" fill="#6D675F"/>
+  <path d="M44,111 L41,107" stroke="#8E7356" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- roots shading -->
+  <path d="M64,196 C56,202 46,206 32,210 C26,212 22,214 18,214 C28,212 40,208 50,204 C56,201 60,199 63,198 Z" fill="#353230"/>
+  <path d="M46,198 C52,194 58,190 62,186 L63,188 C58,193 52,197 44,201 C36,205 28,208 22,211 C30,206 38,202 46,198 Z" fill="#6D675F"/>
+  <path d="M94,200 C100,204 108,208 118,210 C128,211 136,212 144,210 C134,209 124,208 114,206 C106,204 100,202 96,199 Z" fill="#353230"/>
+  <path d="M76,200 C78,206 80,212 86,218 C82,214 79,208 77.6,202 Z" fill="#6D675F"/>
+  <!-- dry grass at the foot -->
+  <g transform="translate(52 210)"><path d="M-6,0 Q-7,-6 -12,-10 Q-5,-5 -3,0 Z" fill="#3E4A2C"/><path d="M-2,0 Q-1,-9 2,-14 Q1,-7 1,0 Z" fill="#8A8A4E" opacity="0.85"/><path d="M1,0 Q4,-6 9,-8 Q5,-4 4,0 Z" fill="#3E4A2C"/></g>
+  <g transform="translate(112 212)"><path d="M-4,0 Q-5,-5 -9,-8 Q-3,-4 -2,0 Z" fill="#3E4A2C"/><path d="M0,0 Q1,-7 4,-11 Q3,-5 2,0 Z" fill="#8A8A4E" opacity="0.85"/></g>
+</svg>

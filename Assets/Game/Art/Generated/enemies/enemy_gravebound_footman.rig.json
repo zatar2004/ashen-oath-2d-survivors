@@ -1,0 +1,149 @@
+{
+  "asset": "enemy_gravebound_footman",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "enemy_gravebound_footman__arm-back.png",
+      "pivotCanvas": [
+        146.3,
+        105.9
+      ],
+      "pivot": [
+        0.1524590163934428,
+        0.7404761904761903
+      ],
+      "size": [
+        61,
+        42
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "enemy_gravebound_footman__leg-back.png",
+      "pivotCanvas": [
+        132.0,
+        148.0
+      ],
+      "pivot": [
+        0.7222222222222222,
+        0.8316831683168316
+      ],
+      "size": [
+        54,
+        101
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "enemy_gravebound_footman__leg-front.png",
+      "pivotCanvas": [
+        124.0,
+        150.0
+      ],
+      "pivot": [
+        0.3018867924528302,
+        0.8200000000000001
+      ],
+      "size": [
+        53,
+        100
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "enemy_gravebound_footman__torso.png",
+      "pivotCanvas": [
+        128.0,
+        148.0
+      ],
+      "pivot": [
+        0.4426229508196721,
+        0.3564356435643564
+      ],
+      "size": [
+        61,
+        101
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "enemy_gravebound_footman__head.png",
+      "pivotCanvas": [
+        149.5,
+        97.0
+      ],
+      "pivot": [
+        0.4224137931034483,
+        0.28260869565217395
+      ],
+      "size": [
+        58,
+        46
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "enemy_gravebound_footman__weapon.png",
+      "pivotCanvas": [
+        155.8,
+        143.4
+      ],
+      "pivot": [
+        0.4189349112426036,
+        0.44137931034482747
+      ],
+      "size": [
+        169,
+        58
+      ],
+      "grip": [
+        155.8,
+        143.4
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "enemy_gravebound_footman__arm-front.png",
+      "pivotCanvas": [
+        131.1,
+        106.1
+      ],
+      "pivot": [
+        0.3120689655172413,
+        0.7376811594202899
+      ],
+      "size": [
+        58,
+        69
+      ],
+      "hand": [
+        155.8,
+        143.4
+      ]
+    }
+  ]
+}

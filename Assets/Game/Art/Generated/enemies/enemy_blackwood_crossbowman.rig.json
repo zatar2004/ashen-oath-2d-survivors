@@ -1,0 +1,149 @@
+{
+  "asset": "enemy_blackwood_crossbowman",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "enemy_blackwood_crossbowman__arm-back.png",
+      "pivotCanvas": [
+        146.0,
+        102.0
+      ],
+      "pivot": [
+        0.3111111111111111,
+        0.8852459016393442
+      ],
+      "size": [
+        45,
+        61
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "enemy_blackwood_crossbowman__leg-back.png",
+      "pivotCanvas": [
+        138.0,
+        151.0
+      ],
+      "pivot": [
+        0.36363636363636365,
+        0.8315789473684211
+      ],
+      "size": [
+        44,
+        95
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "enemy_blackwood_crossbowman__leg-front.png",
+      "pivotCanvas": [
+        119.0,
+        152.0
+      ],
+      "pivot": [
+        0.38636363636363635,
+        0.8210526315789474
+      ],
+      "size": [
+        44,
+        95
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "enemy_blackwood_crossbowman__torso.png",
+      "pivotCanvas": [
+        128.0,
+        152.0
+      ],
+      "pivot": [
+        0.5454545454545454,
+        0.23364485981308414
+      ],
+      "size": [
+        77,
+        107
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "enemy_blackwood_crossbowman__head.png",
+      "pivotCanvas": [
+        132.0,
+        96.0
+      ],
+      "pivot": [
+        0.47058823529411764,
+        0.41666666666666663
+      ],
+      "size": [
+        68,
+        72
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "enemy_blackwood_crossbowman__weapon.png",
+      "pivotCanvas": [
+        126.0,
+        146.0
+      ],
+      "pivot": [
+        0.38392857142857145,
+        0.6571428571428571
+      ],
+      "size": [
+        112,
+        105
+      ],
+      "grip": [
+        126.0,
+        146.0
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "enemy_blackwood_crossbowman__arm-front.png",
+      "pivotCanvas": [
+        110.0,
+        102.0
+      ],
+      "pivot": [
+        0.3877551020408163,
+        0.76
+      ],
+      "size": [
+        49,
+        75
+      ],
+      "hand": [
+        126.0,
+        146.0
+      ]
+    }
+  ]
+}

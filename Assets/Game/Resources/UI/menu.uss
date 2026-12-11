@@ -1,0 +1,749 @@
+/* Ashen Oath — main menu, settings, dialogs and touch controls.
+   Loaded with Resources.Load<StyleSheet>("UI/menu") on top of game.uss (ao-* classes).
+   Colours: ART_BIBLE.md section 3 / 11. Layout budget: the panel is 1920x1080 "Expand", so the
+   logical canvas is at least 1920x1080 (16:9), 1920x1440 (4:3) or wider (phones); with the
+   largest UI scale (1.25) the smallest canvas is 1536x864 before safe-area padding. */
+
+/* ---------- Background and page frame ---------- */
+
+.menu-background {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background-color: rgb(30, 24, 19);
+}
+
+.menu-eclipse {
+    position: absolute;
+    width: 760px; height: 760px;
+    right: -180px; top: -260px;
+    border-radius: 380px;
+    background-color: rgb(38, 32, 46);
+    border-width: 10px;
+    border-color: rgba(244, 213, 126, 0.22);
+    opacity: 0.9;
+}
+
+.menu-host {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+}
+
+.menu-page {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    padding: 28px 48px 24px 48px;
+    color: rgb(238, 228, 204);
+}
+
+.menu-header {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    min-height: 72px;
+    margin-bottom: 16px;
+}
+
+.rtl .menu-header { flex-direction: row-reverse; }
+
+.menu-page-title {
+    font-size: 54px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.menu-spacer { flex-grow: 1; }
+
+.menu-footer {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-top: 14px;
+}
+
+.rtl .menu-footer { flex-direction: row-reverse; }
+
+.menu-footer-status { flex-grow: 1; margin-left: 24px; margin-right: 24px; }
+
+.menu-frame {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    padding: 28px 32px;
+    background-image: url("../../Art/Generated/ui/ui_panel_dark.png");
+    -unity-slice-left: 40; -unity-slice-right: 40; -unity-slice-top: 40; -unity-slice-bottom: 40;
+    background-color: rgba(38, 48, 61, 0.35);
+}
+
+.menu-scroll { flex-grow: 1; flex-shrink: 1; min-height: 0; }
+
+.menu-section-title {
+    font-size: 30px;
+    -unity-font-style: bold;
+    color: rgb(214, 172, 94);
+    margin-top: 18px;
+    margin-bottom: 8px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(165, 122, 51, 0.6);
+    padding-bottom: 4px;
+}
+
+.menu-status {
+    font-size: 24px;
+    color: rgb(244, 213, 126);
+    white-space: normal;
+    min-height: 30px;
+}
+
+/* ---------- Buttons ---------- */
+
+.menu-button {
+    height: 64px;
+    margin-top: 10px;
+    font-size: 28px;
+    padding-left: 28px;
+    padding-right: 28px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Focus: keep the button plate, brighten it and add the sun-gold rule (readable on gamepad and keyboard). */
+.menu-button:focus {
+    -unity-background-image-tint-color: rgb(255, 236, 200);
+    border-width: 3px;
+    border-color: rgb(244, 213, 126);
+    border-radius: 8px;
+    color: rgb(244, 213, 126);
+    scale: 1.03 1.03;
+}
+
+.menu-button--primary { color: rgb(244, 213, 126); }
+.menu-button--inline { min-width: 260px; margin-top: 0; }
+.menu-button--back { min-width: 220px; margin-top: 0; }
+.menu-button--danger { -unity-background-image-tint-color: rgb(224, 140, 120); }
+.menu-button--danger:focus { color: rgb(255, 210, 190); }
+.menu-button--selected { -unity-background-image-tint-color: rgb(160, 200, 150); color: rgb(238, 228, 204); }
+.menu-button--buy { color: rgb(244, 213, 126); }
+.menu-button--unaffordable { -unity-background-image-tint-color: rgb(150, 140, 130); color: rgb(200, 180, 160); }
+
+/* ---------- Coins ---------- */
+
+.menu-coins {
+    flex-direction: row;
+    align-items: center;
+    padding: 6px 18px;
+    border-radius: 24px;
+    background-color: rgba(18, 14, 11, 0.7);
+    border-width: 2px;
+    border-color: rgb(106, 75, 32);
+}
+
+.rtl .menu-coins { flex-direction: row-reverse; }
+
+.menu-coin-glyph {
+    width: 26px; height: 26px;
+    border-radius: 13px;
+    background-color: rgb(214, 172, 94);
+    border-width: 3px;
+    border-color: rgb(165, 122, 51);
+    margin-right: 10px;
+}
+
+.rtl .menu-coin-glyph { margin-right: 0; margin-left: 10px; }
+
+.menu-coins-value {
+    font-size: 26px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+}
+
+/* ---------- Title page ---------- */
+
+.menu-page--title { align-items: center; justify-content: center; }
+
+.menu-title-column {
+    align-items: center;
+    width: 900px;
+    max-width: 95%;
+}
+
+.menu-title {
+    font-size: 92px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+    white-space: nowrap;
+}
+
+.menu-subtitle {
+    font-size: 32px;
+    color: rgb(216, 199, 161);
+    -unity-text-align: middle-center;
+    letter-spacing: 4px;
+}
+
+.menu-title-rule {
+    width: 320px;
+    height: 2px;
+    margin-top: 14px;
+    margin-bottom: 22px;
+    background-color: rgb(165, 122, 51);
+}
+
+.menu-buttons { width: 100%; }
+
+.menu-title-footer {
+    position: absolute;
+    left: 48px; bottom: 24px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.rtl .menu-title-footer { left: auto; right: 48px; flex-direction: row-reverse; }
+
+.menu-title-hero {
+    font-size: 24px;
+    color: rgb(216, 199, 161);
+    margin-left: 18px;
+    margin-right: 18px;
+}
+
+.menu-version {
+    position: absolute;
+    right: 48px; bottom: 28px;
+    font-size: 18px;
+    color: rgba(216, 199, 161, 0.6);
+}
+
+.rtl .menu-version { right: auto; left: 48px; }
+
+/* ---------- Hero Hall ---------- */
+
+.menu-hero-body {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    flex-direction: row;
+}
+
+.rtl .menu-hero-body { flex-direction: row-reverse; }
+
+.menu-hero-list {
+    width: 30%;
+    min-width: 330px;
+    max-width: 460px;
+    margin-right: 24px;
+}
+
+.rtl .menu-hero-list { margin-right: 0; margin-left: 24px; }
+
+.menu-hero-card {
+    flex-direction: row;
+    align-items: center;
+    height: auto;
+    min-height: 112px;
+    margin: 0 4px 12px 4px;
+    padding: 10px 14px;
+    background-image: none;
+    background-color: rgba(38, 48, 61, 0.75);
+    border-width: 2px;
+    border-color: rgb(62, 70, 82);
+    border-radius: 10px;
+    -unity-text-align: middle-left;
+    transition-duration: 0.08s;
+}
+
+.rtl .menu-hero-card { flex-direction: row-reverse; }
+
+.menu-hero-card:hover { background-color: rgba(62, 77, 96, 0.85); }
+.menu-hero-card:focus { border-color: rgb(244, 213, 126); border-width: 3px; background-color: rgba(62, 77, 96, 0.95); }
+.menu-hero-card--shown { border-color: rgb(165, 122, 51); }
+.menu-hero-card--selected .menu-hero-card-tag { color: rgb(143, 210, 122); }
+.menu-hero-card--locked .menu-hero-card-tag { color: rgb(214, 172, 94); }
+.menu-hero-card--locked .menu-hero-thumb { opacity: 0.6; }
+
+.menu-hero-thumb {
+    width: 84px; height: 84px;
+    flex-shrink: 0;
+    border-width: 3px;
+    border-radius: 8px;
+    -unity-background-scale-mode: scale-to-fit;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-portrait-monogram {
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    -unity-text-align: middle-center;
+}
+
+.menu-portrait-monogram--large { font-size: 96px; }
+
+.menu-hero-card-text { flex-grow: 1; flex-shrink: 1; margin-left: 16px; margin-right: 16px; }
+
+.menu-hero-card-name {
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    white-space: normal;
+}
+
+.menu-hero-card-tag { font-size: 22px; color: rgb(216, 199, 161); }
+
+.rtl .menu-hero-card-name, .rtl .menu-hero-card-tag { -unity-text-align: middle-right; }
+
+.menu-hero-detail { padding: 24px 32px 20px 32px; }
+
+.menu-hero-top { flex-direction: row; }
+.rtl .menu-hero-top { flex-direction: row-reverse; }
+
+.menu-portrait {
+    width: 220px; height: 220px;
+    flex-shrink: 0;
+    border-width: 4px;
+    border-radius: 12px;
+    -unity-background-scale-mode: scale-to-fit;
+    align-items: center;
+    justify-content: center;
+    margin-right: 28px;
+}
+
+.rtl .menu-portrait { margin-right: 0; margin-left: 28px; }
+
+.menu-portrait--placeholder { border-color: rgb(106, 75, 32); }
+
+.menu-hero-info { flex-grow: 1; flex-shrink: 1; }
+
+.menu-hero-name {
+    font-size: 44px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    white-space: normal;
+}
+
+.menu-hero-title { font-size: 26px; color: rgb(166, 139, 192); margin-bottom: 4px; white-space: normal; }
+
+.menu-hero-state { font-size: 24px; color: rgb(143, 210, 122); margin-bottom: 10px; }
+.menu-hero-state--locked { color: rgb(214, 172, 94); }
+
+.rtl .menu-hero-name, .rtl .menu-hero-title, .rtl .menu-hero-state, .rtl .menu-hero-desc { -unity-text-align: upper-right; }
+
+.menu-hero-stats { flex-direction: row; flex-wrap: wrap; }
+.rtl .menu-hero-stats { flex-direction: row-reverse; }
+
+.menu-stat {
+    flex-direction: row;
+    align-items: center;
+    width: 48%;
+    min-width: 200px;
+    margin: 4px 1% 4px 0;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background-color: rgba(18, 14, 11, 0.45);
+}
+
+.rtl .menu-stat { flex-direction: row-reverse; }
+
+.menu-stat-icon {
+    width: 28px; height: 28px;
+    border-radius: 6px;
+    margin-right: 12px;
+    background-color: rgb(102, 113, 126);
+}
+
+.rtl .menu-stat-icon { margin-right: 0; margin-left: 12px; }
+
+.menu-stat-icon--health, .menu-stat-icon--max_health { background-color: rgb(176, 62, 51); border-radius: 14px; }
+.menu-stat-icon--armor { background-color: rgb(152, 163, 174); }
+.menu-stat-icon--speed, .menu-stat-icon--move_speed { background-color: rgb(110, 200, 218); rotate: 45deg; }
+.menu-stat-icon--luck { background-color: rgb(143, 210, 122); border-radius: 14px; }
+.menu-stat-icon--damage { background-color: rgb(226, 106, 44); rotate: 45deg; }
+.menu-stat-icon--pickup_range { background-color: rgb(166, 115, 240); border-radius: 14px; }
+
+.menu-stat-text { flex-grow: 1; flex-direction: row; justify-content: space-between; align-items: center; }
+.rtl .menu-stat-text { flex-direction: row-reverse; }
+.menu-stat-label { font-size: 22px; color: rgb(216, 199, 161); }
+.menu-stat-value { font-size: 26px; -unity-font-style: bold; color: rgb(238, 228, 204); }
+
+.menu-hero-abilities { flex-direction: row; flex-wrap: wrap; }
+.rtl .menu-hero-abilities { flex-direction: row-reverse; }
+
+.menu-ability {
+    flex-direction: row;
+    align-items: center;
+    margin: 4px 14px 6px 0;
+    padding: 4px 14px 4px 4px;
+    border-radius: 10px;
+    background-color: rgba(18, 14, 11, 0.45);
+}
+
+.rtl .menu-ability { flex-direction: row-reverse; margin: 4px 0 6px 14px; padding: 4px 4px 4px 14px; }
+
+.menu-ability-icon {
+    width: 56px; height: 56px;
+    margin-right: 10px;
+    background-color: rgba(30, 24, 19, 0.7);
+    background-image: url("../../Art/Generated/ui/ui_icon_frame.png");
+    border-radius: 8px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.rtl .menu-ability-icon { margin-right: 0; margin-left: 10px; }
+
+.menu-icon--missing { background-color: rgb(62, 70, 82); }
+
+.menu-ability-name { font-size: 22px; color: rgb(238, 228, 204); }
+
+.menu-hero-desc {
+    margin-top: 14px;
+    font-size: 24px;
+    color: rgb(216, 199, 161);
+    white-space: normal;
+}
+
+.menu-hero-actions {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-top: 14px;
+}
+
+.rtl .menu-hero-actions { flex-direction: row-reverse; }
+
+.menu-hero-action { min-width: 320px; }
+
+.menu-hero-actions .menu-status { flex-grow: 1; flex-shrink: 1; margin-left: 20px; margin-right: 20px; }
+
+/* ---------- Upgrades ---------- */
+
+.menu-upgrade-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.rtl .menu-upgrade-grid { flex-direction: row-reverse; }
+
+.menu-upgrade {
+    width: 32.5%;
+    min-width: 400px;
+    flex-grow: 1;
+    margin: 0 6px 14px 6px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    background-color: rgba(38, 48, 61, 0.75);
+    border-width: 2px;
+    border-color: rgb(62, 70, 82);
+}
+
+.menu-upgrade--maxed { border-color: rgb(165, 122, 51); }
+
+.menu-upgrade-top { flex-direction: row; align-items: center; }
+.rtl .menu-upgrade-top { flex-direction: row-reverse; }
+
+.menu-upgrade-icon {
+    width: 64px; height: 64px;
+    flex-shrink: 0;
+    margin-right: 14px;
+    border-radius: 10px;
+    -unity-background-scale-mode: scale-to-fit;
+    background-color: rgba(30, 24, 19, 0.6);
+}
+
+.rtl .menu-upgrade-icon { margin-right: 0; margin-left: 14px; }
+
+.menu-upgrade-text { flex-grow: 1; flex-shrink: 1; }
+.menu-upgrade-name { font-size: 28px; -unity-font-style: bold; color: rgb(244, 213, 126); white-space: normal; }
+.menu-upgrade-desc { font-size: 20px; color: rgb(216, 199, 161); white-space: normal; }
+.rtl .menu-upgrade-name, .rtl .menu-upgrade-desc, .rtl .menu-upgrade-effect { -unity-text-align: upper-right; }
+
+.menu-upgrade-rankline { flex-direction: row; align-items: center; margin-top: 10px; }
+.rtl .menu-upgrade-rankline { flex-direction: row-reverse; }
+
+.menu-pips { flex-direction: row; flex-grow: 1; }
+.rtl .menu-pips { flex-direction: row-reverse; }
+
+.menu-pip {
+    width: 30px; height: 14px;
+    margin-right: 6px;
+    border-radius: 3px;
+    border-width: 2px;
+    border-color: rgb(106, 75, 32);
+    background-color: rgba(18, 14, 11, 0.6);
+}
+
+.rtl .menu-pip { margin-right: 0; margin-left: 6px; }
+
+.menu-pip--filled { background-color: rgb(244, 213, 126); border-color: rgb(214, 172, 94); }
+
+.menu-upgrade-rank { font-size: 20px; color: rgb(216, 199, 161); }
+
+.menu-upgrade-effect { font-size: 22px; color: rgb(238, 228, 204); margin-top: 6px; white-space: normal; }
+.menu-upgrade-effect--next { color: rgb(143, 210, 122); margin-top: 2px; }
+
+.menu-upgrade-buy { margin-top: 10px; }
+
+/* ---------- Settings ---------- */
+
+.menu-settings-frame { padding: 16px 28px; }
+
+.menu-setting {
+    flex-direction: row;
+    align-items: center;
+    min-height: 66px;
+    padding: 6px 16px;
+    margin: 2px 4px;
+    border-radius: 8px;
+    border-width: 2px;
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.rtl .menu-setting { flex-direction: row-reverse; }
+
+.menu-setting:hover { background-color: rgba(62, 77, 96, 0.5); }
+.menu-setting:focus { border-color: rgb(244, 213, 126); background-color: rgba(62, 77, 96, 0.8); }
+
+.menu-setting-label { flex-grow: 1; flex-shrink: 1; font-size: 26px; color: rgb(238, 228, 204); white-space: normal; }
+.menu-setting-hint { font-size: 22px; color: rgb(216, 199, 161); margin-right: 20px; }
+.rtl .menu-setting-label { -unity-text-align: middle-right; }
+.rtl .menu-setting-hint { margin-right: 0; margin-left: 20px; }
+
+.menu-setting-control {
+    flex-direction: row;
+    align-items: center;
+    width: 46%;
+    max-width: 560px;
+    min-width: 300px;
+    flex-shrink: 0;
+}
+
+.rtl .menu-setting-control { flex-direction: row-reverse; }
+
+.menu-setting-value { font-size: 24px; -unity-font-style: bold; color: rgb(244, 213, 126); min-width: 84px; -unity-text-align: middle-center; }
+
+.menu-slider { flex-grow: 1; margin: 0 10px; }
+.menu-slider #unity-tracker { background-color: rgba(18, 14, 11, 0.8); border-color: rgb(106, 75, 32); height: 10px; margin-top: -5px; border-radius: 5px; }
+.menu-slider #unity-fill { background-color: rgb(214, 172, 94); border-radius: 5px; }
+.menu-slider #unity-dragger { width: 28px; height: 28px; margin-top: -14px; border-radius: 14px; background-color: rgb(238, 228, 204); border-color: rgb(106, 75, 32); border-width: 2px; }
+.menu-slider #unity-drag-container { height: 44px; }
+.menu-setting:focus .menu-slider #unity-dragger { background-color: rgb(244, 213, 126); }
+
+.menu-check {
+    width: 40px; height: 40px;
+    border-radius: 6px;
+    border-width: 3px;
+    border-color: rgb(165, 122, 51);
+    background-color: rgba(18, 14, 11, 0.8);
+    align-items: center;
+    justify-content: center;
+    margin: 0 10px;
+}
+
+.menu-check-mark {
+    width: 20px; height: 20px;
+    border-radius: 3px;
+    background-color: rgb(244, 213, 126);
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.1s;
+}
+
+.menu-setting--on .menu-check-mark { opacity: 1; }
+
+.menu-arrow {
+    width: 52px; height: 52px;
+    border-radius: 26px;
+    background-color: rgba(18, 14, 11, 0.8);
+    border-width: 2px;
+    border-color: rgb(106, 75, 32);
+}
+
+.menu-arrow:hover { border-color: rgb(244, 213, 126); }
+.menu-arrow:active { scale: 0.92 0.92; }
+
+.menu-arrow {
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-align: middle-center;
+    padding: 0;
+}
+
+.menu-cycle-value { flex-grow: 1; flex-shrink: 1; margin: 0 8px; white-space: normal; }
+
+.menu-setting--action { min-height: 80px; }
+
+/* Settings as an overlay (SettingsPanel.Open) */
+.menu-settings-panel {
+    width: 82%;
+    max-width: 1280px;
+    max-height: 92%;
+    min-width: 0;
+    padding: 40px 44px 32px 44px;
+    background-image: url("../../Art/Generated/ui/ui_panel_dark.png");
+    -unity-slice-left: 40; -unity-slice-right: 40; -unity-slice-top: 40; -unity-slice-bottom: 40;
+    background-color: rgba(30, 24, 19, 0.92);
+    color: rgb(238, 228, 204);
+}
+
+.menu-settings-panel .ao-title { color: rgb(244, 213, 126); margin-bottom: 10px; }
+.menu-settings-panel .menu-scroll { flex-shrink: 1; }
+.menu-settings-panel .menu-button--back { align-self: center; margin-top: 16px; }
+
+/* ---------- Credits ---------- */
+
+.menu-credits-frame { padding: 24px 40px; }
+
+.menu-credits-line {
+    font-size: 24px;
+    color: rgb(238, 228, 204);
+    white-space: normal;
+    margin-bottom: 6px;
+}
+
+.rtl .menu-credits-line, .rtl .menu-section-title { -unity-text-align: upper-right; }
+
+/* ---------- Confirmation dialog (on the game.uss parchment panel) ---------- */
+
+.menu-dialog {
+    width: 760px;
+    max-width: 90%;
+    min-width: 0;
+}
+
+.menu-dialog-title { white-space: normal; }
+
+.menu-dialog-body {
+    font-size: 28px;
+    color: rgb(43, 35, 29);
+    white-space: normal;
+    -unity-text-align: middle-center;
+    margin-bottom: 18px;
+}
+
+.menu-dialog-buttons { flex-direction: row; justify-content: center; }
+.rtl .menu-dialog-buttons { flex-direction: row-reverse; }
+
+.menu-dialog-button { flex-grow: 1; flex-basis: 0; margin: 10px 10px 0 10px; }
+
+/* ---------- Touch controls ---------- */
+
+.touch-layer {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+}
+
+.touch-zone {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+}
+
+.touch-stick-hint {
+    position: absolute;
+    left: 110px; bottom: 90px;
+    width: 180px; height: 180px;
+    border-radius: 90px;
+    border-width: 4px;
+    border-color: rgba(238, 228, 204, 0.22);
+    background-color: rgba(18, 14, 11, 0.12);
+}
+
+.touch-stick-base {
+    position: absolute;
+    border-radius: 120px;
+    border-width: 4px;
+    border-color: rgba(238, 228, 204, 0.45);
+    background-color: rgba(18, 14, 11, 0.3);
+    align-items: center;
+    justify-content: center;
+}
+
+.touch-stick-knob {
+    width: 104px; height: 104px;
+    border-radius: 52px;
+    background-color: rgba(238, 228, 204, 0.6);
+    border-width: 4px;
+    border-color: rgba(106, 75, 32, 0.9);
+}
+
+.touch-items {
+    position: absolute;
+    right: 28px; bottom: 24px;
+}
+
+.touch-items-row { flex-direction: row; justify-content: flex-end; }
+
+.touch-item {
+    width: 112px; height: 112px;
+    margin: 8px;
+    border-radius: 18px;
+    background-color: rgba(30, 24, 19, 0.65);
+    background-image: url("../../Art/Generated/ui/ui_icon_frame.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    align-items: center;
+    justify-content: center;
+    transition-property: scale, opacity;
+    transition-duration: 0.1s;
+}
+
+.touch-item-icon { width: 80px; height: 80px; -unity-background-scale-mode: scale-to-fit; }
+.touch-item-icon--missing { width: 44px; height: 44px; border-radius: 22px; background-color: rgba(152, 163, 174, 0.5); }
+
+.touch-item-count {
+    position: absolute;
+    right: 10px; bottom: 4px;
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    -unity-text-outline-width: 1.5px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.touch-item--empty .touch-item-icon { opacity: 0.3; }
+.touch-item--empty .touch-item-count { color: rgb(150, 140, 120); }
+.touch-item--unassigned { opacity: 0.4; }
+
+.touch-pause {
+    position: absolute;
+    right: 28px; top: 132px;
+    width: 96px; height: 96px;
+    border-radius: 18px;
+    background-color: rgba(38, 48, 61, 0.8);
+    border-width: 3px;
+    border-color: rgb(106, 75, 32);
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    transition-property: scale;
+    transition-duration: 0.1s;
+}
+
+.touch-pause-bar { width: 14px; height: 44px; margin: 0 7px; border-radius: 3px; background-color: rgb(238, 228, 204); }
+
+.touch-button--pressed { scale: 0.9 0.9; }
+
+/* ---------- Visual pass: logo on the title page, painted background, livelier controls ---------- */
+.menu-background { -unity-background-scale-mode: scale-and-crop; }
+.menu-eclipse { display: none; }
+.menu-logo {
+    width: 640px; height: 400px;
+    margin-bottom: 18px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+.menu-buttons { width: 460px; }
+.menu-button { transition-property: scale, color; transition-duration: 0.1s; }
+.menu-button:hover { scale: 1.03 1.03; color: rgb(244, 213, 126); }
+.menu-button--primary { height: 76px; font-size: 34px; }
+.menu-button--inline.menu-button--primary { height: 64px; font-size: 28px; }
+.menu-frame { background-color: rgba(18, 14, 22, 0.62); }
+.menu-hero-card { border-radius: 10px; transition-property: background-color, border-color; transition-duration: 0.1s; }
+.menu-hero-thumb { border-radius: 8px; }
+.menu-portrait { border-radius: 10px; }
+.menu-coins { background-color: rgba(18, 14, 22, 0.8); }

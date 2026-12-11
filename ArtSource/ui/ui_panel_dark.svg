@@ -1,0 +1,159 @@
+<!-- ui_panel_dark : 9-slice dark panel (HUD, overlays) in the same blackened-iron frame as
+     ui_panel_parchment, with forged brass L-brackets on the corners.
+     Slice 40/40/40/40 (l t r b). Edge strips hold only straight bands and perpendicular gradients,
+     so they stretch cleanly; brackets, rivets and corner vignettes stay inside the 40 px corners.
+     Centre: flat oath_800 field, shadow_deep vignette at the edges, 1 px brass_700 inner rule.
+     Light from the upper left.
+     palette: ink #1E1813, shadow_deep #2B231D, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E,
+              oath_800 #26303D, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"
+     data-asset="ui_panel_dark" data-slice="40 40 40 40">
+  <defs>
+    <clipPath id="ui_panel_dark-slab"><rect x="5" y="5" width="182" height="182" rx="6"/></clipPath>
+    <clipPath id="ui_panel_dark-cap">
+      <path d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    </clipPath>
+
+    <!-- rounded iron bars, lit half toward the light -->
+    <linearGradient id="ui_panel_dark-bar-t" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="14">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-bar-b" gradientUnits="userSpaceOnUse" x1="0" y1="178" x2="0" y2="187">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-bar-l" gradientUnits="userSpaceOnUse" x1="5" y1="0" x2="14" y2="0">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-bar-r" gradientUnits="userSpaceOnUse" x1="178" y1="0" x2="187" y2="0">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+
+    <!-- shadow_deep vignette: linear on the edge strips, radial around each slice corner -->
+    <linearGradient id="ui_panel_dark-vig-t" gradientUnits="userSpaceOnUse" x1="0" y1="17" x2="0" y2="40">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0.85"/><stop offset="1" stop-color="#2B231D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-vig-b" gradientUnits="userSpaceOnUse" x1="0" y1="175" x2="0" y2="152">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0.85"/><stop offset="1" stop-color="#2B231D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-vig-l" gradientUnits="userSpaceOnUse" x1="17" y1="0" x2="40" y2="0">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0.85"/><stop offset="1" stop-color="#2B231D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-vig-r" gradientUnits="userSpaceOnUse" x1="175" y1="0" x2="152" y2="0">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0.85"/><stop offset="1" stop-color="#2B231D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ui_panel_dark-vig-tl" gradientUnits="userSpaceOnUse" cx="40" cy="40" r="23">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0"/><stop offset="1" stop-color="#2B231D" stop-opacity="0.85"/>
+    </radialGradient>
+    <radialGradient id="ui_panel_dark-vig-tr" gradientUnits="userSpaceOnUse" cx="152" cy="40" r="23">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0"/><stop offset="1" stop-color="#2B231D" stop-opacity="0.85"/>
+    </radialGradient>
+    <radialGradient id="ui_panel_dark-vig-bl" gradientUnits="userSpaceOnUse" cx="40" cy="152" r="23">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0"/><stop offset="1" stop-color="#2B231D" stop-opacity="0.85"/>
+    </radialGradient>
+    <radialGradient id="ui_panel_dark-vig-br" gradientUnits="userSpaceOnUse" cx="152" cy="152" r="23">
+      <stop offset="0" stop-color="#2B231D" stop-opacity="0"/><stop offset="1" stop-color="#2B231D" stop-opacity="0.85"/>
+    </radialGradient>
+
+    <!-- shadow cast by the top and left bars onto the recessed field -->
+    <linearGradient id="ui_panel_dark-cast-t" gradientUnits="userSpaceOnUse" x1="0" y1="17" x2="0" y2="24">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.5"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_dark-cast-l" gradientUnits="userSpaceOnUse" x1="17" y1="0" x2="24" y2="0">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.5"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== iron frame slab: ink outline 3 px visible ===== -->
+  <rect x="5" y="5" width="182" height="182" rx="6" fill="#262B33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <g clip-path="url(#ui_panel_dark-slab)">
+    <!-- top: rounded bar, lit rim, groove, bead -->
+    <rect x="0" y="5" width="192" height="9" fill="url(#ui_panel_dark-bar-t)"/>
+    <rect x="0" y="5.5" width="192" height="1" fill="#66717E"/>
+    <rect x="0" y="14" width="192" height="1.5" fill="#1E1813"/>
+    <rect x="0" y="15.5" width="192" height="1.5" fill="#3E4652"/>
+    <!-- bottom -->
+    <rect x="0" y="178" width="192" height="9" fill="url(#ui_panel_dark-bar-b)"/>
+    <rect x="0" y="178" width="192" height="1" fill="#66717E" opacity="0.6"/>
+    <rect x="0" y="176.5" width="192" height="1.5" fill="#1E1813"/>
+    <rect x="0" y="175" width="192" height="1.5" fill="#3E4652"/>
+    <!-- left -->
+    <rect x="5" y="0" width="9" height="192" fill="url(#ui_panel_dark-bar-l)"/>
+    <rect x="5.5" y="0" width="1" height="192" fill="#66717E"/>
+    <rect x="14" y="0" width="1.5" height="192" fill="#1E1813"/>
+    <rect x="15.5" y="0" width="1.5" height="192" fill="#3E4652"/>
+    <!-- right -->
+    <rect x="178" y="0" width="9" height="192" fill="url(#ui_panel_dark-bar-r)"/>
+    <rect x="178" y="0" width="1" height="192" fill="#66717E" opacity="0.6"/>
+    <rect x="176.5" y="0" width="1.5" height="192" fill="#1E1813"/>
+    <rect x="175" y="0" width="1.5" height="192" fill="#3E4652"/>
+  </g>
+
+  <!-- ===== recessed dark field ===== -->
+  <rect x="17" y="17" width="158" height="158" fill="#26303D"/>
+  <rect x="40" y="17" width="112" height="23" fill="url(#ui_panel_dark-vig-t)"/>
+  <rect x="40" y="152" width="112" height="23" fill="url(#ui_panel_dark-vig-b)"/>
+  <rect x="17" y="40" width="23" height="112" fill="url(#ui_panel_dark-vig-l)"/>
+  <rect x="152" y="40" width="23" height="112" fill="url(#ui_panel_dark-vig-r)"/>
+  <rect x="17" y="17" width="23" height="23" fill="url(#ui_panel_dark-vig-tl)"/>
+  <rect x="152" y="17" width="23" height="23" fill="url(#ui_panel_dark-vig-tr)"/>
+  <rect x="17" y="152" width="23" height="23" fill="url(#ui_panel_dark-vig-bl)"/>
+  <rect x="152" y="152" width="23" height="23" fill="url(#ui_panel_dark-vig-br)"/>
+  <rect x="17" y="17" width="158" height="7" fill="url(#ui_panel_dark-cast-t)"/>
+  <rect x="17" y="24" width="7" height="151" fill="url(#ui_panel_dark-cast-l)"/>
+  <rect x="17.75" y="17.75" width="156.5" height="156.5" fill="none" stroke="#1E1813" stroke-width="1.5"/>
+  <!-- 1 px brass inner rule -->
+  <rect x="23.5" y="23.5" width="145" height="145" fill="none" stroke="#6A4B20" stroke-width="1"/>
+
+  <!-- ===== brass L-brackets (top-left authored; the others are mirrored groups whose
+       shading offsets are flipped so the light stays upper-left) ===== -->
+  <g>
+    <path transform="translate(1.5 1.5)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <g clip-path="url(#ui_panel_dark-cap)">
+      <rect x="0" y="0" width="40" height="40" fill="#D6AC5E"/>
+      <path transform="translate(1.3 1.3)" fill="#A57A33" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+      <path transform="translate(-1.6 -1.6)" fill="#6A4B20" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    </g>
+  </g>
+  <g transform="matrix(-1 0 0 1 192 0)">
+    <path transform="translate(-1.5 1.5)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <g clip-path="url(#ui_panel_dark-cap)">
+      <rect x="0" y="0" width="40" height="40" fill="#D6AC5E"/>
+      <path transform="translate(-1.3 1.3)" fill="#A57A33" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+      <path transform="translate(1.6 -1.6)" fill="#6A4B20" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    </g>
+  </g>
+  <g transform="matrix(1 0 0 -1 0 192)">
+    <path transform="translate(1.5 -1.5)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <g clip-path="url(#ui_panel_dark-cap)">
+      <rect x="0" y="0" width="40" height="40" fill="#D6AC5E"/>
+      <path transform="translate(1.3 -1.3)" fill="#A57A33" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+      <path transform="translate(-1.6 1.6)" fill="#6A4B20" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    </g>
+  </g>
+  <g transform="matrix(-1 0 0 -1 192 192)">
+    <path transform="translate(-1.5 -1.5)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    <g clip-path="url(#ui_panel_dark-cap)">
+      <rect x="0" y="0" width="40" height="40" fill="#D6AC5E"/>
+      <path transform="translate(-1.3 -1.3)" fill="#A57A33" d="M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+      <path transform="translate(1.6 1.6)" fill="#6A4B20" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M8,3.5 L25,3.5 C28,3.5 30,5 32,7.5 L35,10 L32,12.5 C30,15 28,16.5 25,16.5 L20,16.5 C18,16.5 16.5,18 16.5,20 L16.5,25 C16.5,28 15,30 12.5,32 L10,35 L7.5,32 C5,30 3.5,28 3.5,25 L3.5,8 C3.5,5.5 5.5,3.5 8,3.5 Z"/>
+    </g>
+  </g>
+
+  <!-- ===== domed brass rivets: boss rivet in the corner + one in each spear arm ===== -->
+  <g transform="translate(10 10)"><circle cx="1" cy="1.1" r="3.7" fill="#1E1813" opacity="0.45"/><circle r="3.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.6" cy="-0.6" r="2.5" fill="#A57A33"/><circle cx="-1.2" cy="-1.2" r="1.1" fill="#D6AC5E"/></g>
+  <g transform="translate(182 10)"><circle cx="1" cy="1.1" r="3.7" fill="#1E1813" opacity="0.45"/><circle r="3.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.6" cy="-0.6" r="2.5" fill="#A57A33"/><circle cx="-1.2" cy="-1.2" r="1.1" fill="#D6AC5E"/></g>
+  <g transform="translate(10 182)"><circle cx="1" cy="1.1" r="3.7" fill="#1E1813" opacity="0.45"/><circle r="3.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.6" cy="-0.6" r="2.5" fill="#A57A33"/><circle cx="-1.2" cy="-1.2" r="1.1" fill="#D6AC5E"/></g>
+  <g transform="translate(182 182)"><circle cx="1" cy="1.1" r="3.7" fill="#1E1813" opacity="0.45"/><circle r="3.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.6" cy="-0.6" r="2.5" fill="#A57A33"/><circle cx="-1.2" cy="-1.2" r="1.1" fill="#D6AC5E"/></g>
+  <g transform="translate(25 10)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(10 25)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(167 10)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(182 25)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(25 182)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(10 167)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(167 182)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+  <g transform="translate(182 167)"><circle cx="0.8" cy="0.9" r="2.3" fill="#1E1813" opacity="0.45"/><circle r="2.2" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.45" cy="-0.45" r="1.5" fill="#A57A33"/><circle cx="-0.8" cy="-0.8" r="0.7" fill="#D6AC5E"/></g>
+</svg>

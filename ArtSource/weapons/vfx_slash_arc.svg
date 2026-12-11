@@ -1,0 +1,38 @@
+<!-- vfx_slash_arc : wide sweep slash (Iron War Mace and other sweeps). A 180-degree crescent arc on the right of the
+     pivot, from straight up, through straight ahead (+x), to straight down; pivot (data-anchor) at the swing centre
+     (128, 128). Crisp crescent layers: faint holy_white outer glow, steel_100 body, holy_white core along the outer
+     edge, a thin steel_300 inner edge line and a star glint at the leading (lower) end. Built almost entirely
+     from near-white tones so the game can tint it per weapon. Swing reads top to bottom (brighter lower half).
+     Player effect: no ink outline, partly translucent.
+     palette: steel_100 #D2D9DE, steel_300 #98A3AE, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="vfx_slash_arc" data-anchor="128 128">
+  <defs>
+    <linearGradient id="vfx_slash_arc-glow" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="252">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="0.03"/><stop offset="1" stop-color="#FFF6DE" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="vfx_slash_arc-body" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="246">
+      <stop offset="0" stop-color="#D2D9DE" stop-opacity="0.25"/><stop offset="1" stop-color="#D2D9DE" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="vfx_slash_arc-core" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="244">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="0.35"/><stop offset="1" stop-color="#FFF6DE" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer glow -->
+  <path d="M128,4 A124,124 0 0 1 128,252 A140,140 0 0 0 128,4 Z" fill="url(#vfx_slash_arc-glow)"/>
+  <!-- steel body -->
+  <path d="M128,10 A118,118 0 0 1 128,246 A123.1,123.1 0 0 0 128,10 Z" fill="url(#vfx_slash_arc-body)"/>
+  <!-- holy_white core on the outer edge -->
+  <path d="M128,12 A116,116 0 0 1 128,244 A117,117 0 0 0 128,12 Z" fill="url(#vfx_slash_arc-core)"/>
+  <path d="M128,12 A116,116 0 0 1 128,244 A119.5,119.5 0 0 0 128,12 Z" fill="url(#vfx_slash_arc-core)"/>
+  <!-- inner edge line -->
+  <path d="M182,46 A100,100 0 0 1 182,210" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" opacity="0.6"/>
+  <!-- speed streaks -->
+  <path d="M206,70 A96,96 0 0 1 214,150" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <!-- leading glint -->
+  <g transform="translate(186 230)">
+    <path d="M0,-16 C1.2,-5 3.5,-2.5 13,0 C3.5,2.5 1.2,5 0,16 C-1.2,5 -3.5,2.5 -13,0 C-3.5,-2.5 -1.2,-5 0,-16 Z" fill="#F4D57E" opacity="0.7"/>
+    <path d="M0,-10 C0.8,-3 2.2,-1.6 8,0 C2.2,1.6 0.8,3 0,10 C-0.8,3 -2.2,1.6 -8,0 C-2.2,-1.6 -0.8,-3 0,-10 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

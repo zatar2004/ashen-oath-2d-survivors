@@ -1,0 +1,321 @@
+<!-- enemy_crescent_reaver : Crescent Reaver, returning-weapon enemy (rig master, 256 canvas, faces screen-right).
+     Lean raider: dark hood framing a pale steel skull face guard (deep eye sockets with faint green glints,
+     nose notch, teeth grille); long tattered cape, dark grey outside with a dark crimson lining; fitted
+     leather jerkin with a studded harness strap, belt and split leather tassets, a torn crimson sash at the
+     hip; one curved iron pauldron on the near shoulder, cloth sleeves, leather bracers and gloves, wrapped
+     trousers, iron knee guards and greaves, pointed leather boots. A large steel crescent blade with a
+     D-handle and a crimson rag is held forward at waist height in the near hand, ready to throw.
+     Light from the upper left; far limbs one ramp step darker.
+     Proportion skeleton (~180 px tall, ~5.6 heads, lean):
+       hood top 47 | eye sockets 68 | jaw 84-86 (hood edge 88) | neck 82-90 | shoulders 88-92
+       chest widest 100 (w 46) | waist / belt 126-134 (w 38) | hips / crotch 142-146 | tassets to 158
+       knees 180 | greaves 185-211 | ankles 212 | soles 224 | cape hem 176-188 behind the legs
+     Joints: cape 126 86, neck 130 84, near shoulder 112 92, far shoulder 144 92, near hip 118 144,
+     far hip 138 143, near hand / crescent grip 147 128. Ground anchor 128 224.
+     Construction: one ink underlay (stroke 6 = 3 px visible) per part layer, 1.5 px darker inner lines.
+     palette: ink #1E1813, shadow_deep #2B231D, stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F,
+              earth_800 #3A2D22, earth_600 #56412F, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E,
+              steel_300 #98A3AE, steel_100 #D2D9DE, leather_600 #643F28, leather_400 #8E5E3B,
+              crimson_800 #4E1717, crimson_600 #7E2622, crimson_400 #B03E33, corruption_500 #7DAA4E,
+              corruption_300 #B6D774 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="enemy_crescent_reaver" data-anchor="128 224" data-rig="humanoid">
+  <defs>
+    <linearGradient id="enemy_crescent_reaver-cape-grad" gradientUnits="userSpaceOnUse" x1="96" y1="88" x2="124" y2="180"><stop offset="0" stop-color="#4E4A45"/><stop offset="1" stop-color="#353230"/></linearGradient>
+    <clipPath id="enemy_crescent_reaver-k-cape-1"><path d="M114,84 C106,88 101,97 99,110 C97,126 94,144 89,160 C86,166 83,172 80.4,180 L86.4,176 L88.6,187.4 L97.6,177.4 L101.6,188.6 L105.6,178.6 L110.6,186.4 L113.4,176.4 L118.6,182.6 L120.4,172.4 L126,177 C127,160 128,140 130,120 L142,92 C138,85 126,82 114,84 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-back-1"><path d="M137.6,93 C137,102 138,110 140,117 L151.4,116 C152.4,109 152.8,101 152.2,93 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-back-2"><path d="M140.6,119 C142.4,114.8 149,113.6 152.4,115.6 C154.6,121.6 156.6,127 158,133 L149.6,136 C146.4,130.6 143,125 140.6,119 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-back-3"><path d="M149.4,131.6 C152.6,129.8 157.8,130.2 160.2,132.6 C162.2,135 161.8,139.4 159.4,141.2 C156.6,143 151.8,142.6 149.8,140.6 C147.8,138.6 147.6,133.8 149.4,131.6 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-back-1"><path d="M129,140 C129,135.6 133,134 138,134 C143.4,134 147.4,136 147.4,140.6 C148,152 146.6,166 144.6,180 L131.6,181 C129.6,167 128.6,153 129,140 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-back-2"><path d="M131.4,185 L144.4,185 C145.2,193 144.6,202 143.4,211 L133.6,211 C131.4,202 130.6,193 131.4,185 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-back-3"><path d="M132.6,207 L144,207 C147.6,209.4 151,211.8 154.4,214 C157.4,215.8 158.6,219 157.6,223.6 L131,223.6 C129.6,222.4 129.2,218 129.8,214 C130.2,210.6 131.2,208.6 132.6,207 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-back-4"><path d="M130,177 C132.4,173.4 141,173 144.6,176.4 C146.4,180 145.6,185.6 142,187.6 C138,189.6 132.4,189 130.4,185.6 C129.4,183 129.4,179.6 130,177 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-front-1"><path d="M109,140 C109,135.6 113,134 118,134 C123.4,134 127.4,136 127.4,140.6 C128,152 126.6,166 124.6,180 L111.6,181 C109.6,167 108.6,153 109,140 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-front-2"><path d="M111.4,185 L124.4,185 C125.2,193 124.6,202 123.4,211 L113.6,211 C111.4,202 110.6,193 111.4,185 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-front-3"><path d="M112.6,207 L124,207 C127.6,209.4 131,211.8 134.4,214 C137.4,215.8 138.6,219 137.6,223.6 L111,223.6 C109.6,222.4 109.2,218 109.8,214 C110.2,210.6 111.2,208.6 112.6,207 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-leg-front-4"><path d="M110,177 C112.4,173.4 121,173 124.6,176.4 C126.4,180 125.6,185.6 122,187.6 C118,189.6 112.4,189 110.4,185.6 C109.4,183 109.4,179.6 110,177 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-torso-1"><path d="M106,128 C109,130 112,131 114,132 L115,146 L112,151 L110.6,144.4 L107.6,154 L106,143.6 L103,148.4 C102.6,141 103.6,133 106,128 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-torso-2"><path d="M109,132 C120,135 136,135 147,131 C148.6,140 150,148 150.6,156 L146,157.4 L144,152 L141,158 L137.4,152.4 L134,158.6 L130.4,152.6 L127,158.4 L123.4,152.4 L120,158 L116.6,152.4 L113,157 L108.6,155 C108,147 108.2,139 109,132 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-torso-3"><path d="M112,88 C120,85 136,85 145,88 C150,92 152,99 151.6,106 C151,114 148.6,120 147.4,128 L109,128 C107,120 105.6,111 106,103 C106.4,96 108.4,91 112,88 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-torso-4"><path d="M113,89.6 L119.6,87.4 C129.6,99.6 139.6,111.6 149.6,123 L147.4,128 C136.6,116.4 125,103.4 113,89.6 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-torso-5"><path d="M108.4,126 C120,129.6 136,129.6 148.4,125.6 L149.2,132.4 C136,136.4 120,136.4 108.6,133 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-torso-6"><path d="M117,84.4 C123,82.4 134,82.4 140,84.6 L142.4,91.6 C135,94 122,94 114.6,91.4 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-head-1"><path d="M112,86 C107,78 106,68 109,60 C110.6,54.6 113.2,50 117,46.4 C119.6,47.8 122.4,47.8 125.4,47.2 C132,46.4 139,47.8 144,52 C148,56 150,61 150.4,66 C151,71 150,76 148,80 C146,84 142,87 137,88.6 C128,90.6 119,90 112,86 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-head-2"><path d="M135.6,61 C140,59.8 145,60.4 148.6,62.6 C150,66 150.4,69.4 150,72 C151.6,73.4 151.8,75.2 150.6,76.4 C150.8,79 150,81.6 148,83.6 C144.8,85.6 140.4,85.8 137,84.4 C135,77 134.6,69 135.6,61 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-weapon-1"><path d="M-10,-34 A34.06,34.06 0 0 1 -10,34 A38.9,38.9 0 0 0 -10,-34 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-weapon-2"><path d="M-2.4,-14.4 C-1,-15 1,-15 2.4,-14.4 L2.6,14.4 C1,15 -1,15 -2.6,14.4 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-weapon-3"><path d="M-1.6,14.4 C-3,18.4 -5.6,22.4 -9.6,25.4 L-7,26.4 L-8.6,30 C-3.6,26.8 -0.6,22.4 1,16.4 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-front-1"><path d="M104,96 C103.4,105 105,113 107.8,121 L119,120.4 C119.4,112 118.8,104 117.2,96 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-front-2"><path d="M108,119.6 C108.6,115.4 113.6,113.6 118,115 C124.6,117.6 132,120.4 142.4,122.6 L140.6,131.6 C130,130.4 121,128.4 113,125.6 C110.4,124.6 108.6,122.4 108,119.6 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-front-3"><path d="M141,122.8 C144.2,121 149.6,121.4 152,123.8 C154,126.2 153.6,130.6 151.2,132.4 C148.4,134.2 143.4,133.8 141.4,131.8 C139.4,129.8 139.2,125 141,122.8 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-front-4"><path d="M101.2,93.4 C107.6,96 114,97.6 120.6,99 C119.8,102 117.6,104.2 114.8,105 C109.6,104 105,102.4 102.6,101 C101.4,98.6 101,96 101.2,93.4 Z"/></clipPath>
+    <clipPath id="enemy_crescent_reaver-k-arm-front-5"><path d="M100.6,95 C99,88.6 101.4,82.4 107,79.4 C110.4,77.6 114,77.2 117.2,78 L121.6,71.6 C123.2,74 123.8,77.4 123.2,81.2 C125,83.6 125.4,87.4 124.4,91.4 C124,95 122.6,97.6 120.4,99.6 C114,98.4 107.4,96.8 100.6,95 Z"/></clipPath>
+  </defs>
+  <!-- ground shadow placement reference (not exported as a part) -->
+  <g id="shadow"><ellipse cx="129" cy="224" rx="23" ry="6.5" fill="#1E1813" opacity="0.35"/></g>
+  <!-- TATTERED CAPE (behind everything) -->
+  <g id="part-cape" data-pivot="126 86" data-parent="torso" data-z="0">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M114,84 C106,88 101,97 99,110 C97,126 94,144 89,160 C86,166 83,172 80.4,180 L86.4,176 L88.6,187.4 L97.6,177.4 L101.6,188.6 L105.6,178.6 L110.6,186.4 L113.4,176.4 L118.6,182.6 L120.4,172.4 L126,177 C127,160 128,140 130,120 L142,92 C138,85 126,82 114,84 Z"/>
+   </g>
+   <!-- cape -->
+   <path d="M114,84 C106,88 101,97 99,110 C97,126 94,144 89,160 C86,166 83,172 80.4,180 L86.4,176 L88.6,187.4 L97.6,177.4 L101.6,188.6 L105.6,178.6 L110.6,186.4 L113.4,176.4 L118.6,182.6 L120.4,172.4 L126,177 C127,160 128,140 130,120 L142,92 C138,85 126,82 114,84 Z" fill="url(#enemy_crescent_reaver-cape-grad)"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-cape-1)">
+    <path d="M98,112 C96,130 92,148 86,166 L84,190 L95,190 C96,170 98,150 101.6,130 C102.6,122 103.6,116 105,111 Z" fill="#4E1717"/>
+    <path d="M110,90 C104,96 101,104 100,114 C99.6,108 100.6,100 104,94 Z" fill="#6D675F"/>
+    <path d="M118,150 C121,148.4 124,149.6 124.4,152.4 C122,154.6 118.6,153.6 118,150 Z" fill="#353230"/>
+    <path d="M108,104 C106,124 104,148 103.6,176" fill="none" stroke="#353230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M117,100 C115,124 115.6,150 118,178" fill="none" stroke="#353230" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112.4,112 C111.6,130 111.6,150 112.6,170" fill="none" stroke="#6D675F" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+   </g>
+  </g>
+  <!-- FAR ARM: cloth sleeve, bracer, glove (one step darker) -->
+  <g id="part-arm-back" data-pivot="144 92" data-parent="torso" data-z="5">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M137.6,93 C137,102 138,110 140,117 L151.4,116 C152.4,109 152.8,101 152.2,93 Z"/>
+    <path d="M140.6,119 C142.4,114.8 149,113.6 152.4,115.6 C154.6,121.6 156.6,127 158,133 L149.6,136 C146.4,130.6 143,125 140.6,119 Z"/>
+    <path d="M149.4,131.6 C152.6,129.8 157.8,130.2 160.2,132.6 C162.2,135 161.8,139.4 159.4,141.2 C156.6,143 151.8,142.6 149.8,140.6 C147.8,138.6 147.6,133.8 149.4,131.6 Z"/>
+   </g>
+   <path d="M137.6,93 C137,102 138,110 140,117 L151.4,116 C152.4,109 152.8,101 152.2,93 Z" fill="#353230"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-back-1)">
+    <path d="M139.2,98 C139,104 139.6,110 141,115 L142.8,115 C141.6,110 141.2,104 141.4,98 Z" fill="#4E4A45"/>
+   </g>
+   <path d="M140.6,119 C142.4,114.8 149,113.6 152.4,115.6 C154.6,121.6 156.6,127 158,133 L149.6,136 C146.4,130.6 143,125 140.6,119 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-back-2)">
+    <path d="M142.4,120.6 L148.6,118.4 M144.6,125.6 L151,123.2" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M149.4,131.6 C152.6,129.8 157.8,130.2 160.2,132.6 C162.2,135 161.8,139.4 159.4,141.2 C156.6,143 151.8,142.6 149.8,140.6 C147.8,138.6 147.6,133.8 149.4,131.6 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-back-3)">
+    <path d="M150.4,133.6 C151.8,132 154,131.4 156,131.6" fill="none" stroke="#643F28" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- FAR LEG: wrapped trousers, iron knee guard and greave, pointed boot (one step darker) -->
+  <g id="part-leg-back" data-pivot="138 143" data-parent="root" data-z="10">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M129,140 C129,135.6 133,134 138,134 C143.4,134 147.4,136 147.4,140.6 C148,152 146.6,166 144.6,180 L131.6,181 C129.6,167 128.6,153 129,140 Z"/>
+    <path d="M131.4,185 L144.4,185 C145.2,193 144.6,202 143.4,211 L133.6,211 C131.4,202 130.6,193 131.4,185 Z"/>
+    <path d="M132.6,207 L144,207 C147.6,209.4 151,211.8 154.4,214 C157.4,215.8 158.6,219 157.6,223.6 L131,223.6 C129.6,222.4 129.2,218 129.8,214 C130.2,210.6 131.2,208.6 132.6,207 Z"/>
+    <path d="M130,177 C132.4,173.4 141,173 144.6,176.4 C146.4,180 145.6,185.6 142,187.6 C138,189.6 132.4,189 130.4,185.6 C129.4,183 129.4,179.6 130,177 Z"/>
+   </g>
+   <path d="M129,140 C129,135.6 133,134 138,134 C143.4,134 147.4,136 147.4,140.6 C148,152 146.6,166 144.6,180 L131.6,181 C129.6,167 128.6,153 129,140 Z" fill="#2B231D"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-back-1)">
+    <path d="M141.6,134 C142.6,149 142.2,164 140.6,182 L152,182 L152,134 Z" fill="#1E1813"/>
+    <path d="M129.4,150 L146.8,154 M129.6,158 L147.2,162 M130.2,166 L146.6,170" fill="none" stroke="#3A2D22" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+   </g>
+   <path d="M131.4,185 L144.4,185 C145.2,193 144.6,202 143.4,211 L133.6,211 C131.4,202 130.6,193 131.4,185 Z" fill="#262B33"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-back-2)">
+    <path d="M140,184 C141.2,193 140.8,202 139.6,212 L148,212 L148,184 Z" fill="#2B231D"/>
+    <path d="M131.6,192 C135.6,193 140,193 144.6,192 M131.8,203 C135.8,204 140,204 144,203" fill="none" stroke="#2B231D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M132.6,207 L144,207 C147.6,209.4 151,211.8 154.4,214 C157.4,215.8 158.6,219 157.6,223.6 L131,223.6 C129.6,222.4 129.2,218 129.8,214 C130.2,210.6 131.2,208.6 132.6,207 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-back-3)">
+    <path d="M124,220.8 L162,220.8 L162,227 L124,227 Z" fill="#2B231D"/>
+    <path d="M151,212.6 C155,214.6 157.8,217 157.6,220.8 L162,220.8 L162,210 Z" fill="#2B231D"/>
+    <path d="M144.4,208.4 C146.6,211 147.4,214.2 147,217.6" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M130,177 C132.4,173.4 141,173 144.6,176.4 C146.4,180 145.6,185.6 142,187.6 C138,189.6 132.4,189 130.4,185.6 C129.4,183 129.4,179.6 130,177 Z" fill="#262B33" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-back-4)">
+    <path d="M131.6,179 C133,175.8 137,174.6 141,175 C137,176.2 134,178 133.2,181 Z" fill="#66717E"/>
+    <path d="M146.6,180 C146,185.6 143,189 137.6,190 L148,192 Z" fill="#2B231D"/>
+   </g>
+  </g>
+  <!-- NEAR LEG: wrapped trousers, iron knee guard and greave, pointed boot -->
+  <g id="part-leg-front" data-pivot="118 144" data-parent="root" data-z="20">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M109,140 C109,135.6 113,134 118,134 C123.4,134 127.4,136 127.4,140.6 C128,152 126.6,166 124.6,180 L111.6,181 C109.6,167 108.6,153 109,140 Z"/>
+    <path d="M111.4,185 L124.4,185 C125.2,193 124.6,202 123.4,211 L113.6,211 C111.4,202 110.6,193 111.4,185 Z"/>
+    <path d="M112.6,207 L124,207 C127.6,209.4 131,211.8 134.4,214 C137.4,215.8 138.6,219 137.6,223.6 L111,223.6 C109.6,222.4 109.2,218 109.8,214 C110.2,210.6 111.2,208.6 112.6,207 Z"/>
+    <path d="M110,177 C112.4,173.4 121,173 124.6,176.4 C126.4,180 125.6,185.6 122,187.6 C118,189.6 112.4,189 110.4,185.6 C109.4,183 109.4,179.6 110,177 Z"/>
+   </g>
+   <path d="M109,140 C109,135.6 113,134 118,134 C123.4,134 127.4,136 127.4,140.6 C128,152 126.6,166 124.6,180 L111.6,181 C109.6,167 108.6,153 109,140 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-front-1)">
+    <path d="M121.6,134 C122.6,149 122.2,164 120.6,182 L132,182 L132,134 Z" fill="#2B231D"/>
+    <path d="M111,142 C111.2,154 112.2,166 114,176 L116,176 C114.4,166 113.6,154 113.4,142 Z" fill="#56412F"/>
+    <path d="M109.4,150 L126.8,154 M109.6,158 L127.2,162 M110.2,166 L126.6,170" fill="none" stroke="#2B231D" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+   </g>
+   <path d="M111.4,185 L124.4,185 C125.2,193 124.6,202 123.4,211 L113.6,211 C111.4,202 110.6,193 111.4,185 Z" fill="#3E4652"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-front-2)">
+    <path d="M120,184 C121.2,193 120.8,202 119.6,212 L128,212 L128,184 Z" fill="#262B33"/>
+    <path d="M112.8,190 C112.2,196 112.6,203 114,209 L115.8,209 C114.6,203 114.4,196 114.8,190 Z" fill="#98A3AE"/>
+    <path d="M111.6,192 C115.6,193 120,193 124.6,192 M111.8,203 C115.8,204 120,204 124,203" fill="none" stroke="#3A2D22" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M112.6,207 L124,207 C127.6,209.4 131,211.8 134.4,214 C137.4,215.8 138.6,219 137.6,223.6 L111,223.6 C109.6,222.4 109.2,218 109.8,214 C110.2,210.6 111.2,208.6 112.6,207 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-front-3)">
+    <path d="M104,220.8 L142,220.8 L142,227 L104,227 Z" fill="#3A2D22"/>
+    <path d="M131,212.6 C135,214.6 137.8,217 137.6,220.8 L142,220.8 L142,210 Z" fill="#3A2D22"/>
+    <path d="M124.4,208.4 C126.6,211 127.4,214.2 127,217.6" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M125.6,210 C128.6,211.4 131.4,213 133.8,215" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M110,177 C112.4,173.4 121,173 124.6,176.4 C126.4,180 125.6,185.6 122,187.6 C118,189.6 112.4,189 110.4,185.6 C109.4,183 109.4,179.6 110,177 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-leg-front-4)">
+    <path d="M111.6,179 C113,175.8 117,174.6 121,175 C117,176.2 114,178 113.2,181 Z" fill="#98A3AE"/>
+    <path d="M126.6,180 C126,185.6 123,189 117.6,190 L128,192 Z" fill="#262B33"/>
+   </g>
+  </g>
+  <!-- TORSO: leather jerkin, studded harness, belt, split tassets, torn crimson sash -->
+  <g id="part-torso" data-pivot="128 144" data-parent="root" data-z="30">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M106,128 C109,130 112,131 114,132 L115,146 L112,151 L110.6,144.4 L107.6,154 L106,143.6 L103,148.4 C102.6,141 103.6,133 106,128 Z"/>
+    <path d="M109,132 C120,135 136,135 147,131 C148.6,140 150,148 150.6,156 L146,157.4 L144,152 L141,158 L137.4,152.4 L134,158.6 L130.4,152.6 L127,158.4 L123.4,152.4 L120,158 L116.6,152.4 L113,157 L108.6,155 C108,147 108.2,139 109,132 Z"/>
+    <path d="M112,88 C120,85 136,85 145,88 C150,92 152,99 151.6,106 C151,114 148.6,120 147.4,128 L109,128 C107,120 105.6,111 106,103 C106.4,96 108.4,91 112,88 Z"/>
+    <path d="M113,89.6 L119.6,87.4 C129.6,99.6 139.6,111.6 149.6,123 L147.4,128 C136.6,116.4 125,103.4 113,89.6 Z"/>
+    <path d="M108.4,126 C120,129.6 136,129.6 148.4,125.6 L149.2,132.4 C136,136.4 120,136.4 108.6,133 Z"/>
+    <path d="M117,84.4 C123,82.4 134,82.4 140,84.6 L142.4,91.6 C135,94 122,94 114.6,91.4 Z"/>
+   </g>
+   <!-- torn crimson sash -->
+   <path d="M106,128 C109,130 112,131 114,132 L115,146 L112,151 L110.6,144.4 L107.6,154 L106,143.6 L103,148.4 C102.6,141 103.6,133 106,128 Z" fill="#7E2622"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-torso-1)">
+    <path d="M110,130 C112,136 112.6,142 112,150 L118,150 L118,130 Z" fill="#4E1717"/>
+    <path d="M104.6,134 C104.2,138 104.4,142 105,145 L106.4,145 C106,141 106,138 106.4,134 Z" fill="#B03E33"/>
+   </g>
+   <!-- split leather tassets -->
+   <path d="M109,132 C120,135 136,135 147,131 C148.6,140 150,148 150.6,156 L146,157.4 L144,152 L141,158 L137.4,152.4 L134,158.6 L130.4,152.6 L127,158.4 L123.4,152.4 L120,158 L116.6,152.4 L113,157 L108.6,155 C108,147 108.2,139 109,132 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-torso-2)">
+    <path d="M142,131 C144.6,140 146,148 146.6,160 L156,160 L156,131 Z" fill="#3A2D22"/>
+    <path d="M110,138 C109.8,144 110,149 110.6,154 L112.6,154 C112,149 111.8,144 112,138 Z" fill="#8E5E3B"/>
+    <path d="M120.6,137 L120.4,152 M127.2,137.6 L127.2,152.6 M134,137.6 L134.2,152.6 M140.6,136.8 L141.2,152" fill="none" stroke="#3A2D22" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- leather jerkin (seam toward the facing side) -->
+   <path d="M112,88 C120,85 136,85 145,88 C150,92 152,99 151.6,106 C151,114 148.6,120 147.4,128 L109,128 C107,120 105.6,111 106,103 C106.4,96 108.4,91 112,88 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-torso-3)">
+    <path d="M144,87 C150,96 150,110 146,122 L145.6,130 L158,130 L158,87 Z" fill="#3A2D22"/>
+    <path d="M108.6,98 C108,106 108.4,114 110,122 L112.4,122 C111,114 110.8,106 111.4,98 Z" fill="#8E5E3B"/>
+    <path d="M106,112 C118,116 136,116 152,110 L152,114 C136,120 118,120 106,116 Z" fill="#3A2D22" opacity="0.6"/>
+    <path d="M139.4,89 C140.6,100 140.4,112 139,126" fill="none" stroke="#3A2D22" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M141.6,92 C142.8,103 142.6,114 141.2,125" fill="none" stroke="#8E5E3B" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.8"/>
+   </g>
+   <!-- studded harness strap -->
+   <path d="M113,89.6 L119.6,87.4 C129.6,99.6 139.6,111.6 149.6,123 L147.4,128 C136.6,116.4 125,103.4 113,89.6 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-torso-4)">
+    <path d="M116.4,89.8 C126.4,101.4 136.4,113.2 146,124.4" fill="none" stroke="#643F28" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <circle cx="120.6" cy="96" r="1.2" fill="#98A3AE"/>
+   <circle cx="120.3" cy="95.7" r="0.5" fill="#D2D9DE"/>
+   <circle cx="127.4" cy="104" r="1.2" fill="#98A3AE"/>
+   <circle cx="127.1" cy="103.7" r="0.5" fill="#D2D9DE"/>
+   <circle cx="134.2" cy="112" r="1.2" fill="#98A3AE"/>
+   <circle cx="133.9" cy="111.7" r="0.5" fill="#D2D9DE"/>
+   <circle cx="141" cy="120" r="1.2" fill="#98A3AE"/>
+   <circle cx="140.7" cy="119.7" r="0.5" fill="#D2D9DE"/>
+   <!-- belt -->
+   <path d="M108.4,126 C120,129.6 136,129.6 148.4,125.6 L149.2,132.4 C136,136.4 120,136.4 108.6,133 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-torso-5)">
+    <path d="M109.4,127.8 C121,131 135,131 148,127.4" fill="none" stroke="#643F28" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M124.4,128.6 L131.4,128.8 C132.2,128.8 132.6,129.4 132.6,130.2 L132.4,134.6 C132.4,135.4 131.8,135.8 131,135.8 L124.2,135.6 C123.4,135.6 123,135 123,134.2 L123.2,129.8 C123.2,129 123.6,128.6 124.4,128.6 Z M125.2,130.6 L125.1,133.8 L130.6,134 L130.7,130.8 Z" fill="#66717E" stroke="#2B231D" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+   <!-- hood drape at the neck -->
+   <path d="M117,84.4 C123,82.4 134,82.4 140,84.6 L142.4,91.6 C135,94 122,94 114.6,91.4 Z" fill="#4E4A45" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-torso-6)">
+    <path d="M134,82 L146,82 L146,96 L133,96 C134.4,92 134.6,87 134,82 Z" fill="#353230"/>
+   </g>
+  </g>
+  <!-- HEAD: dark hood around a pale steel skull face guard -->
+  <g id="part-head" data-pivot="130 84" data-parent="torso" data-z="40">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M112,86 C107,78 106,68 109,60 C110.6,54.6 113.2,50 117,46.4 C119.6,47.8 122.4,47.8 125.4,47.2 C132,46.4 139,47.8 144,52 C148,56 150,61 150.4,66 C151,71 150,76 148,80 C146,84 142,87 137,88.6 C128,90.6 119,90 112,86 Z"/>
+   </g>
+   <!-- hood -->
+   <path d="M112,86 C107,78 106,68 109,60 C110.6,54.6 113.2,50 117,46.4 C119.6,47.8 122.4,47.8 125.4,47.2 C132,46.4 139,47.8 144,52 C148,56 150,61 150.4,66 C151,71 150,76 148,80 C146,84 142,87 137,88.6 C128,90.6 119,90 112,86 Z" fill="#4E4A45" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-head-1)">
+    <path d="M106,74 C110,84 120,90 134,90 L134,94 L104,94 Z" fill="#353230"/>
+    <path d="M110.6,66 C111.4,58 115.6,52 122,49.6 C117.6,54 115,59.6 114,66.6 Z" fill="#6D675F"/>
+    <path d="M124,48 C118.6,56 117.4,66 119.4,76 C120.6,81 123,85 126.6,88 C121,86.4 116.6,82 114.6,76 Z" fill="#353230" opacity="0.6"/>
+    <path d="M125,49.6 C120.6,57 119.4,67 121,76 C122,81.4 124.6,85.6 128.4,88.4" fill="none" stroke="#353230" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M133.6,53.6 C139.8,52.6 145.6,55 148.8,59.4" fill="none" stroke="#6D675F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M133,58 C139,56.6 145,57.6 149,60.6 C150.4,65 150.4,70 149.4,74.4 C148,79 145.6,82.6 142.4,85 C138.6,86.4 135,86 132.6,84 C130.8,75.6 131,66.4 133,58 Z" fill="#2B231D"/>
+   <!-- skull face guard -->
+   <path d="M135.6,61 C140,59.8 145,60.4 148.6,62.6 C150,66 150.4,69.4 150,72 C151.6,73.4 151.8,75.2 150.6,76.4 C150.8,79 150,81.6 148,83.6 C144.8,85.6 140.4,85.8 137,84.4 C135,77 134.6,69 135.6,61 Z" fill="#98A3AE" stroke="#3E4652" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-head-2)">
+    <path d="M137.4,82 C141.4,83.6 145.8,83 148.6,80.4 C150,78.6 150.8,77 150.8,75.6 L154,75.6 L154,88 L134,88 Z" fill="#66717E"/>
+    <path d="M137.4,63 C138.2,61.8 140.2,61.2 142.4,61.2 C140.4,62.4 139.2,63.6 138.8,65.4 Z" fill="#D2D9DE"/>
+    <path d="M144.5,68.6 C144.5,70.1 143.1,71.3 141.4,71.3 C139.7,71.3 138.3,70.1 138.3,68.6 C138.3,67.1 139.7,65.9 141.4,65.9 C143.1,65.9 144.5,67.1 144.5,68.6 Z" fill="#2B231D"/>
+    <path d="M149.7,68.2 C149.7,69.5 148.8,70.6 147.8,70.6 C146.8,70.6 145.9,69.5 145.9,68.2 C145.9,66.9 146.8,65.8 147.8,65.8 C148.8,65.8 149.7,66.9 149.7,68.2 Z" fill="#2B231D"/>
+    <path d="M143.1,68.8 C143.1,69.5 142.4,70.1 141.6,70.1 C140.8,70.1 140.1,69.5 140.1,68.8 C140.1,68.1 140.8,67.5 141.6,67.5 C142.4,67.5 143.1,68.1 143.1,68.8 Z" fill="#7DAA4E" opacity="0.7"/>
+    <path d="M142.4,68.8 C142.4,69.2 142.0,69.5 141.6,69.5 C141.2,69.5 140.8,69.2 140.8,68.8 C140.8,68.4 141.2,68.1 141.6,68.1 C142.0,68.1 142.4,68.4 142.4,68.8 Z" fill="#B6D774"/>
+    <path d="M148.9,68.4 C148.9,69.0 148.5,69.5 147.9,69.5 C147.3,69.5 146.9,69.0 146.9,68.4 C146.9,67.8 147.3,67.3 147.9,67.3 C148.5,67.3 148.9,67.8 148.9,68.4 Z" fill="#7DAA4E" opacity="0.7"/>
+    <path d="M147.6,72.4 L150,75 L147.2,75.6 Z" fill="#2B231D"/>
+    <path d="M139.6,78.4 C142.6,78.8 145.6,78.8 148.6,78 L148.4,79.4 C145.6,80.2 142.6,80.2 139.6,79.8 Z" fill="#3E4652"/>
+    <path d="M141.2,79.4 L141.2,83.4 M143.6,79.6 L143.6,84 M146,79.4 L145.8,83.6" fill="none" stroke="#3E4652" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M136.8,72 C138.4,73.6 140.4,74.4 142.6,74.4" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M133.6,58.6 C139.4,57.2 145,58.2 148.8,61.2" fill="none" stroke="#353230" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- CRESCENT BLADE: drawn around the D-handle grip at the origin, sharp edge facing forward, tilted 10 deg -->
+  <g id="part-weapon" data-pivot="147 128" data-parent="arm-front" data-z="45" data-grip="147 128">
+   <g transform="translate(147 128) rotate(10)">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+     <path d="M-10,-34 A34.06,34.06 0 0 1 -10,34 A38.9,38.9 0 0 0 -10,-34 Z" stroke-width="5"/>
+     <path d="M2.4,-13 L8.2,-13.2 L8,-10 L2.4,-9.8 Z M2.4,13 L8.2,13.2 L8,10 L2.4,9.8 Z" stroke-width="4"/>
+     <path d="M-2.4,-14.4 C-1,-15 1,-15 2.4,-14.4 L2.6,14.4 C1,15 -1,15 -2.6,14.4 Z" stroke-width="4.5"/>
+     <path d="M-1.6,14.4 C-3,18.4 -5.6,22.4 -9.6,25.4 L-7,26.4 L-8.6,30 C-3.6,26.8 -0.6,22.4 1,16.4 Z" stroke-width="4"/>
+    </g>
+    <!-- crescent -->
+    <path d="M-10,-34 A34.06,34.06 0 0 1 -10,34 A38.9,38.9 0 0 0 -10,-34 Z" fill="#98A3AE"/>
+    <g clip-path="url(#enemy_crescent_reaver-k-weapon-1)">
+     <path d="M-10,34 A34.06,34.06 0 0 0 26,0 L40,0 L40,40 L-10,40 Z" fill="#66717E"/>
+     <path d="M-14,-40 L-14,40 L-10,40 A42.1,42.1 0 0 0 -10,-40 Z" fill="#66717E"/>
+     <path d="M-10,-34 A34.06,34.06 0 0 1 25.4,-4 A30.860000000000003,30.860000000000003 0 0 0 -10,-34 Z" fill="#D2D9DE"/>
+     <path d="M14,8 C16,7.4 18,8.4 17.8,10.4 C16.2,11.6 14.2,10.6 14,8 Z" fill="#3E4652"/>
+     <path d="M-6,-30 A43.9,43.9 0 0 1 14.4,0" fill="none" stroke="#3E4652" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M16.6,-6 L19.4,-5 M18.4,4 L21,5.4" fill="none" stroke="#66717E" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M2.4,-13 L8.2,-13.2 L8,-10 L2.4,-9.8 Z M2.4,13 L8.2,13.2 L8,10 L2.4,9.8 Z" fill="#3E4652"/>
+    <!-- D-handle -->
+    <path d="M-2.4,-14.4 C-1,-15 1,-15 2.4,-14.4 L2.6,14.4 C1,15 -1,15 -2.6,14.4 Z" fill="#643F28"/>
+    <g clip-path="url(#enemy_crescent_reaver-k-weapon-2)">
+     <path d="M-2.4,-11 L2.4,-9.4 M-2.4,-7 L2.4,-5.4 M-2.4,-3 L2.4,-1.4 M-2.4,1 L2.4,2.6 M-2.4,5 L2.4,6.6 M-2.4,9 L2.4,10.6" fill="none" stroke="#8E5E3B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- crimson rag -->
+    <path d="M-1.6,14.4 C-3,18.4 -5.6,22.4 -9.6,25.4 L-7,26.4 L-8.6,30 C-3.6,26.8 -0.6,22.4 1,16.4 Z" fill="#7E2622"/>
+    <g clip-path="url(#enemy_crescent_reaver-k-weapon-3)">
+     <path d="M-1,16.4 C-2.4,20.4 -4.6,24.4 -8,27.4 L-4,31.4 L4,17.4 Z" fill="#4E1717"/>
+    </g>
+   </g>
+  </g>
+  <!-- NEAR ARM: curved iron pauldron, cloth sleeve, strapped bracer, glove on the crescent handle -->
+  <g id="part-arm-front" data-pivot="112 92" data-parent="torso" data-z="50" data-hand="147 128">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M104,96 C103.4,105 105,113 107.8,121 L119,120.4 C119.4,112 118.8,104 117.2,96 Z"/>
+    <path d="M108,119.6 C108.6,115.4 113.6,113.6 118,115 C124.6,117.6 132,120.4 142.4,122.6 L140.6,131.6 C130,130.4 121,128.4 113,125.6 C110.4,124.6 108.6,122.4 108,119.6 Z"/>
+    <path d="M141,122.8 C144.2,121 149.6,121.4 152,123.8 C154,126.2 153.6,130.6 151.2,132.4 C148.4,134.2 143.4,133.8 141.4,131.8 C139.4,129.8 139.2,125 141,122.8 Z"/>
+    <path d="M101.2,93.4 C107.6,96 114,97.6 120.6,99 C119.8,102 117.6,104.2 114.8,105 C109.6,104 105,102.4 102.6,101 C101.4,98.6 101,96 101.2,93.4 Z"/>
+    <path d="M100.6,95 C99,88.6 101.4,82.4 107,79.4 C110.4,77.6 114,77.2 117.2,78 L121.6,71.6 C123.2,74 123.8,77.4 123.2,81.2 C125,83.6 125.4,87.4 124.4,91.4 C124,95 122.6,97.6 120.4,99.6 C114,98.4 107.4,96.8 100.6,95 Z"/>
+   </g>
+   <!-- sleeve -->
+   <path d="M104,96 C103.4,105 105,113 107.8,121 L119,120.4 C119.4,112 118.8,104 117.2,96 Z" fill="#4E4A45"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-front-1)">
+    <path d="M112.6,92 C114,104 113.8,112 112.6,121 L121,121 L121,92 Z" fill="#353230"/>
+    <path d="M105.4,101 C105,107 105.4,112 106.6,116 L108.4,116 C107.4,112 107.2,107 107.4,101 Z" fill="#6D675F"/>
+   </g>
+   <!-- bracer -->
+   <path d="M108,119.6 C108.6,115.4 113.6,113.6 118,115 C124.6,117.6 132,120.4 142.4,122.6 L140.6,131.6 C130,130.4 121,128.4 113,125.6 C110.4,124.6 108.6,122.4 108,119.6 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-front-2)">
+    <path d="M110,124.6 C119,127.6 129,129.6 141,131 L141,134 L108,134 Z" fill="#3A2D22"/>
+    <path d="M117,115.6 L115.6,126 M125,118.6 L123.6,128.6 M133,121.2 L131.8,130.6" fill="none" stroke="#3A2D22" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M110.4,118.6 C118,120 126,122.2 136,124.4" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- glove -->
+   <path d="M141,122.8 C144.2,121 149.6,121.4 152,123.8 C154,126.2 153.6,130.6 151.2,132.4 C148.4,134.2 143.4,133.8 141.4,131.8 C139.4,129.8 139.2,125 141,122.8 Z" fill="#643F28" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-front-3)">
+    <path d="M154.4,126 C154.4,131 151.4,134.4 145.4,135 L155,137 Z" fill="#3A2D22"/>
+    <path d="M149,122.4 C149.6,125.4 148.4,128.4 146.4,130.8" fill="none" stroke="#3A2D22" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M141.6,125 C142.8,123.2 144.8,122.4 146.8,122.4" fill="none" stroke="#8E5E3B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- pauldron -->
+   <path d="M101.2,93.4 C107.6,96 114,97.6 120.6,99 C119.8,102 117.6,104.2 114.8,105 C109.6,104 105,102.4 102.6,101 C101.4,98.6 101,96 101.2,93.4 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-front-4)">
+    <path d="M102.4,95.6 C108.4,97.8 114.4,99.4 119.6,100.6" fill="none" stroke="#66717E" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M100.6,95 C99,88.6 101.4,82.4 107,79.4 C110.4,77.6 114,77.2 117.2,78 L121.6,71.6 C123.2,74 123.8,77.4 123.2,81.2 C125,83.6 125.4,87.4 124.4,91.4 C124,95 122.6,97.6 120.4,99.6 C114,98.4 107.4,96.8 100.6,95 Z" fill="#3E4652" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_crescent_reaver-k-arm-front-5)">
+    <path d="M103,92 C102.4,87 104.6,82.6 109,80.6 C106.6,84 105.4,87.6 105.4,92.4 Z" fill="#66717E"/>
+    <path d="M106,82.4 C106.6,81.4 107.6,80.8 108.6,80.4 C108,81.2 107.4,82 107,83 Z" fill="#98A3AE"/>
+    <path d="M125,88 C125.4,93.6 123.4,97.6 119.6,100.2 L130,102 Z" fill="#262B33"/>
+    <path d="M113,85 C115,84.4 117,85.6 116.8,87.6 C115,88.8 113.2,87.8 113,85 Z" fill="#56412F"/>
+    <path d="M108.6,79.6 C112.6,80.6 116,83.4 117.6,87.6" fill="none" stroke="#262B33" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <circle cx="106" cy="94" r="1" fill="#98A3AE"/>
+   <circle cx="118.4" cy="97.2" r="1" fill="#98A3AE"/>
+  </g>
+</svg>

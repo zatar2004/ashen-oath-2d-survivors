@@ -1,0 +1,15 @@
+<!-- fx_shadow : shared soft ground shadow for every actor (Shadow sorting layer). An ink ellipse whose
+     opacity falls from about 0.38 at the centre to 0 at the rim (radial gradient in the ellipse's own
+     bounding box, so the falloff is elliptical). Pivot at the centre.
+     palette: ink #1E1813 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="48" viewBox="0 0 128 48"
+     data-asset="fx_shadow" data-anchor="64 24">
+  <defs>
+    <radialGradient id="fx_shadow-falloff" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.38"/>
+      <stop offset="0.5" stop-color="#1E1813" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="24" rx="62" ry="22" fill="url(#fx_shadow-falloff)"/>
+</svg>

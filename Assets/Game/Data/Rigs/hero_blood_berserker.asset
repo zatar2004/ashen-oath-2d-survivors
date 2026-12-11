@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 041cd773d861bd6468f84727b75ec0c9, type: 3}
+  m_Name: hero_blood_berserker
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.RigDefinition
+  assetId: hero_blood_berserker
+  rigType: humanoid
+  pixelsPerUnit: 128
+  canvasSize: {x: 256, y: 256}
+  anchorCanvas: {x: 128, y: 224}
+  parts:
+  - name: cape
+    parent: torso
+    z: 0
+    sprite: {fileID: 21300000, guid: ecc8883265c45824e8f861f333c007fc, type: 3}
+    pivotCanvas: {x: 126, y: 90}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}
+  - name: arm-back
+    parent: torso
+    z: 5
+    sprite: {fileID: 21300000, guid: 4fd435b1a43b56d4cafeb57dd51a3b62, type: 3}
+    pivotCanvas: {x: 146, y: 95}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}
+  - name: leg-back
+    parent: root
+    z: 10
+    sprite: {fileID: 21300000, guid: 47a9f57ed085e194ebc49e00c39e486b, type: 3}
+    pivotCanvas: {x: 137, y: 147}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}
+  - name: leg-front
+    parent: root
+    z: 20
+    sprite: {fileID: 21300000, guid: 494b48820e0ad0f4989fe081298cdba7, type: 3}
+    pivotCanvas: {x: 117, y: 148}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}
+  - name: torso
+    parent: root
+    z: 30
+    sprite: {fileID: 21300000, guid: 7d60b2e474d343d429509ecdfd27a827, type: 3}
+    pivotCanvas: {x: 128, y: 148}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}
+  - name: head
+    parent: torso
+    z: 40
+    sprite: {fileID: 21300000, guid: 73182f7d8a79e5241a07c8552b9995de, type: 3}
+    pivotCanvas: {x: 128, y: 81}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}
+  - name: weapon
+    parent: arm-front
+    z: 45
+    sprite: {fileID: 21300000, guid: 5a264a4c9e86e4d4481b86810f9fda30, type: 3}
+    pivotCanvas: {x: 120, y: 154}
+    hasHand: 0
+    handCanvas: {x: 0, y: 0}
+    hasGrip: 1
+    gripCanvas: {x: 120, y: 154}
+  - name: arm-front
+    parent: torso
+    z: 50
+    sprite: {fileID: 21300000, guid: fb1825eb78827b94c9570b782abb8192, type: 3}
+    pivotCanvas: {x: 108, y: 95}
+    hasHand: 1
+    handCanvas: {x: 120, y: 154}
+    hasGrip: 0
+    gripCanvas: {x: 0, y: 0}

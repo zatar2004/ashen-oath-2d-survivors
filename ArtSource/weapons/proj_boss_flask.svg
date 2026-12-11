@@ -1,0 +1,37 @@
+<!-- proj_boss_flask : boss explosive flask (Hollow Castellan / Regent volley). A squat black faceted bottle
+     (iron_900 glass) with eclipse_400 brew glowing through a front window and cracks, a violet wax seal over
+     the stopper and a soft violet aura. Enemy projectile: dark ink outline, violet, no sun-gold.
+     Distinct from the round green plague vessel. Spins in flight; pivot = centre.
+     Outline: ink 2 px visible (stroke-width 4) as one silhouette layer under the fills.
+     palette: ink #1E1813, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E, violet_800 #2D1F3A,
+              violet_600 #4D3466, violet_400 #765693, eclipse_400 #A673F0, violet_200 #A68BC0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" data-asset="proj_boss_flask">
+  <defs>
+    <radialGradient id="proj_boss_flask-aura" gradientUnits="userSpaceOnUse" cx="24" cy="29" r="20">
+      <stop offset="0.4" stop-color="#A673F0" stop-opacity="0.5"/><stop offset="1" stop-color="#A673F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="24" cy="29" r="20" fill="url(#proj_boss_flask-aura)"/>
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="4" stroke-linejoin="round">
+    <path d="M20,17 L28,17 L36,23 L37,37 L31,43 L17,43 L11,37 L12,23 Z"/>
+    <path d="M20.5,18 L20.5,10 L27.5,10 L27.5,18 Z"/>
+    <path d="M19,11 C18.6,7.6 20.6,5.4 24,5.4 C27.4,5.4 29.4,7.6 29,11 Z"/>
+  </g>
+  <!-- faceted black glass -->
+  <path d="M20,17 L28,17 L36,23 L37,37 L31,43 L17,43 L11,37 L12,23 Z" fill="#262B33"/>
+  <path d="M20,17 L24,17 L18,24 L12,23 Z" fill="#3E4652"/>
+  <path d="M12,23 L18,24 L17.5,37 L11,37 Z" fill="#3E4652" opacity="0.7"/>
+  <!-- glowing window and cracks -->
+  <path d="M19,26 L29,26 L30,36 L18,36 Z" fill="#A673F0"/>
+  <path d="M19,26 L29,26 L29.3,29 L18.8,29 Z" fill="#A68BC0"/>
+  <path d="M29.6,32 L30,36 L18,36 L18.2,34 C22,34.6 26,34 29.6,32 Z" fill="#765693"/>
+  <path d="M31,26 L34,24.6 M30.6,38 L33.6,40 L35,38.6" fill="none" stroke="#A673F0" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- neck -->
+  <path d="M20.5,18 L20.5,10 L27.5,10 L27.5,18 Z" fill="#262B33"/>
+  <path d="M21.4,11 L23,11 L23,17 L21.4,17 Z" fill="#66717E" opacity="0.7"/>
+  <!-- violet wax seal -->
+  <path d="M19,11 C18.6,7.6 20.6,5.4 24,5.4 C27.4,5.4 29.4,7.6 29,11 Z" fill="#4D3466"/>
+  <path d="M19,11 L29,11 L28.4,13 C26,13.6 22,13.6 19.6,13 Z" fill="#2D1F3A"/>
+  <path d="M20.6,8.6 C21.2,7.2 22.4,6.6 23.8,6.6" fill="none" stroke="#765693" stroke-width="1" stroke-linecap="round"/>
+  <path d="M15,25 L16.4,24" stroke="#66717E" stroke-width="1" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa4b6858677a1444191222ba230d580d, type: 3}
+  m_Name: sunforged_blade
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.Set2.ReturningBladeWeaponDefinition
+  id: sunforged_blade
+  nameKey: ability.sunforged_blade.name
+  descriptionKey: ability.sunforged_blade.desc
+  icon: {fileID: 21300000, guid: 96385468f79cbd34784587f8f6aae16b, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 5
+  inStagePool: 1
+  activateSound: {fileID: 11400000, guid: 8f4fd5a42234f474d9656a7ad5155fa0, type: 2}
+  impactSound: {fileID: 11400000, guid: 19111753b904a2d47ace2cc1ad6b57b3, type: 2}
+  damage:
+    values:
+    - 12
+    - 18
+    - 27
+    - 40
+    - 60
+  cooldown:
+    values:
+    - 2.5
+    - 2.5
+    - 2.25
+    - 2.25
+    - 2
+  range:
+    values:
+    - 4.98
+  flightTime:
+    values:
+    - 1.2
+  blades:
+    values: 01000000i
+  knockback:
+    values:
+    - 1.4
+  fanned: 0
+  fanSpreadDegrees: 36
+  throwInterval: 0.5
+  rehitInterval: 0.15
+  hitRadius: 0.5
+  visualWidth: 0.95
+  spinDegreesPerSecond: 900
+  height: 0.6
+  bladeSprite: {fileID: 21300000, guid: 6f3ea45b224e17643b255bed9a820696, type: 3}
+  tint: {r: 0, g: 0, b: 0, a: 0}
+  glowTrail: 1
+  trailSprite: {fileID: 0}
+  trailColor: {r: 1, g: 0.78, b: 0.35, a: 0.75}
+  trailInterval: 0.035
+  trailLife: 0.22
+  trailWidth: 0.75

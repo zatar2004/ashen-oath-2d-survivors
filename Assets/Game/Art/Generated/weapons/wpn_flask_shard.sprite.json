@@ -1,0 +1,12 @@
+{
+  "asset": "wpn_flask_shard",
+  "ppu": 128.0,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "size": [
+    24,
+    24
+  ]
+}

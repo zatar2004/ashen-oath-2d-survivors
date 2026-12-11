@@ -1,0 +1,46 @@
+<!-- wpn_grimoire_book : floating Warding Grimoire (orbits the player). An open leather-bound book with brass
+     corners, parchment pages carrying glowing arcane_400 runes, a soft arcane glow above the spine and three
+     small rune motes rising from the pages. Pivot = centre.
+     Outline: ink 2 px visible (stroke-width 4) as one silhouette layer under the fills; glow and motes unoutlined.
+     palette: ink #1E1813, leather_600 #643F28, leather_400 #8E5E3B, parchment_500 #BFA77C, parchment_300 #D8C7A1,
+              parchment_100 #EEE4CC, brass_700 #6A4B20, brass_500 #A57A33, arcane_400 #6EC8DA, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" data-asset="wpn_grimoire_book">
+  <defs>
+    <radialGradient id="wpn_grimoire_book-glow" gradientUnits="userSpaceOnUse" cx="32" cy="28" r="26">
+      <stop offset="0" stop-color="#6EC8DA" stop-opacity="0.55"/><stop offset="1" stop-color="#6EC8DA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="28" r="26" fill="url(#wpn_grimoire_book-glow)"/>
+  <path d="M24,30 C26,22 29,17 32,12 C35,17 38,22 40,30 Z" fill="#6EC8DA" opacity="0.4"/>
+
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5,32 C15,29 25,30 32,34 C39,30 49,29 59,32 L59,52 C49,50 39,51 32,55 C25,51 15,50 5,52 Z"/>
+    <path d="M7,29 C16,26 25,27 32,31 C39,27 48,26 57,29 L57,49 C48,47 39,48 32,52 C25,48 16,47 7,49 Z"/>
+  </g>
+  <!-- cover -->
+  <path d="M5,32 C15,29 25,30 32,34 C39,30 49,29 59,32 L59,52 C49,50 39,51 32,55 C25,51 15,50 5,52 Z" fill="#643F28"/>
+  <path d="M5,32 C15,29 25,30 32,34 L32,36 C25,32 15,31 5,34 Z" fill="#8E5E3B"/>
+  <path d="M5,48 L9,52 L5,52 Z M59,48 L55,52 L59,52 Z" fill="#A57A33"/>
+  <!-- page stack -->
+  <path d="M7,49 C16,47 25,48 32,52 C39,48 48,47 57,49 L57,51 C48,49 39,50 32,54 C25,50 16,49 7,51 Z" fill="#BFA77C"/>
+  <!-- pages -->
+  <path d="M7,29 C16,26 25,27 32,31 L32,52 C25,48 16,47 7,49 Z" fill="#EEE4CC"/>
+  <path d="M57,29 C48,26 39,27 32,31 L32,52 C39,48 48,47 57,49 Z" fill="#D8C7A1"/>
+  <path d="M32,31 C34,29.4 36,28.4 38,28 L36.4,49.4 C35,50 33.4,51 32,52 Z" fill="#BFA77C"/>
+  <!-- runes -->
+  <g fill="none" stroke="#6EC8DA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12,34 L14.4,38 L16.8,34"/>
+    <path d="M22,33 L22,40 M19.8,35.6 L24.2,37.6"/>
+    <path d="M12,43 C14,41 17,41 19,43"/>
+    <path d="M42,33 L44.6,37 L42,41"/>
+    <path d="M50,34 L50,41 L53,39"/>
+    <path d="M43,44 L49,44"/>
+  </g>
+  <!-- rising rune motes -->
+  <g fill="#6EC8DA">
+    <path d="M18,18 L20.4,20.4 L18,22.8 L15.6,20.4 Z"/>
+    <path d="M46,16 L48,18 L46,20 L44,18 Z"/>
+  </g>
+  <path d="M32,6 L34.6,8.6 L32,11.2 L29.4,8.6 Z" fill="#FFF6DE"/>
+</svg>

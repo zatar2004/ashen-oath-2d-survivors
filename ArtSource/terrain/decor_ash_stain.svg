@@ -1,0 +1,33 @@
+<!-- decor_ash_stain : old ash / scorch stain decal (GroundFX), seen from above: an irregular burnt patch
+     with a lobed outer edge, a darker charred heart, grey ash drifts and a few charred splinters.
+     Cold and settled (no ember accents): earth_800 outer scorch, stone_900 / shadow_deep char core,
+     stone_700 and stone_500 ash at low opacity. Soft edges come from a radial falloff, no blur.
+     No outline. Centre pivot.
+     palette: shadow_deep #2B231D, stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F, earth_800 #3A2D22 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="96" viewBox="0 0 128 96" data-asset="decor_ash_stain" data-anchor="64 48">
+  <defs>
+    <radialGradient id="decor_ash_stain-scorch" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3A2D22" stop-opacity="0.6"/><stop offset="0.6" stop-color="#3A2D22" stop-opacity="0.38"/><stop offset="1" stop-color="#3A2D22" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="48" rx="62" ry="44" fill="url(#decor_ash_stain-scorch)"/>
+  <!-- lobed outer scorch -->
+  <path d="M20,46 C16,36 26,26 38,27 C42,18 58,15 66,22 C76,15 94,20 96,31 C108,32 114,44 106,53 C112,62 102,74 90,70 C84,79 66,80 60,72 C50,80 32,76 32,65 C20,66 14,54 20,46 Z" fill="#3A2D22" opacity="0.35"/>
+  <path d="M30,47 C27,39 36,32 45,34 C49,27 61,26 67,31 C75,26 88,30 88,38 C97,40 100,49 94,55 C97,62 88,68 80,65 C75,71 63,71 59,65 C51,70 39,67 40,60 C31,60 26,53 30,47 Z" fill="#353230" opacity="0.4"/>
+  <!-- char heart -->
+  <path d="M44,48 C42,42 49,38 55,40 C59,36 68,36 71,41 C78,40 83,45 80,50 C83,55 76,60 70,58 C66,62 57,62 54,57 C47,58 42,53 44,48 Z" fill="#2B231D" opacity="0.5"/>
+  <!-- ash drifts -->
+  <path d="M36,40 C40,35 50,35 54,38 C50,40 42,41 36,40 Z" fill="#6D675F" opacity="0.35"/>
+  <path d="M70,34 C76,31 85,33 88,37 C82,37.6 75,37 70,34 Z" fill="#6D675F" opacity="0.3"/>
+  <path d="M56,62 C62,60 72,61 76,64 C70,66 61,65.6 56,62 Z" fill="#4E4A45" opacity="0.5"/>
+  <path d="M84,52 C88,50 94,51 96,54 C92,55 87,54.6 84,52 Z" fill="#6D675F" opacity="0.28"/>
+  <path d="M28,52 C31,50 36,51 38,53.6 C34,54.4 30.4,54 28,52 Z" fill="#6D675F" opacity="0.28"/>
+  <!-- charred splinters and flecks -->
+  <g fill="#2B231D" opacity="0.8">
+    <path d="M58,46 L69,43.6 L69.4,45 L58.4,47.4 Z"/>
+    <path d="M63,52 L66.6,56.4 L65.6,57.2 L62,52.8 Z"/>
+    <path d="M47,44 L51,45 L50.8,46 L46.8,45 Z"/>
+    <circle cx="76" cy="47" r="1.4"/><circle cx="40" cy="56" r="1"/><circle cx="85" cy="60" r="1.2"/>
+    <circle cx="53" cy="33" r="1"/><circle cx="96" cy="42" r="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<!-- wpn_sunblade : spinning enchanted Sunforged Blade (orbiting sword, rotated by the game around the centre pivot).
+     Same design as icon_ability_sunforged_blade, laid diagonally (point up-right): holy_white / sun-gold glowing
+     blade with a brass_300 fuller, brass guard with a sun-gold stud, leather grip, brass pommel, all inside a soft
+     sun_gold radial glow with a holy_white glint at the point. The sword group is scaled 0.58; its outline stroke
+     is authored at 8.6 so it renders 2.5 px visible.
+     Outline: ink 2.5 px visible as one silhouette layer under the fills; the glow has no outline.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, leather_600 #643F28,
+              leather_400 #8E5E3B, earth_800 #3A2D22, ember_300 #F6B85A, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" data-asset="wpn_sunblade">
+  <defs>
+    <radialGradient id="wpn_sunblade-glow" gradientUnits="userSpaceOnUse" cx="40" cy="40" r="39">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.6"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="40" cy="40" r="39" fill="url(#wpn_sunblade-glow)"/>
+  <g transform="translate(40 40) rotate(45) scale(0.58) translate(-64 -62)">
+    <path d="M50,80 L50,22 L64,4 L78,22 L78,80 Z" fill="#F4D57E" opacity="0.4"/>
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="8.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M56.5,80 L56.5,26 L64,10 L71.5,26 L71.5,80 Z"/>
+      <path d="M36,82 C36,79 38,77.5 41,78.5 C50,80 78,80 87,78.5 C90,77.5 92,79 92,82 C92,85 90,86.5 87,85.5 C78,84 50,84 41,85.5 C38,86.5 36,85 36,82 Z"/>
+      <path d="M59,86 L69,86 L69,103 L59,103 Z"/>
+      <circle cx="64" cy="108.5" r="6"/>
+    </g>
+    <path d="M56.5,80 L56.5,26 L64,10 L71.5,26 L71.5,80 Z" fill="#F4D57E"/>
+    <path d="M56.5,80 L56.5,26 L64,10 L64,80 Z" fill="#FFF6DE"/>
+    <path d="M62.6,28 L65.4,28 L65.4,76 L62.6,76 Z" fill="#D6AC5E"/>
+    <path d="M36,82 C36,79 38,77.5 41,78.5 C50,80 78,80 87,78.5 C90,77.5 92,79 92,82 C92,85 90,86.5 87,85.5 C78,84 50,84 41,85.5 C38,86.5 36,85 36,82 Z" fill="#A57A33"/>
+    <path d="M37.4,81 C37.6,79.4 39,78.8 41,79.4 C50,81 78,81 87,79.4 C89,78.8 90.4,79.4 90.6,81 Z" fill="#D6AC5E"/>
+    <path d="M59.4,82 L64,77.6 L68.6,82 L64,86.4 Z" fill="#F4D57E" stroke="#6A4B20" stroke-width="1.4"/>
+    <path d="M59,86 L69,86 L69,103 L59,103 Z" fill="#643F28"/>
+    <path d="M59,86 L63.6,86 L63.6,103 L59,103 Z" fill="#8E5E3B"/>
+    <path d="M59,92 L69,94 M59,98 L69,100" stroke="#3A2D22" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="64" cy="108.5" r="6" fill="#A57A33"/>
+    <circle cx="64" cy="108.5" r="2.6" fill="#F4D57E" stroke="#6A4B20" stroke-width="1.2"/>
+  </g>
+  <!-- glint at the point -->
+  <g transform="translate(66 14)">
+    <path d="M0,-8 C0.7,-2.4 2,-1.6 7,0 C2,1.6 0.7,2.4 0,8 C-0.7,2.4 -2,1.6 -7,0 C-2,-1.6 -0.7,-2.4 0,-8 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

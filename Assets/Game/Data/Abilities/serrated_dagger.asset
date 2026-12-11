@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8c971b0b791f9740af1ebe311bde0ae, type: 3}
+  m_Name: serrated_dagger
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.SerratedDaggerDefinition
+  id: serrated_dagger
+  nameKey: ability.serrated_dagger.name
+  descriptionKey: ability.serrated_dagger.desc
+  icon: {fileID: 21300000, guid: dc28406ea7eff9e44b6974ff316797ad, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 5
+  inStagePool: 1
+  activateSound: {fileID: 11400000, guid: 3dbf2351222af574c9b91ac665dd5c65, type: 2}
+  impactSound: {fileID: 0}
+  damage:
+    values:
+    - 10
+  cooldown:
+    values:
+    - 0.75
+  reach:
+    values:
+    - 3.54825
+  width:
+    values:
+    - 0.6225
+  knockback:
+    values:
+    - 2.1000001
+  startOffset: 0.74700004
+  targetRange: 6
+  bleedDamage:
+    values:
+    - 5
+    - 10
+    - 20
+    - 40
+    - 80
+  bleedInterval:
+    values:
+    - 0.6666667
+    - 0.53333336
+    - 0.42666668
+    - 0.34133333
+    - 0.27306667
+  bleedTicks:
+    values: 04000000070000000a0000000f00000017000000i
+  bleedUsesDamageMultiplier: 1
+  effectSprite: {fileID: 21300000, guid: 69444d53f7033b9479ba7d3e6b965ecd, type: 3}
+  effectTint: {r: 1, g: 1, b: 1, a: 1}
+  heightOffset: 0.55
+  attackAnimation: 0.3

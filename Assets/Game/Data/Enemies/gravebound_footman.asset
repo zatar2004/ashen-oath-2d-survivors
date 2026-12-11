@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d77d8b991be3d94cb7ab8634b81be9a, type: 3}
+  m_Name: gravebound_footman
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.EnemyDefinition
+  id: gravebound_footman
+  nameKey: enemy.gravebound_footman.name
+  family: 0
+  rig: {fileID: 11400000, guid: 5a0f4820f5a06154b849883cd4ee0c1f, type: 2}
+  visualScale: 1
+  maxHealth: 10
+  moveSpeed: 1.2200999
+  bodyRadius: 0.28
+  hurtRadius: 0.4
+  aimHeight: 0.55
+  knockbackResistance: 0
+  contactDamage: 2
+  contactCooldown: 0.5
+  contactRange: 0.12
+  ranged:
+    attackRange: 6
+    holdDistance: 4.5
+    attackCooldown: 2.2
+    windup: 0.45
+    projectile:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+  throwing:
+    throwRange: 6.5
+    holdDistance: 5
+    attackCooldown: 3.5
+    windup: 0.55
+    flightTime: 1.1
+    arcHeight: 1.6
+    vesselSprite: {fileID: 0}
+    hazard:
+      sprite: {fileID: 0}
+      radius: 1.2
+      duration: 3
+      tickInterval: 0.5
+      damagePerTick: 3
+      pullStrength: 0
+      armDelay: 0
+      loopSound: {fileID: 0}
+  returning:
+    preferredRange: 4.5
+    attackCooldown: 3
+    windup: 0.4
+    outwardDistance: 5
+    flightTime: 1.4
+    damage: 8
+    radius: 0.35
+    spinDegreesPerSecond: 720
+    sprite: {fileID: 0}
+  loot:
+    entries:
+    - type: 1
+      value: 1
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 90
+    - type: 1
+      value: 2
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 8
+    - type: 2
+      value: 1
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 2
+    rolls: 1
+  strideScale: 1
+  attackSound: {fileID: 0}
+  deathSound: {fileID: 11400000, guid: 5d15a621e8709ff46bcce0b25db6e5e2, type: 2}

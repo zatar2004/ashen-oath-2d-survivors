@@ -1,0 +1,61 @@
+<!-- icon_ability_blessing_of_renewal : ability icon (passive), Blessing of Renewal. A brass chalice brimming with
+     healing light: a heal_400 flame of light with a holy_white core rises from the cup among small sparkles.
+     Passive motif: soft sun_gold halo disc and faint halo ring behind the object.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, crimson_600 #7E2622,
+              crimson_400 #B03E33, sun_gold #F4D57E, holy_white #FFF6DE, heal_400 #8FD27A -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_blessing_of_renewal">
+  <defs>
+    <radialGradient id="icon_ability_blessing_of_renewal-halo" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="50">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.32"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="icon_ability_blessing_of_renewal-brass" gradientUnits="userSpaceOnUse" x1="38" y1="50" x2="90" y2="104">
+      <stop offset="0" stop-color="#D6AC5E"/><stop offset="1" stop-color="#A57A33"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_ability_blessing_of_renewal-halo)"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#F4D57E" stroke-width="1.4" opacity="0.3"/>
+
+  <!-- rising healing light -->
+  <path d="M40,54 C40,38 54,30 64,10 C74,30 88,38 88,54 Z" fill="#8FD27A" opacity="0.5"/>
+  <path d="M50,54 C50,42 58,34 64,20 C70,34 78,42 78,54 Z" fill="#8FD27A" opacity="0.75"/>
+  <path d="M57,54 C57,46 61,40 64,32 C67,40 71,46 71,54 Z" fill="#FFF6DE" opacity="0.95"/>
+
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M37,50 C37,68 48,78 64,78 C80,78 91,68 91,50 Z"/>
+    <path d="M59,77 L69,77 L69,94 L59,94 Z"/>
+    <ellipse cx="64" cy="85" rx="8" ry="4"/>
+    <path d="M44,105 C44,97 55,92 64,92 C73,92 84,97 84,105 Z"/>
+  </g>
+  <!-- bowl -->
+  <path d="M37,50 C37,68 48,78 64,78 C80,78 91,68 91,50 Z" fill="url(#icon_ability_blessing_of_renewal-brass)"/>
+  <path d="M86,52 C86,66 78,74 64,76 C80,76.4 90.6,66 90.6,52 Z" fill="#6A4B20"/>
+  <path d="M42,54 C42.6,62 46,68 51,72" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M38.6,58 L89.4,58" stroke="#6A4B20" stroke-width="1.2"/>
+  <path d="M61,64 L64,60 L67,64 L64,68 Z" fill="#B03E33" stroke="#6A4B20" stroke-width="1"/>
+  <!-- liquid light surface -->
+  <ellipse cx="64" cy="50" rx="27" ry="4.6" fill="#8FD27A"/>
+  <ellipse cx="62" cy="49.4" rx="18" ry="2.4" fill="#FFF6DE" opacity="0.85"/>
+  <!-- stem and knot -->
+  <path d="M59,77 L69,77 L69,94 L59,94 Z" fill="#A57A33"/>
+  <path d="M59,77 L62.6,77 L62.6,94 L59,94 Z" fill="#D6AC5E"/>
+  <ellipse cx="64" cy="85" rx="8" ry="4" fill="#A57A33"/>
+  <path d="M56.4,84.4 C57,82.2 60,81 64,81 C61,82 59,83.2 58.6,85 Z" fill="#D6AC5E"/>
+  <path d="M71.6,85.6 C71,87.8 68,89 64,89 C67,88 69,86.8 69.4,85 Z" fill="#6A4B20"/>
+  <!-- foot -->
+  <path d="M44,105 C44,97 55,92 64,92 C73,92 84,97 84,105 Z" fill="#A57A33"/>
+  <path d="M46,103 C47,97.6 55,94 64,94 C58,95.6 52,99 50.6,103 Z" fill="#D6AC5E"/>
+  <path d="M84,105 C84,100 80,96.4 74,94.4 C78,97 80,100.6 80.4,105 Z" fill="#6A4B20"/>
+
+  <!-- sparkles -->
+  <g fill="#FFF6DE">
+    <path d="M36,28 C36.6,32 37.6,33 41.6,33.6 C37.6,34.2 36.6,35.2 36,39.2 C35.4,35.2 34.4,34.2 30.4,33.6 C34.4,33 35.4,32 36,28 Z"/>
+    <path d="M94,34 C94.5,37.2 95.3,38 98.5,38.5 C95.3,39 94.5,39.8 94,43 C93.5,39.8 92.7,39 89.5,38.5 C92.7,38 93.5,37.2 94,34 Z"/>
+  </g>
+  <g fill="#8FD27A">
+    <path d="M82,14 C82.4,16.6 83,17.2 85.6,17.6 C83,18 82.4,18.6 82,21.2 C81.6,18.6 81,18 78.4,17.6 C81,17.2 81.6,16.6 82,14 Z"/>
+    <circle cx="46" cy="18" r="1.8"/>
+    <circle cx="100" cy="54" r="1.6"/>
+  </g>
+</svg>

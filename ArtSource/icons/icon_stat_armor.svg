@@ -1,0 +1,58 @@
+<!-- icon_stat_armor : permanent upgrade icon, Armor. Stat family motif: a round brass medallion with a recessed
+     oath-blue field. On it, a steel breastplate seen from the front: central keel, rolled brass-trimmed neck and
+     arm openings, and two fauld lames at the waist.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, oath_800 #26303D,
+              oath_600 #3E4D60, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_stat_armor">
+  <defs>
+    <linearGradient id="icon_stat_armor-ring" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="108" y2="108">
+      <stop offset="0" stop-color="#D6AC5E"/><stop offset="1" stop-color="#A57A33"/>
+    </linearGradient>
+    <radialGradient id="icon_stat_armor-field" gradientUnits="userSpaceOnUse" cx="56" cy="54" r="46">
+      <stop offset="0" stop-color="#3E4D60"/><stop offset="1" stop-color="#26303D"/>
+    </radialGradient>
+    <linearGradient id="icon_stat_armor-steel" gradientUnits="userSpaceOnUse" x1="36" y1="30" x2="92" y2="100">
+      <stop offset="0" stop-color="#98A3AE"/><stop offset="1" stop-color="#66717E"/>
+    </linearGradient>
+  </defs>
+  <!-- medallion -->
+  <circle cx="64" cy="64" r="50" fill="#1E1813" stroke="#1E1813" stroke-width="7"/>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_stat_armor-ring)"/>
+  <path d="M106,72 C102,94 84,112 64,112 C88,108 104,92 108,64 Z" fill="#6A4B20"/>
+  <path d="M20,58 C22,36 40,18 64,16" fill="none" stroke="#FFF6DE" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="64" cy="64" r="41" fill="#6A4B20"/>
+  <circle cx="64" cy="64" r="39.4" fill="url(#icon_stat_armor-field)"/>
+  <g fill="#6A4B20"><circle cx="64" cy="18.4" r="1.6"/><circle cx="109.6" cy="64" r="1.6"/><circle cx="64" cy="109.6" r="1.6"/><circle cx="18.4" cy="64" r="1.6"/></g>
+
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M42,28 C47,27 51,30 54,34 L74,34 C77,30 81,27 86,28 C90,36 95,42 98,48 C92,52 89,58 89,66 C89,74 87,80 84,84 L44,84 C41,80 39,74 39,66 C39,58 36,52 30,48 C33,42 38,36 42,28 Z"/>
+    <path d="M42,84 L86,84 L84,94 L44,94 Z"/>
+    <path d="M45,93 L83,93 L80,102 L48,102 Z"/>
+  </g>
+  <!-- faulds -->
+  <path d="M45,93 L83,93 L80,102 L48,102 Z" fill="#66717E"/>
+  <path d="M45,93 L83,93 L82.4,95 L45.6,95 Z" fill="#D2D9DE"/>
+  <path d="M42,84 L86,84 L84,94 L44,94 Z" fill="#98A3AE"/>
+  <path d="M42,84 L86,84 L85.6,86 L42.4,86 Z" fill="#D2D9DE"/>
+  <path d="M44,92 L84,92" stroke="#3E4652" stroke-width="1.2"/>
+  <!-- cuirass -->
+  <path d="M42,28 C47,27 51,30 54,34 L74,34 C77,30 81,27 86,28 C90,36 95,42 98,48 C92,52 89,58 89,66 C89,74 87,80 84,84 L44,84 C41,80 39,74 39,66 C39,58 36,52 30,48 C33,42 38,36 42,28 Z" fill="url(#icon_stat_armor-steel)"/>
+  <path d="M64,36 L74,34 C77,30 81,27 86,28 C90,36 95,42 98,48 C92,52 89,58 89,66 C89,74 87,80 84,84 L64,84 Z" fill="#66717E" opacity="0.55"/>
+  <!-- keel -->
+  <path d="M64,36 L64,82" stroke="#D2D9DE" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M66,37 L66,82" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M46,40 C44,50 44,62 47,74" fill="none" stroke="#D2D9DE" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <!-- brass rolled edges -->
+  <path d="M54,34 C58,38 70,38 74,34" fill="none" stroke="#1E1813" stroke-width="5" stroke-linecap="round"/>
+  <path d="M54,34 C58,38 70,38 74,34" fill="none" stroke="#D6AC5E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M33,47 C38,49 40,54 40,60" fill="none" stroke="#1E1813" stroke-width="5" stroke-linecap="round"/>
+  <path d="M33,47 C38,49 40,54 40,60" fill="none" stroke="#D6AC5E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M95,47 C90,49 88,54 88,60" fill="none" stroke="#1E1813" stroke-width="5" stroke-linecap="round"/>
+  <path d="M95,47 C90,49 88,54 88,60" fill="none" stroke="#A57A33" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="#A57A33" stroke="#6A4B20" stroke-width="1">
+    <circle cx="47" cy="34" r="2.2"/><circle cx="81" cy="34" r="2.2"/><circle cx="49" cy="80" r="2"/><circle cx="79" cy="80" r="2"/>
+  </g>
+</svg>

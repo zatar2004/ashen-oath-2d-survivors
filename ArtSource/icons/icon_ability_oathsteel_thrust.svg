@@ -1,0 +1,63 @@
+<!-- icon_ability_oathsteel_thrust : ability icon, Oathsteel Thrust. A hand-and-a-half longsword driving diagonally
+     up to the right inside a holy_white comet streak with speed lines, a sun-gold glint at the point.
+     Kept inside the 96 px inset of ui_icon_frame so it never covers the brass corner plates.
+     The sword is authored horizontally (point to +x) and rotated -45 degrees about the centre, so local
+     -y faces the upper-left light: the upper half of the blade is lit, the lower half in shadow.
+     Outline: ink 3.5 px visible (stroke-width 7, drawn as one silhouette layer under the fills).
+     palette: ink #1E1813, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, leather_600 #643F28,
+              leather_400 #8E5E3B, earth_800 #3A2D22, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_oathsteel_thrust">
+  <g transform="translate(64 64) rotate(-45)">
+    <!-- ===== thrust streak: a comet trail running from behind the pommel to past the point ===== -->
+    <path d="M-68,0 C-30,-13 20,-16 50,-8.5 C58,-5.5 64,-2.6 72,0 C64,2.6 58,5.5 50,8.5 C20,16 -30,13 -68,0 Z" fill="#F4D57E" opacity="0.45"/>
+    <path d="M-62,0 C-24,-8.5 20,-10.5 52,-4.2 L74,0 L52,4.2 C20,10.5 -24,8.5 -62,0 Z" fill="#FFF6DE" opacity="0.9"/>
+    <!-- speed lines -->
+    <path d="M-46,-20 C-22,-24.5 4,-27 30,-26.5 C8,-23.5 -18,-21.8 -46,-20 Z" fill="#FFF6DE" opacity="0.9"/>
+    <path d="M-40,20.5 C-16,24.5 8,26.5 28,26 C6,23.8 -16,22.4 -40,20.5 Z" fill="#FFF6DE" opacity="0.9"/>
+    <path d="M-6,-34 C6,-35.8 17,-36.6 28,-36.2 C17,-34.8 6,-34.4 -6,-34 Z" fill="#F4D57E" opacity="0.85"/>
+    <path d="M-18,33 C-6,34.8 6,35.6 18,35.2 C6,34.4 -6,33.8 -18,33 Z" fill="#F4D57E" opacity="0.7"/>
+
+    <!-- ===== longsword silhouette: ink outline layer ===== -->
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-24,-5.2 L36,-4.1 C46,-3.8 55,-2.3 62,0 C55,2.3 46,3.8 36,4.1 L-24,5.2 Z"/>
+      <path d="M-27.5,0 C-27.5,-7 -26.8,-11.5 -24.6,-15.4 C-23.8,-17 -21.4,-17.4 -20.6,-16.2 C-20,-15.2 -20.4,-14.2 -21.4,-13.6 C-22.5,-10 -22.8,-6 -22.8,0 C-22.8,6 -22.5,10 -21.4,13.6 C-20.4,14.2 -20,15.2 -20.6,16.2 C-21.4,17.4 -23.8,17 -24.6,15.4 C-26.8,11.5 -27.5,7 -27.5,0 Z"/>
+      <path d="M-48,-2.8 C-41,-3.4 -34,-3.4 -27.5,-3 L-27.5,3 C-34,3.4 -41,3.4 -48,2.8 Z"/>
+      <path d="M-47,-3.8 C-48.8,-6.2 -52.2,-7.2 -55.2,-6 C-58,-4.8 -59.2,-2.3 -59.2,0 C-59.2,2.3 -58,4.8 -55.2,6 C-52.2,7.2 -48.8,6.2 -47,3.8 Z"/>
+    </g>
+
+    <!-- ===== blade: lit upper half, shadowed lower half, fuller, edge glint ===== -->
+    <path d="M-24,-5.2 L36,-4.1 C46,-3.8 55,-2.3 62,0 L-24,0 Z" fill="#98A3AE"/>
+    <path d="M-24,5.2 L36,4.1 C46,3.8 55,2.3 62,0 L-24,0 Z" fill="#66717E"/>
+    <path d="M-20,-1 L28,-0.7 C30,-0.6 31,-0.3 32,0 C31,0.3 30,0.6 28,0.7 L-20,1 Z" fill="#3E4652"/>
+    <path d="M-22,-4.7 L36,-3.6 C45,-3.3 52,-2.1 58,-0.4 C51,-2.2 44,-2.8 36,-2.7 L-22,-3.5 Z" fill="#D2D9DE"/>
+    <path d="M34,1.5 C44,1.6 51,1.1 57,0.3" fill="none" stroke="#3E4652" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- ===== crossguard (brass, quillons curving toward the point) ===== -->
+    <path d="M-27.5,0 C-27.5,-7 -26.8,-11.5 -24.6,-15.4 C-23.8,-17 -21.4,-17.4 -20.6,-16.2 C-20,-15.2 -20.4,-14.2 -21.4,-13.6 C-22.5,-10 -22.8,-6 -22.8,0 C-22.8,6 -22.5,10 -21.4,13.6 C-20.4,14.2 -20,15.2 -20.6,16.2 C-21.4,17.4 -23.8,17 -24.6,15.4 C-26.8,11.5 -27.5,7 -27.5,0 Z" fill="#A57A33"/>
+    <path d="M-26.6,-1 C-26.6,-7 -25.9,-11 -24.2,-14.6 C-23.6,-15.6 -22.6,-16 -22,-15.7 C-23.6,-12 -25,-7.5 -25.2,-1 Z" fill="#D6AC5E"/>
+    <path d="M-22.8,1 C-22.8,6 -22.5,10 -21.4,13.6 C-20.4,14.2 -20,15.2 -20.6,16.2 C-21.2,17 -22.6,17 -23.4,15.8 C-24.2,11 -24.4,6 -24.4,1 Z" fill="#6A4B20"/>
+    <circle cx="-25.1" cy="0" r="1.4" fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.7"/>
+
+    <!-- ===== hand-and-a-half leather grip with wrap lines ===== -->
+    <path d="M-48,-2.8 C-41,-3.4 -34,-3.4 -27.5,-3 L-27.5,3 C-34,3.4 -41,3.4 -48,2.8 Z" fill="#643F28"/>
+    <path d="M-48,-2.8 C-41,-3.4 -34,-3.4 -27.5,-3 L-27.5,-0.4 C-34,-0.6 -41,-0.6 -48,-0.4 Z" fill="#8E5E3B"/>
+    <g stroke="#3A2D22" stroke-width="0.9" stroke-linecap="round">
+      <path d="M-45.5,-2.9 L-43.6,3"/>
+      <path d="M-41.5,-3.2 L-39.6,3.2"/>
+      <path d="M-37.5,-3.3 L-35.6,3.3"/>
+      <path d="M-33.5,-3.2 L-31.6,3.2"/>
+    </g>
+
+    <!-- ===== pear pommel ===== -->
+    <path d="M-47,-3.8 C-48.8,-6.2 -52.2,-7.2 -55.2,-6 C-58,-4.8 -59.2,-2.3 -59.2,0 C-59.2,2.3 -58,4.8 -55.2,6 C-52.2,7.2 -48.8,6.2 -47,3.8 Z" fill="#A57A33"/>
+    <path d="M-48,-3.9 C-49.6,-5.6 -52.2,-6.2 -54.7,-5.1 C-56.7,-4.2 -57.8,-2.4 -58,-0.5 C-55.6,-2.4 -51.4,-3.2 -48,-2.5 Z" fill="#D6AC5E"/>
+    <path d="M-47,3.8 C-48.8,6.2 -52.2,7.2 -55.2,6 C-57,5.2 -58.2,3.9 -58.8,2.4 C-55.6,3.9 -50.6,4.1 -47,2.2 Z" fill="#6A4B20"/>
+  </g>
+
+  <!-- ===== glint at the point (screen space, on the tip) ===== -->
+  <g transform="translate(108 20)">
+    <path d="M0,-12 C1,-3.8 2.8,-2.4 10,0 C2.8,2.4 1,3.8 0,12 C-1,3.8 -2.8,2.4 -10,0 C-2.8,-2.4 -1,-3.8 0,-12 Z" fill="#F4D57E" opacity="0.8"/>
+    <path d="M0,-8 C0.6,-2.4 1.8,-1.6 6.8,0 C1.8,1.6 0.6,2.4 0,8 C-0.6,2.4 -1.8,1.6 -6.8,0 C-1.8,-1.6 -0.6,-2.4 0,-8 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

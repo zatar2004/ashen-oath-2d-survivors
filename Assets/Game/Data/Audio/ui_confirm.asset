@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd0a04169f1fa948b64196207548da8, type: 3}
+  m_Name: ui_confirm
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.AudioCue
+  id: ui_confirm
+  clips:
+  - {fileID: 8300000, guid: b3e15f3825a38c549a8e002732cc464c, type: 3}
+  bus: 2
+  volume: 0.75
+  pitchRange: {x: 1, y: 1}
+  maxConcurrent: 2
+  minInterval: 0.05
+  loop: 0

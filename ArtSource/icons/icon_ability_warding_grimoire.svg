@@ -1,0 +1,57 @@
+<!-- icon_ability_warding_grimoire : ability icon, Warding Grimoire. An open leather-bound book with brass corners;
+     arcane_400 runes glow on its pages and a ring-shaped ward of runes hovers above it.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, leather_600 #643F28, leather_400 #8E5E3B, parchment_500 #BFA77C,
+              parchment_300 #D8C7A1, parchment_100 #EEE4CC, brass_700 #6A4B20, brass_500 #A57A33,
+              arcane_400 #6EC8DA, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_warding_grimoire">
+  <defs>
+    <radialGradient id="icon_ability_warding_grimoire-glow" gradientUnits="userSpaceOnUse" cx="64" cy="54" r="42">
+      <stop offset="0" stop-color="#6EC8DA" stop-opacity="0.5"/><stop offset="1" stop-color="#6EC8DA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="54" r="42" fill="url(#icon_ability_warding_grimoire-glow)"/>
+  <!-- beam from the book -->
+  <path d="M48,64 C53,50 58,40 64,30 C70,40 75,50 80,64 Z" fill="#6EC8DA" opacity="0.35"/>
+  <!-- ward ring -->
+  <ellipse cx="64" cy="38" rx="36" ry="14" fill="none" stroke="#6EC8DA" stroke-width="3.2" opacity="0.9"/>
+  <ellipse cx="64" cy="38" rx="36" ry="14" fill="none" stroke="#FFF6DE" stroke-width="1"/>
+  <g fill="#6EC8DA" stroke="#FFF6DE" stroke-width="0.8" stroke-linejoin="round">
+    <path d="M24,38 L28,34 L32,38 L28,42 Z"/>
+    <path d="M60,24 L64,20 L68,24 L64,28 Z"/>
+    <path d="M96,38 L100,34 L104,38 L100,42 Z"/>
+    <path d="M39,27.5 L42.5,25 L45,28.5 L41.5,31 Z"/>
+    <path d="M83,28.5 L85.5,25 L89,27.5 L86.5,31 Z"/>
+  </g>
+
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M16,62 C34,57 52,60 64,66 C76,60 94,57 112,62 L112,100 C94,96 76,99 64,105 C52,99 34,96 16,100 Z"/>
+    <path d="M20,58 C36,52 54,54 64,62 C74,54 92,52 108,58 L108,95 C92,91 74,93 64,99 C54,93 36,91 20,95 Z"/>
+  </g>
+  <!-- cover -->
+  <path d="M16,62 C34,57 52,60 64,66 C76,60 94,57 112,62 L112,100 C94,96 76,99 64,105 C52,99 34,96 16,100 Z" fill="#643F28"/>
+  <path d="M16,62 C34,57 52,60 64,66 L64,70 C52,64 34,61 16,66 Z" fill="#8E5E3B"/>
+  <path d="M16,93 L22,99 L16,100 Z M112,93 L106,99 L112,100 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1" stroke-linejoin="round"/>
+  <!-- page stack -->
+  <path d="M20,95 C36,91 54,93 64,99 C74,93 92,91 108,95 L108,98 C92,94 74,96 64,102 C54,96 36,94 20,98 Z" fill="#BFA77C"/>
+  <!-- pages -->
+  <path d="M20,58 C36,52 54,54 64,62 L64,99 C54,93 36,91 20,95 Z" fill="#EEE4CC"/>
+  <path d="M108,58 C92,52 74,54 64,62 L64,99 C74,93 92,91 108,95 Z" fill="#D8C7A1"/>
+  <path d="M64,62 C61,59 58,57.4 55,56.4 L58,95 C60,96 62,97.4 64,99 Z" fill="#BFA77C" opacity="0.6"/>
+  <path d="M64,62 C67,59 70,57.4 73,56.4 L70,95 C68,96 66,97.4 64,99 Z" fill="#BFA77C"/>
+  <!-- runes on pages -->
+  <g fill="none" stroke="#6EC8DA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28,66 L32,73 L36,66"/>
+    <path d="M44,63 L44,74 M40.6,67 L47.4,70"/>
+    <path d="M28,82 C31,78.6 35,78.6 38,82 C35,85.4 31,85.4 28,82"/>
+    <path d="M44,79 L50,79 L47,86"/>
+    <path d="M80,63 L84,69 L80,75"/>
+    <path d="M91,64 L91,75 L96,72"/>
+    <path d="M80,82 L88,82 M84,78 L84,86"/>
+  </g>
+  <g fill="none" stroke="#FFF6DE" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28,66 L32,73 L36,66"/>
+    <path d="M80,63 L84,69 L80,75"/>
+  </g>
+</svg>

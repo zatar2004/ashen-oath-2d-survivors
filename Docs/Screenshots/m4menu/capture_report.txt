@@ -1,0 +1,6 @@
+AutoCapture 2026-11-02 01:44:45  screen 1600x900  NVIDIA GeForce RTX 3050 Ti Laptop GPU  12th Gen Intel(R) Core(TM) i7-12700H
+shot 01_menu scene=MainMenu
+shot 02_run_004s scene=Arena
+run state Playing, sim time 5.8s, kills 0, alive enemies 6, hp 100/100, damage dealt 0
+frames 715, avg frame 8.40 ms, worst 25.0 ms
+shot 03_end scene=Arena

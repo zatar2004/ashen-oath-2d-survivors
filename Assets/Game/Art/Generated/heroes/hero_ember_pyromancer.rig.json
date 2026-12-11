@@ -1,0 +1,167 @@
+{
+  "asset": "hero_ember_pyromancer",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "cape",
+      "parent": "torso",
+      "z": 0,
+      "sprite": "hero_ember_pyromancer__cape.png",
+      "pivotCanvas": [
+        112.0,
+        96.0
+      ],
+      "pivot": [
+        0.9512195121951219,
+        0.5526315789473684
+      ],
+      "size": [
+        41,
+        76
+      ]
+    },
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "hero_ember_pyromancer__arm-back.png",
+      "pivotCanvas": [
+        146.0,
+        96.0
+      ],
+      "pivot": [
+        0.37209302325581395,
+        0.8023255813953488
+      ],
+      "size": [
+        43,
+        86
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "hero_ember_pyromancer__leg-back.png",
+      "pivotCanvas": [
+        137.0,
+        147.0
+      ],
+      "pivot": [
+        0.3953488372093023,
+        0.8556701030927836
+      ],
+      "size": [
+        43,
+        97
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "hero_ember_pyromancer__leg-front.png",
+      "pivotCanvas": [
+        119.0,
+        148.0
+      ],
+      "pivot": [
+        0.4186046511627907,
+        0.846938775510204
+      ],
+      "size": [
+        43,
+        98
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "hero_ember_pyromancer__torso.png",
+      "pivotCanvas": [
+        128.0,
+        148.0
+      ],
+      "pivot": [
+        0.44776119402985076,
+        0.33009708737864074
+      ],
+      "size": [
+        67,
+        103
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "hero_ember_pyromancer__head.png",
+      "pivotCanvas": [
+        129.0,
+        86.0
+      ],
+      "pivot": [
+        0.47692307692307695,
+        0.24615384615384617
+      ],
+      "size": [
+        65,
+        65
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "hero_ember_pyromancer__weapon.png",
+      "pivotCanvas": [
+        119.0,
+        154.0
+      ],
+      "pivot": [
+        0.3684210526315789,
+        0.6101694915254237
+      ],
+      "size": [
+        38,
+        59
+      ],
+      "grip": [
+        119.0,
+        154.0
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "hero_ember_pyromancer__arm-front.png",
+      "pivotCanvas": [
+        110.0,
+        96.0
+      ],
+      "pivot": [
+        0.425,
+        0.8068181818181819
+      ],
+      "size": [
+        40,
+        88
+      ],
+      "hand": [
+        119.0,
+        154.0
+      ]
+    }
+  ]
+}

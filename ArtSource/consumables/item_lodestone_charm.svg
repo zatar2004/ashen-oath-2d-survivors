@@ -1,0 +1,78 @@
+<!-- item_lodestone_charm : consumable, Lodestone Charm. A rough faceted lodestone (metallic black magnetite:
+     iron_900 / iron_700 facets with steel glints) gripped by a forged steel cap and three claws, hanging
+     from a steel bail on a leather cord loop. An arcane_400 spiral rune glows in the stone and two pairs of
+     arcane field arcs bow out on either side, pulling a few steel flecks toward the charm.
+     Light from the upper left: lit facets upper-left, darkest facets lower-right.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills; the cord gets an
+     ink line 3.5 px wider on each side.
+     palette: ink #1E1813, shadow_deep #2B231D, iron_900 #262B33, iron_700 #3E4652, stone_700 #4E4A45,
+              steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE, leather_600 #643F28, leather_400 #8E5E3B,
+              arcane_400 #6EC8DA, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-asset="item_lodestone_charm">
+  <!-- ===== arcane field arcs (behind) ===== -->
+  <g fill="none" stroke="#6EC8DA" stroke-linecap="round">
+    <path d="M30,42 C17,48 17,68 31,74" stroke-width="2.4" opacity="0.75"/>
+    <path d="M27,35 C8,44 8,74 29,82" stroke-width="1.8" opacity="0.45"/>
+    <path d="M66,42 C79,48 79,68 65,74" stroke-width="2.4" opacity="0.75"/>
+    <path d="M69,35 C88,44 88,74 67,82" stroke-width="1.8" opacity="0.45"/>
+  </g>
+
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M43.5,29 C37,25 34,17 38.5,12.5 C42,9.4 54,9.4 57.5,12.5 C62,17 59,25 52.5,29" fill="none" stroke-width="10.5"/>
+    <circle cx="48" cy="30" r="5.4" stroke-width="7"/>
+    <path d="M48,36 L62,43 L65,61 L53,76.5 L36.5,72.5 L31,53 L36,40 Z" stroke-width="7"/>
+    <path d="M38.5,40.5 C40,36.5 44,35 48,35 C52,35 56,36.5 58.5,41 L55.5,43.5 L41,43.5 Z" stroke-width="7"/>
+  </g>
+
+  <!-- ===== leather cord loop ===== -->
+  <path d="M43.5,29 C37,25 34,17 38.5,12.5 C42,9.4 54,9.4 57.5,12.5 C62,17 59,25 52.5,29" fill="none" stroke="#643F28" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M42.6,27.6 C37.4,24 35.4,17.6 39.2,13.8 C42,11.4 47,10.8 51.6,11" fill="none" stroke="#8E5E3B" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ===== steel bail ===== -->
+  <circle cx="48" cy="30" r="5.4" fill="none" stroke="#66717E" stroke-width="3"/>
+  <path d="M43.4,28.4 C44.2,26 46,24.8 48,24.8" fill="none" stroke="#D2D9DE" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- ===== lodestone ===== -->
+  <path d="M48,36 L62,43 L65,61 L53,76.5 L36.5,72.5 L31,53 L36,40 Z" fill="#262B33"/>
+  <!-- facets: upper-left lit, lower-right darkest -->
+  <path d="M36,40 L48,36 L46,52 L31,53 Z" fill="#4E4A45"/>
+  <path d="M48,36 L62,43 L57,55 L46,52 Z" fill="#3E4652"/>
+  <path d="M31,53 L46,52 L44,66 L36.5,72.5 Z" fill="#3E4652"/>
+  <path d="M46,52 L57,55 L53,76.5 L44,66 Z" fill="#262B33"/>
+  <path d="M57,55 L65,61 L53,76.5 Z" fill="#2B231D"/>
+  <path d="M62,43 L65,61 L57,55 Z" fill="#262B33"/>
+  <!-- facet edges and metallic glints -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36.6,41 L47.6,37.2" stroke="#98A3AE" stroke-width="1.2"/>
+    <path d="M32.2,52 L36.6,41.4" stroke="#98A3AE" stroke-width="1.1"/>
+    <path d="M48,37 L46,52 L57,55" stroke="#66717E" stroke-width="0.9" opacity="0.8"/>
+    <path d="M46,52 L31.8,53" stroke="#66717E" stroke-width="0.9" opacity="0.6"/>
+    <path d="M46,52 L44,66 L37,72" stroke="#262B33" stroke-width="0.9"/>
+  </g>
+  <path d="M38.5,43.5 C39.5,42.6 40.8,42.2 42,42.2" fill="none" stroke="#D2D9DE" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- ===== arcane spiral rune ===== -->
+  <path d="M48.6,57.6 C50.4,57 51.2,59 50,60.2 C48.4,61.8 45.4,60.6 45.6,58 C45.8,55 49.6,53.6 52,55.4 C55,57.6 54,62.6 50.4,64.2 C46.2,66 41.2,63.6 41,58.6" fill="none" stroke="#6EC8DA" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+  <path d="M48.6,57.6 C50.4,57 51.2,59 50,60.2 C48.4,61.8 45.4,60.6 45.6,58 C45.8,55 49.6,53.6 52,55.4 C55,57.6 54,62.6 50.4,64.2 C46.2,66 41.2,63.6 41,58.6" fill="none" stroke="#6EC8DA" stroke-width="1.7" stroke-linecap="round"/>
+  <circle cx="48.6" cy="58.8" r="0.9" fill="#FFF6DE"/>
+
+  <!-- ===== steel cap and claws ===== -->
+  <path d="M38.5,40.5 C40,36.5 44,35 48,35 C52,35 56,36.5 58.5,41 L55.5,43.5 L41,43.5 Z" fill="#66717E" stroke="#262B33" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M39.6,40.2 C41,37.4 44.4,36.2 48,36.2 C51,36.2 53.6,37 55.4,38.6" fill="none" stroke="#D2D9DE" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M41,43.5 L55.5,43.5" stroke="#3E4652" stroke-width="1"/>
+  <g fill="#98A3AE" stroke="#262B33" stroke-width="0.9" stroke-linejoin="round">
+    <path d="M29.4,50 L34.6,52 L34,57 L29.8,56 Z"/>
+    <path d="M66.4,57.4 L62.2,59 L62,63.6 L65.6,63 Z" fill="#66717E"/>
+    <path d="M48.4,73.6 L54.4,74.6 L52.8,79 L48.6,78 Z" fill="#66717E"/>
+  </g>
+  <path d="M30.2,50.8 L33.8,52.2" stroke="#D2D9DE" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- ===== steel flecks drawn toward the charm ===== -->
+  <g fill="#98A3AE" stroke="#1E1813" stroke-width="0.8" stroke-linejoin="round">
+    <path d="M14,52 L17,50.6 L16.6,53.4 Z"/>
+    <path d="M16,70 L19,71.6 L16.2,72.8 Z"/>
+    <path d="M82,50 L79,49 L79.6,51.8 Z"/>
+    <path d="M80,68 L77,69.8 L79.8,71.2 Z"/>
+  </g>
+</svg>

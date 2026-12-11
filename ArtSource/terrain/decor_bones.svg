@@ -1,0 +1,42 @@
+<!-- decor_bones : scattered old bones (GroundDecor), seen from above, half sunk in the dirt: a long thigh
+     bone lying diagonally, two curved rib fragments, a vertebra and a splinter. Weathered, deliberately
+     dim so it stays ground: parchment_500 base, earth_200 shadow side (lower-right), parchment_300 only as
+     a thin lit edge upper-left; earth_600 dirt lips cover the buried ends; earth_800 contact shadow.
+     Decal-class line: 1.5 px visible earth_400 rim (stroke-width 3, paint-order stroke), no ink.
+     Centre pivot.
+     palette: earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840, earth_200 #8E7356,
+              parchment_500 #BFA77C, parchment_300 #D8C7A1 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="64" viewBox="0 0 96 64" data-asset="decor_bones" data-anchor="48 32">
+  <!-- contact shadows -->
+  <g fill="none" opacity="0.45" stroke="#3A2D22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19,23 L70,46"/>
+    <path d="M30,50 C38,54 50,56 60,54"/>
+    <path d="M58,18 C66,17 74,19 80,24"/>
+    <path d="M82,40 L92,40"/>
+  </g>
+  <!-- thigh bone -->
+  <path d="M14,17 C12,14 15,11 18,12.5 C20,11 23,12 23,15 C23,17 22,18.5 21.5,19.5 L64,38 C65.5,37 68,36.5 70,38 C73,36.5 76,39.5 74,42.5 C76,45 73,48 70,46.5 C68,48 65,47 64.5,44.5 L19.5,25 C18,26 15,26 14.5,23.5 C11.5,23 11,18.5 14,17 Z" fill="#BFA77C" stroke="#725840" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M19.5,25 L64.5,44.5 C65,47 68,48 70,46.5 C73,48 76,45 74,42.5 C72,44 69,44 67,42.5 L21,22.5 C20,23.5 17,24.4 14.5,23.5 C15,26 18,26 19.5,25 Z" fill="#8E7356"/>
+  <path d="M15,16 C15.5,14 17.5,13.6 19,14.4 M22.5,18.6 L62,35.6" fill="none" stroke="#D8C7A1" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- dirt lip over the knee end -->
+  <path d="M64,49 C66,45 72,44 77,46 C79,48 77,51 72,51.5 C68,52 64.5,51 64,49 Z" fill="#56412F"/>
+  <path d="M64.6,48 C67,46 71.5,45.5 75.5,46.4" fill="none" stroke="#725840" stroke-width="1" stroke-linecap="round"/>
+  <!-- rib 1 -->
+  <path d="M28,46 C36,50.5 48,52 58,50 L58.5,52.8 C48,55 35.5,53.5 27,48.6 Z" fill="#BFA77C" stroke="#725840" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M27.6,47.6 C36,52 48,53.6 58.4,51.6 L58.5,52.8 C48,55 35.5,53.5 27,48.6 Z" fill="#8E7356"/>
+  <!-- rib 2 -->
+  <path d="M56,14 C64,12.5 73,14.5 80,20 L78.2,22 C72,17.4 64,15.6 56.4,16.8 Z" fill="#BFA77C" stroke="#725840" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M56.2,15.8 C64,14.6 72,16.4 78.9,21.2 L78.2,22 C72,17.4 64,15.6 56.4,16.8 Z" fill="#8E7356"/>
+  <path d="M56,14 C60,13.2 64,13 68,13.5" fill="none" stroke="#D8C7A1" stroke-width="1" stroke-linecap="round"/>
+  <!-- rib 2 buried end -->
+  <path d="M75,22 C77,19 82,18 85,20.5 C86,23 83,25 79,24.6 C76.5,24.4 75,23.4 75,22 Z" fill="#56412F"/>
+  <!-- vertebra -->
+  <g transform="translate(44 6)">
+  <path d="M38,30 C37,27.5 39,25.6 41.6,26 L43,24 L44.6,26.4 C47,26.6 48.4,28.6 47.6,31 L49.4,32.6 L46.6,33.4 C45,35 42,35 40.4,33.4 L37.4,33.6 L38.8,31.6 Z" fill="#BFA77C" stroke="#725840" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M47.6,31 C46.6,33.4 42,34.2 39.6,32.4 L40.4,33.4 C42,35 45,35 46.6,33.4 L49.4,32.6 Z" fill="#8E7356"/>
+  <ellipse cx="42.8" cy="29.8" rx="2" ry="1.5" fill="#8E7356"/>
+  </g>
+  <!-- splinter -->
+  <path d="M8,40 L18,37.4 L19,39 L9,41.6 Z" fill="#BFA77C" stroke="#725840" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M9,41.6 L19,39 L18.6,38.4 L8.6,41 Z" fill="#8E7356"/>
+</svg>

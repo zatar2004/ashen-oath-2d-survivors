@@ -1,0 +1,17 @@
+<!-- vfx_impact_shard : impact spark shard (AirFX). A small white-gold sliver pointing right (+x = direction of
+     travel; VfxService rotates it along its velocity and tints it): sun_gold sheath, holy_white core and a
+     tail that fades out to the left. Player effect: warm and light, no ink outline. Very light overall so a
+     runtime tint reads cleanly. Pivot = centre.
+     palette: sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="16" viewBox="0 0 32 16" data-asset="vfx_impact_shard">
+  <defs>
+    <linearGradient id="vfx_impact_shard-sheath" gradientUnits="userSpaceOnUse" x1="1" y1="0" x2="22" y2="0">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0"/><stop offset="1" stop-color="#F4D57E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="vfx_impact_shard-core" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="24" y2="0">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="0.2"/><stop offset="1" stop-color="#FFF6DE" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path d="M1,8 C8,6.6 15,4.4 21,3.6 C25,3.4 28.5,5.6 31,8 C28.5,10.4 25,12.6 21,12.4 C15,11.6 8,9.4 1,8 Z" fill="url(#vfx_impact_shard-sheath)"/>
+  <path d="M6,8 C12,7.2 17,6 21.5,5.6 C24.6,5.5 27.4,6.6 29.6,8 C27.4,9.4 24.6,10.5 21.5,10.4 C17,10 12,8.8 6,8 Z" fill="url(#vfx_impact_shard-core)"/>
+</svg>

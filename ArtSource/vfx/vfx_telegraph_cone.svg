@@ -1,0 +1,22 @@
+<!-- vfx_telegraph_cone : danger telegraph, 60-degree cone outline (Telegraph layer). The wedge opens to the
+     right from the pivot / data-anchor (0, 128) (the attacker), radius 240, +/-30 degrees. Border: holy_white
+     dashes edged in crimson_800 (same treatment as the circle and lane), closed near the apex by a small arc
+     at r = 14 so the tip never clips the canvas. A faint continuous guide just inside, and three chevrons
+     along the axis growing with distance, pointing outward. Transparent elsewhere. Pair with
+     vfx_telegraph_cone_fill (identical wedge).
+     palette: holy_white #FFF6DE, crimson_800 #4E1717 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="vfx_telegraph_cone" data-anchor="0 128">
+  <!-- faint guide just inside the border -->
+  <path d="M24.3,122.1 L199.7,20.8 A226.6,226.6 0 0 1 199.7,235.2 L24.3,133.9" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linejoin="round" opacity="0.4"/>
+  <!-- dashed border -->
+  <path d="M12.12,121 L207.85,8 A240,240 0 0 1 207.85,248 L12.12,135 A14,14 0 0 0 12.12,121 Z" fill="none" stroke="#4E1717" stroke-width="9.5"
+        stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12" opacity="0.85"/>
+  <path d="M12.12,121 L207.85,8 A240,240 0 0 1 207.85,248 L12.12,135 A14,14 0 0 0 12.12,121 Z" fill="none" stroke="#FFF6DE" stroke-width="5.5"
+        stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12"/>
+  <!-- chevrons pointing outward along the axis -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66,110 L84,128 L66,146 M120,104 L142,128 L120,152 M174,98 L200,128 L174,158" stroke="#4E1717" stroke-width="14" opacity="0.7"/>
+    <path d="M66,110 L84,128 L66,146 M120,104 L142,128 L120,152 M174,98 L200,128 L174,158" stroke="#FFF6DE" stroke-width="9" opacity="0.9"/>
+  </g>
+</svg>

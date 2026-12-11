@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a03cd247a819c084188513970b456e4b, type: 3}
+  m_Name: throwing_knives
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.ThrowingKnivesDefinition
+  id: throwing_knives
+  nameKey: ability.throwing_knives.name
+  descriptionKey: ability.throwing_knives.desc
+  icon: {fileID: 21300000, guid: c31c875528d3fdf48b66d8488c12af5a, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 5
+  inStagePool: 1
+  activateSound: {fileID: 11400000, guid: 277374796339061468fc43de3c05e945, type: 2}
+  impactSound: {fileID: 11400000, guid: 19111753b904a2d47ace2cc1ad6b57b3, type: 2}
+  damage:
+    values:
+    - 5
+    - 10
+    - 20
+    - 40
+    - 80
+  cooldown:
+    values:
+    - 0.5
+  count:
+    values: 0200000003000000040000000500000006000000i
+  throwInterval:
+    values:
+    - 0.25
+  speed:
+    values:
+    - 8.715
+  knockback:
+    values:
+    - 1.75
+  pierce:
+    values: 00000000i
+  maxDistance: 24.9
+  hitRadius: 0.3
+  targetRange: 12
+  projectileSprite: {fileID: 21300000, guid: 466ae1772778b07409b09480b74b858d, type: 3}
+  visualScale: 1.5
+  throwHeight: 0.6

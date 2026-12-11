@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d77d8b991be3d94cb7ab8634b81be9a, type: 3}
+  m_Name: blackwood_crossbowman
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.EnemyDefinition
+  id: blackwood_crossbowman
+  nameKey: enemy.blackwood_crossbowman.name
+  family: 1
+  rig: {fileID: 11400000, guid: 58ae2cbad1c0e3340ae2929b006df2f4, type: 2}
+  visualScale: 1
+  maxHealth: 25
+  moveSpeed: 2.0168998
+  bodyRadius: 0.28
+  hurtRadius: 0.4
+  aimHeight: 0.56
+  knockbackResistance: 0
+  contactDamage: 0
+  contactCooldown: 1
+  contactRange: 0.12
+  ranged:
+    attackRange: 4.98
+    holdDistance: 4.18
+    attackCooldown: 2
+    windup: 0.45
+    projectile:
+      sprite: {fileID: 21300000, guid: ab59e4304fae9824c8a14f7fe113c56c, type: 3}
+      speed: 7.4700003
+      damage: 4
+      lifetime: 3.3333333
+      radius: 0.14
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1.25
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+  throwing:
+    throwRange: 6.5
+    holdDistance: 5
+    attackCooldown: 3.5
+    windup: 0.55
+    flightTime: 1.1
+    arcHeight: 1.6
+    vesselSprite: {fileID: 0}
+    hazard:
+      sprite: {fileID: 0}
+      radius: 1.2
+      duration: 3
+      tickInterval: 0.5
+      damagePerTick: 3
+      pullStrength: 0
+      armDelay: 0
+      loopSound: {fileID: 0}
+  returning:
+    preferredRange: 4.5
+    attackCooldown: 3
+    windup: 0.4
+    outwardDistance: 5
+    flightTime: 1.4
+    damage: 8
+    radius: 0.35
+    spinDegreesPerSecond: 720
+    sprite: {fileID: 0}
+  loot:
+    entries:
+    - type: 1
+      value: 2
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 45
+    - type: 2
+      value: 1
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 20
+    - type: 2
+      value: 2
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 4.5
+    - type: 2
+      value: 5
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 0.5
+    - type: 0
+      value: 0
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 30
+    rolls: 2
+  strideScale: 1
+  attackSound: {fileID: 11400000, guid: 6364f2ee007edff47a31a9de6747308d, type: 2}
+  deathSound: {fileID: 11400000, guid: 5d15a621e8709ff46bcce0b25db6e5e2, type: 2}

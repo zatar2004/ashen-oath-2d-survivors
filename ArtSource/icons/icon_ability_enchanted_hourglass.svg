@@ -1,0 +1,64 @@
+<!-- icon_ability_enchanted_hourglass : ability icon (passive), Enchanted Hourglass. An hourglass in a brass and oak
+     frame; the glowing sun-gold sand falls in a bright stream, with small sparkles around the glass.
+     Passive motif: soft sun_gold halo disc and faint halo ring behind the object.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, earth_600 #56412F,
+              earth_400 #725840, earth_200 #8E7356, steel_100 #D2D9DE, ember_300 #F6B85A, sun_gold #F4D57E,
+              holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_enchanted_hourglass">
+  <defs>
+    <radialGradient id="icon_ability_enchanted_hourglass-halo" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="50">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.32"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="icon_ability_enchanted_hourglass-glass">
+      <path d="M45,26 C45,46 60,56 62,64 C60,72 45,82 45,102 L83,102 C83,82 68,72 66,64 C68,56 83,46 83,26 Z"/>
+    </clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_ability_enchanted_hourglass-halo)"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#F4D57E" stroke-width="1.4" opacity="0.3"/>
+
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M45,26 C45,46 60,56 62,64 C60,72 45,82 45,102 L83,102 C83,82 68,72 66,64 C68,56 83,46 83,26 Z"/>
+    <path d="M33,24 L39,24 L39,104 L33,104 Z"/>
+    <path d="M89,24 L95,24 L95,104 L89,104 Z"/>
+    <path d="M28,16 L100,16 L100,26 L28,26 Z"/>
+    <path d="M28,102 L100,102 L100,112 L28,112 Z"/>
+  </g>
+  <!-- glass -->
+  <path d="M45,26 C45,46 60,56 62,64 C60,72 45,82 45,102 L83,102 C83,82 68,72 66,64 C68,56 83,46 83,26 Z" fill="#D2D9DE" opacity="0.3"/>
+  <g clip-path="url(#icon_ability_enchanted_hourglass-glass)">
+    <!-- remaining upper sand -->
+    <path d="M44,44 C54,47 74,47 84,44 L84,70 L44,70 Z" fill="#F6B85A"/>
+    <path d="M44,44 C54,47 74,47 84,44 C74,42 54,42 44,44 Z" fill="#F4D57E"/>
+    <!-- lower pile -->
+    <path d="M40,104 L40,96 C50,92 56,82 64,80 C72,82 78,92 88,96 L88,104 Z" fill="#F6B85A"/>
+    <path d="M44,96 C52,92 57,84 64,81 C60,86 56,92 50,97 Z" fill="#F4D57E"/>
+  </g>
+  <!-- sand stream -->
+  <path d="M63,62 L65,62 L65,82 L63,82 Z" fill="#FFF6DE"/>
+  <!-- glass highlights -->
+  <path d="M49.4,30 C49.6,40 54,47 58,52" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M49.6,98 C49.8,90 53,83 57,78" fill="none" stroke="#FFF6DE" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+  <!-- oak posts -->
+  <path d="M33,24 L39,24 L39,104 L33,104 Z" fill="#725840"/>
+  <path d="M33,24 L35.6,24 L35.6,104 L33,104 Z" fill="#8E7356"/>
+  <path d="M89,24 L95,24 L95,104 L89,104 Z" fill="#56412F"/>
+  <path d="M89,24 L91.6,24 L91.6,104 L89,104 Z" fill="#725840"/>
+  <g fill="#A57A33" stroke="#6A4B20" stroke-width="1">
+    <ellipse cx="36" cy="64" rx="4.6" ry="3"/><ellipse cx="92" cy="64" rx="4.6" ry="3"/>
+  </g>
+  <!-- brass plates -->
+  <path d="M28,16 L100,16 L100,26 L28,26 Z" fill="#A57A33"/>
+  <path d="M28,16 L100,16 L100,19.6 L28,19.6 Z" fill="#D6AC5E"/>
+  <path d="M28,23 L100,23 L100,26 L28,26 Z" fill="#6A4B20"/>
+  <path d="M28,102 L100,102 L100,112 L28,112 Z" fill="#A57A33"/>
+  <path d="M28,102 L100,102 L100,105.6 L28,105.6 Z" fill="#D6AC5E"/>
+  <path d="M28,109 L100,109 L100,112 L28,112 Z" fill="#6A4B20"/>
+  <!-- sparkles -->
+  <g fill="#FFF6DE">
+    <path d="M104,40 C104.6,44 105.6,45 109.6,45.6 C105.6,46.2 104.6,47.2 104,51.2 C103.4,47.2 102.4,46.2 98.4,45.6 C102.4,45 103.4,44 104,40 Z"/>
+    <path d="M22,78 C22.5,81.2 23.3,82 26.5,82.5 C23.3,83 22.5,83.8 22,87 C21.5,83.8 20.7,83 17.5,82.5 C20.7,82 21.5,81.2 22,78 Z"/>
+  </g>
+  <circle cx="64" cy="72" r="1.4" fill="#F4D57E"/>
+</svg>

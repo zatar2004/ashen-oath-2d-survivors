@@ -1,0 +1,38 @@
+<!-- icon_stat_max_health : permanent upgrade icon, Max Health. Stat family motif: a round brass medallion with a
+     recessed oath-blue field. On it, a steel-rimmed heater shield with a parchment field bearing a crimson heart.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, oath_800 #26303D,
+              oath_600 #3E4D60, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              parchment_500 #BFA77C, parchment_300 #D8C7A1, parchment_100 #EEE4CC, crimson_800 #4E1717,
+              crimson_600 #7E2622, crimson_400 #B03E33, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_stat_max_health">
+  <defs>
+    <linearGradient id="icon_stat_max_health-ring" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="108" y2="108">
+      <stop offset="0" stop-color="#D6AC5E"/><stop offset="1" stop-color="#A57A33"/>
+    </linearGradient>
+    <radialGradient id="icon_stat_max_health-field" gradientUnits="userSpaceOnUse" cx="56" cy="54" r="46">
+      <stop offset="0" stop-color="#3E4D60"/><stop offset="1" stop-color="#26303D"/>
+    </radialGradient>
+  </defs>
+  <!-- medallion -->
+  <circle cx="64" cy="64" r="50" fill="#1E1813" stroke="#1E1813" stroke-width="7"/>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_stat_max_health-ring)"/>
+  <path d="M106,72 C102,94 84,112 64,112 C88,108 104,92 108,64 Z" fill="#6A4B20"/>
+  <path d="M20,58 C22,36 40,18 64,16" fill="none" stroke="#FFF6DE" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="64" cy="64" r="41" fill="#6A4B20"/>
+  <circle cx="64" cy="64" r="39.4" fill="url(#icon_stat_max_health-field)"/>
+  <g fill="#6A4B20"><circle cx="64" cy="18.4" r="1.6"/><circle cx="109.6" cy="64" r="1.6"/><circle cx="64" cy="109.6" r="1.6"/><circle cx="18.4" cy="64" r="1.6"/></g>
+
+  <!-- shield -->
+  <path d="M36,32 C48,28 80,28 92,32 C93,62 84,86 64,100 C44,86 35,62 36,32 Z" fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M36,32 C48,28 80,28 92,32 C93,62 84,86 64,100 C44,86 35,62 36,32 Z" fill="#98A3AE"/>
+  <path d="M64,30 C74,30 86,30.6 92,32 C93,62 84,86 64,100 Z" fill="#66717E"/>
+  <path d="M42,36.6 C52,34 76,34 86.4,36.6 C87,62 80,82 64,93 C48,82 41,62 42,36.6 Z" fill="#D8C7A1"/>
+  <path d="M64,34.6 C72,34.8 80,35.4 86.4,36.6 C87,62 80,82 64,93 Z" fill="#BFA77C"/>
+  <path d="M38.6,34 C48,31 70,30.6 82,31.6" fill="none" stroke="#D2D9DE" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- heart -->
+  <path d="M64,84 C50,74 44,66 44,57 C44,50 49,46 54.4,46 C59,46 62,49 64,53 C66,49 69,46 73.6,46 C79,46 84,50 84,57 C84,66 78,74 64,84 Z" fill="#1E1813" stroke="#1E1813" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M64,84 C50,74 44,66 44,57 C44,50 49,46 54.4,46 C59,46 62,49 64,53 C66,49 69,46 73.6,46 C79,46 84,50 84,57 C84,66 78,74 64,84 Z" fill="#B03E33"/>
+  <path d="M84,57 C84,66 78,74 64,84 C72,76 80,68 80.6,58 C80.8,54 79.6,50.6 77.4,48.4 C81.4,49.4 84,52.6 84,57 Z" fill="#7E2622"/>
+  <path d="M48.6,56 C48.6,52.4 51,50 54,50" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+</svg>

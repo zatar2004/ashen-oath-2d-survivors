@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8649e5fe76d06fe41842482563d8abaa, type: 3}
+  m_Name: crimson_elixir
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.ConsumableDefinition
+  id: crimson_elixir
+  nameKey: item.crimson_elixir.name
+  descriptionKey: item.crimson_elixir.desc
+  icon: {fileID: 21300000, guid: 278fefa505477014dbce0769f85304b1, type: 3}
+  slot: 1
+  stackCapacity: 5
+  effect: 1
+  amount: 50
+  duration: 30
+  useSound: {fileID: 11400000, guid: 981b5759f885d544ea72e647e83ae814, type: 2}

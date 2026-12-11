@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf73940fa2f61214a921298c46b5e716, type: 3}
+  m_Name: hollow_castellan
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.BossDefinition
+  id: hollow_castellan
+  nameKey: boss.hollow_castellan.name
+  titleKey: boss.hollow_castellan.title
+  rig: {fileID: 11400000, guid: cebbc64089f52e947848d6929413be85, type: 2}
+  visualScale: 1
+  maxHealth: 3000
+  moveSpeed: 2.0168998
+  bodyRadius: 0.7
+  hurtRadius: 0.95
+  aimHeight: 1.35
+  knockbackResistance: 0.9
+  contactDamage: 20
+  contactCooldown: 1
+  attacks:
+  - type: 0
+    weight: 1
+    cooldown: 0
+    minRange: 0
+    maxRange: 99
+    windup: 0
+    recovery: 0
+    duration: 2.5
+    chargeSpeed: 12
+    chargeDistance: 9
+    chargeWidth: 1.4
+    chargeDamage: 20
+    lockDirectionAt: 0.7
+    projectileCount: 7
+    spreadDegrees: 60
+    volleys: 1
+    volleyInterval: 0.3
+    projectile:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    flaskCount: 3
+    flaskFlightTime: 1.1
+    flaskRadius: 1.5
+    flaskDamage: 15
+    fragments: 6
+    flaskScatter: 2.5
+    fragment:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    arms: 4
+    rotationSpeed: 90
+    fireInterval: 0.12
+  - type: 1
+    weight: 1
+    cooldown: 2.5
+    minRange: 3
+    maxRange: 99
+    windup: 0.9
+    recovery: 1
+    duration: 2.5
+    chargeSpeed: 12.201
+    chargeDistance: 8.715
+    chargeWidth: 1.6
+    chargeDamage: 20
+    lockDirectionAt: 0.45
+    projectileCount: 7
+    spreadDegrees: 60
+    volleys: 1
+    volleyInterval: 0.3
+    projectile:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    flaskCount: 3
+    flaskFlightTime: 1.1
+    flaskRadius: 1.5
+    flaskDamage: 15
+    fragments: 6
+    flaskScatter: 2.5
+    fragment:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    arms: 4
+    rotationSpeed: 90
+    fireInterval: 0.12
+  idleBetweenAttacks: 0.5
+  reward:
+    entries:
+    - type: 1
+      value: 50
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 100
+    rolls: 1
+  rewardChest: {fileID: 11400000, guid: 38efe068c56b0d24bb8cdafbaaddaaf4, type: 2}
+  rewardCoins: 50
+  arrivalSound: {fileID: 11400000, guid: bb1a7fd64bc20a44a9318d6309e8993c, type: 2}
+  attackSound: {fileID: 11400000, guid: 253febdbd6399094990f7319124039f3, type: 2}
+  deathSound: {fileID: 11400000, guid: 49f3b115be7aa7c468611144302fdbb0, type: 2}

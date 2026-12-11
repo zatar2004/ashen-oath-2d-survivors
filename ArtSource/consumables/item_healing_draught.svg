@@ -1,0 +1,68 @@
+<!-- item_healing_draught : consumable, Healing Draught. A round-bellied glass flask two-thirds full of red
+     draught, cork stopper bound with twine. The liquid is a crimson_400 -> crimson_600 gradient along the
+     light (upper left -> lower right) with a lit meniscus and a few bubbles; the empty glass is a pale
+     translucent steel tint. Big holy_white glass highlight on the upper left, thin reflected rim on the
+     lower right.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, crimson_800 #4E1717, crimson_600 #7E2622, crimson_400 #B03E33, steel_300 #98A3AE,
+              steel_100 #D2D9DE, holy_white #FFF6DE, earth_800 #3A2D22, earth_400 #725840, earth_200 #8E7356,
+              parchment_500 #BFA77C, leather_400 #8E5E3B -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-asset="item_healing_draught">
+  <defs>
+    <linearGradient id="item_healing_draught-liquid" gradientUnits="userSpaceOnUse" x1="30" y1="44" x2="66" y2="82">
+      <stop offset="0" stop-color="#B03E33"/><stop offset="1" stop-color="#7E2622"/>
+    </linearGradient>
+    <clipPath id="item_healing_draught-body"><circle cx="48" cy="59" r="23"/></clipPath>
+  </defs>
+
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round">
+    <circle cx="48" cy="59" r="23"/>
+    <path d="M41,40 L41,24 L55,24 L55,40 Z"/>
+    <path d="M37.5,24.5 C37.5,21.5 39.5,20 42,20 L54,20 C56.5,20 58.5,21.5 58.5,24.5 C58.5,26.5 57,27.5 55,27.5 L41,27.5 C39,27.5 37.5,26.5 37.5,24.5 Z"/>
+    <path d="M41.5,21 L41.5,12.5 C41.5,9.5 44,8 48,8 C52,8 54.5,9.5 54.5,12.5 L54.5,21 Z"/>
+  </g>
+
+  <!-- ===== glass body: empty upper part (translucent) ===== -->
+  <circle cx="48" cy="59" r="23" fill="#D2D9DE" opacity="0.35"/>
+  <path d="M41.5,27 L54.5,27 L54.5,40 L41.5,40 Z" fill="#D2D9DE" opacity="0.35"/>
+
+  <!-- ===== liquid ===== -->
+  <g clip-path="url(#item_healing_draught-body)">
+    <path d="M20,47 C30,49.5 66,49.5 76,47 L76,90 L20,90 Z" fill="url(#item_healing_draught-liquid)"/>
+    <!-- meniscus surface -->
+    <path d="M24,47.6 C32,50.4 64,50.4 72,47.6 C64,45.4 32,45.4 24,47.6 Z" fill="#B03E33"/>
+    <path d="M28,47.4 C36,49 60,49 68,47.4" fill="none" stroke="#FFF6DE" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+    <!-- shadow side of the liquid -->
+    <path d="M71,52 C73,64 66,78 50,82 C60,82.5 76,74 71,52 Z" fill="#4E1717" opacity="0.6"/>
+    <!-- bubbles -->
+    <g fill="none" stroke="#FFF6DE" stroke-width="0.9" opacity="0.7">
+      <circle cx="40" cy="66" r="2"/><circle cx="45" cy="58" r="1.4"/><circle cx="54" cy="70" r="1.6"/><circle cx="38" cy="55" r="1"/>
+    </g>
+    <circle cx="48" cy="74" r="1" fill="#FFF6DE" opacity="0.5"/>
+  </g>
+
+  <!-- ===== neck and lip ===== -->
+  <path d="M41.5,27 L44,27 L44,40 L41.5,40 Z" fill="#FFF6DE" opacity="0.45"/>
+  <path d="M52.5,27 L54.5,27 L54.5,40 L52.5,40 Z" fill="#98A3AE" opacity="0.5"/>
+  <path d="M37.5,24.5 C37.5,21.5 39.5,20 42,20 L54,20 C56.5,20 58.5,21.5 58.5,24.5 C58.5,26.5 57,27.5 55,27.5 L41,27.5 C39,27.5 37.5,26.5 37.5,24.5 Z" fill="#D2D9DE" opacity="0.7"/>
+  <path d="M39.5,23 C40.5,21.6 41.5,21.3 43,21.3 L53,21.3" fill="none" stroke="#FFF6DE" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M41,26.8 L55,26.8" stroke="#98A3AE" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- ===== cork ===== -->
+  <path d="M41.5,21 L41.5,12.5 C41.5,9.5 44,8 48,8 C52,8 54.5,9.5 54.5,12.5 L54.5,21 Z" fill="#8E7356"/>
+  <path d="M41.5,21 L41.5,12.5 C41.5,9.5 44,8 48,8 C46,9.5 45,11 45,13 L45,21 Z" fill="#BFA77C"/>
+  <path d="M51.5,21 L51.5,12.4 C51.5,10.6 50.6,9.2 49.2,8.4 C52.6,8.8 54.5,10.2 54.5,12.5 L54.5,21 Z" fill="#725840"/>
+  <g fill="#725840"><circle cx="47" cy="15" r="0.8"/><circle cx="50" cy="12" r="0.7"/><circle cx="49" cy="18" r="0.7"/></g>
+
+  <!-- ===== twine around the neck ===== -->
+  <path d="M40.6,31.5 L55.4,31.5 L55.4,35 L40.6,35 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="1"/>
+  <path d="M41,32.6 L55,32.6" stroke="#BFA77C" stroke-width="0.9" stroke-linecap="round" opacity="0.8"/>
+  <path d="M55,34 C58,36 59.5,39 59,42.5" fill="none" stroke="#3A2D22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M55,34 C58,36 59.5,39 59,42.5" fill="none" stroke="#8E5E3B" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- ===== glass highlights ===== -->
+  <path d="M31,52 C32.5,44.5 37.5,39.4 44,37.6 C39.5,41.2 36.4,46 35.6,53 C34.8,57.5 30.6,57 31,52 Z" fill="#FFF6DE" opacity="0.85"/>
+  <circle cx="35" cy="61" r="1.8" fill="#FFF6DE" opacity="0.8"/>
+  <path d="M66,68 C63.4,75 57.6,79.6 50.6,80.6" fill="none" stroke="#D2D9DE" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+</svg>

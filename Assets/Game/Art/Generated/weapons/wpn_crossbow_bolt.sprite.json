@@ -1,0 +1,12 @@
+{
+  "asset": "wpn_crossbow_bolt",
+  "ppu": 128.0,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "size": [
+    56,
+    12
+  ]
+}

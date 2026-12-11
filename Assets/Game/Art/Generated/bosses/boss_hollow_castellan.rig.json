@@ -1,0 +1,167 @@
+{
+  "asset": "boss_hollow_castellan",
+  "rig": "humanoid",
+  "canvas": [
+    512.0,
+    512.0
+  ],
+  "anchor": [
+    256.0,
+    448.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "cape",
+      "parent": "torso",
+      "z": 0,
+      "sprite": "boss_hollow_castellan__cape.png",
+      "pivotCanvas": [
+        236.0,
+        180.0
+      ],
+      "pivot": [
+        0.5960264900662252,
+        0.8958333333333334
+      ],
+      "size": [
+        151,
+        240
+      ]
+    },
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "boss_hollow_castellan__arm-back.png",
+      "pivotCanvas": [
+        300.0,
+        180.0
+      ],
+      "pivot": [
+        0.35443037974683544,
+        0.7932692307692308
+      ],
+      "size": [
+        79,
+        208
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "boss_hollow_castellan__leg-back.png",
+      "pivotCanvas": [
+        276.0,
+        298.0
+      ],
+      "pivot": [
+        0.32142857142857145,
+        0.8532608695652174
+      ],
+      "size": [
+        84,
+        184
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "boss_hollow_castellan__leg-front.png",
+      "pivotCanvas": [
+        234.0,
+        300.0
+      ],
+      "pivot": [
+        0.41414141414141414,
+        0.8486486486486486
+      ],
+      "size": [
+        99,
+        185
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "boss_hollow_castellan__torso.png",
+      "pivotCanvas": [
+        256.0,
+        300.0
+      ],
+      "pivot": [
+        0.4642857142857143,
+        0.3266129032258065
+      ],
+      "size": [
+        140,
+        248
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "boss_hollow_castellan__head.png",
+      "pivotCanvas": [
+        258.0,
+        156.0
+      ],
+      "pivot": [
+        0.5053763440860215,
+        0.2142857142857143
+      ],
+      "size": [
+        93,
+        98
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "boss_hollow_castellan__weapon.png",
+      "pivotCanvas": [
+        247.0,
+        307.0
+      ],
+      "pivot": [
+        0.3240418118466899,
+        0.3387533875338753
+      ],
+      "size": [
+        287,
+        369
+      ],
+      "grip": [
+        247.0,
+        307.0
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "boss_hollow_castellan__arm-front.png",
+      "pivotCanvas": [
+        212.0,
+        182.0
+      ],
+      "pivot": [
+        0.4649122807017544,
+        0.76
+      ],
+      "size": [
+        114,
+        200
+      ],
+      "hand": [
+        247.0,
+        307.0
+      ]
+    }
+  ]
+}

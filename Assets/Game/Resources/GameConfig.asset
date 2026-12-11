@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddfe59f5da2c0c9408b48e019bc0db59, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.GameConfig
+  heroes:
+  - {fileID: 11400000, guid: 4ee5b260876bb2549a86a6ea3db0e786, type: 2}
+  - {fileID: 11400000, guid: fa4d56d40cbd1c142b84784ad7e9117c, type: 2}
+  - {fileID: 11400000, guid: 0a69ec1a7edbd9a4ba24b3b1a1214784, type: 2}
+  - {fileID: 11400000, guid: 0cb46330c9977b14b9e6619ae15ba23f, type: 2}
+  - {fileID: 11400000, guid: f04334c9312f7dc45b763c2e765947f3, type: 2}
+  - {fileID: 11400000, guid: 38f547cddbb31e840a666d7344ca69f7, type: 2}
+  - {fileID: 11400000, guid: 3065db582a11a92449acda00b80d9cf5, type: 2}
+  defaultHero: {fileID: 11400000, guid: 4ee5b260876bb2549a86a6ea3db0e786, type: 2}
+  abilities:
+  - {fileID: 11400000, guid: 19ba2b994c30f9648bd035dbe62e4c7d, type: 2}
+  - {fileID: 11400000, guid: 8db2f485207f4684abac737ec732a484, type: 2}
+  - {fileID: 11400000, guid: cae70a06c7b1c9949878d3e7e992c886, type: 2}
+  - {fileID: 11400000, guid: 663cc4f171ded5f42abcc808e0ad372e, type: 2}
+  - {fileID: 11400000, guid: af353c9585d9c7843b7adb0782ca97f4, type: 2}
+  - {fileID: 11400000, guid: b3fefaef4d3fcaf4da1ab5610a839ddf, type: 2}
+  - {fileID: 11400000, guid: b41d38cf5452e80419ca87596aee6b8b, type: 2}
+  - {fileID: 11400000, guid: d53fb6cc55dfd92409b9fc8f48b92cda, type: 2}
+  - {fileID: 11400000, guid: 34a91b3860146654db13227401528da4, type: 2}
+  - {fileID: 11400000, guid: 89fad14fcbf68c044b9629b1c2fcce3d, type: 2}
+  - {fileID: 11400000, guid: a115c988ac776334c8175da6edc6705a, type: 2}
+  - {fileID: 11400000, guid: 6503624c57b743c478174fc0a7fa2df3, type: 2}
+  - {fileID: 11400000, guid: 3785902101445db4aac5a672ffb0dc16, type: 2}
+  - {fileID: 11400000, guid: cb0d23661990bb34b98b78b026cf4061, type: 2}
+  - {fileID: 11400000, guid: 44c53bd49c5767246857d24e4da6cfd8, type: 2}
+  - {fileID: 11400000, guid: 4045bb8095dda4f439ed24ef59ec37f0, type: 2}
+  - {fileID: 11400000, guid: 09ee1326611fd944289c9dae746cadac, type: 2}
+  - {fileID: 11400000, guid: 4dd494dcaa60c2541984260dbd63537f, type: 2}
+  - {fileID: 11400000, guid: b08b213a94a6a0e4fbe6836d919b0e7b, type: 2}
+  - {fileID: 11400000, guid: 97e20043e5eda9d4aacfa7d3b52262d9, type: 2}
+  - {fileID: 11400000, guid: 001bbed776217d54ca6909f9b3b39b9d, type: 2}
+  - {fileID: 11400000, guid: d0ae4ac7e20bd264bb9c6b0f8f1c3fc9, type: 2}
+  stage: {fileID: 11400000, guid: 36c33122d9224624cbc3188d6f68af61, type: 2}
+  consumables:
+  - {fileID: 11400000, guid: 10f6519a562e812439b01c68f6385688, type: 2}
+  - {fileID: 11400000, guid: e520713ab3c484b40befc3c4a245ef70, type: 2}
+  - {fileID: 11400000, guid: 9c33cab7802822a4695863c140639236, type: 2}
+  - {fileID: 11400000, guid: 9d894e3acc39d8a46a27271a5c11b4ec, type: 2}
+  permanentUpgrades:
+  - {fileID: 11400000, guid: 1ad11cdf530fbb64daf26758526787fb, type: 2}
+  - {fileID: 11400000, guid: 8342e6f0a3c22944a9504797b68506d7, type: 2}
+  - {fileID: 11400000, guid: 348ffa47029f7884da188203b4a839be, type: 2}
+  - {fileID: 11400000, guid: e569203c9681bca43a7682e5c5b3bc4f, type: 2}
+  - {fileID: 11400000, guid: ed729ed196dd5f645ab5ea87552913df, type: 2}
+  - {fileID: 11400000, guid: 7bcd3ec5a7225924cabf7468141d8484, type: 2}
+  chests:
+  - {fileID: 11400000, guid: 38efe068c56b0d24bb8cdafbaaddaaf4, type: 2}
+  - {fileID: 11400000, guid: 4759d65bcf95f3146a8a8b7532a7ac3e, type: 2}
+  - {fileID: 11400000, guid: e0e9e5e738f0c21488f4ebdc738ab0e9, type: 2}
+  combat:
+    playerBaseMoveSpeed: 3.3
+    playerAcceleration: 55
+    playerDeceleration: 70
+    playerHurtRadius: 0.38
+    playerBodyRadius: 0.32
+    playerHitGrace: 0
+    basePickupRange: 1.4
+    firstLevelRequirement: 5
+    increaseBelow10: 10
+    increase10To19: 13
+    increase20To29: 16
+    increase30Plus: 20
+    knockbackDecay: 12
+    maxKnockbackSpeed: 14
+    hitFlashSeconds: 0.07
+    playerHitStopSeconds: 0.05
+    bossHitStopSeconds: 0.03
+    maxAliveEnemies: 420
+    maxDamageNumbers: 80
+    maxPickups: 900
+  art:
+    spriteMaterial: {fileID: 2100000, guid: 63714b8776eb9104ca0521ff50afc182, type: 2}
+    flashMaterial: {fileID: 2100000, guid: da442a0443ddd42418cc9f5717540e9a, type: 2}
+    additiveMaterial: {fileID: 2100000, guid: ad7d51e3b6810a84188789371bbd99a1, type: 2}
+    groundMaterial: {fileID: 2100000, guid: 796d05ada02cbb4439b0df70b22ed460, type: 2}
+    shadow: {fileID: 21300000, guid: f59fcd24a805c204098c8101aeb1b940, type: 3}
+    groundTiles:
+    - {fileID: 21300000, guid: d7c6f405599d35c41afa4fdcc281d34b, type: 3}
+    - {fileID: 21300000, guid: a959de15128984a49830d5f601925e5a, type: 3}
+    - {fileID: 21300000, guid: 25759744881321b439305d64a7612ecc, type: 3}
+    groundDecor:
+    - {fileID: 21300000, guid: 9a46b2368eb67ba47856c61357f40dbc, type: 3}
+    - {fileID: 21300000, guid: 1b174a2d5ef36e34881cbb2f98582fec, type: 3}
+    - {fileID: 21300000, guid: a93a4c96d7390794a9ecf2ea3fca1bce, type: 3}
+    - {fileID: 21300000, guid: 0644d9c4a395eda41bcc9a51ed1cf04b, type: 3}
+    - {fileID: 21300000, guid: 726334e305ae04d4dad8135b2e778d9c, type: 3}
+    - {fileID: 21300000, guid: aa5b2186bc2e85c4bad71f09a50477fa, type: 3}
+    - {fileID: 21300000, guid: 663fe9f3c202f6a408a59b4a29960faf, type: 3}
+    - {fileID: 21300000, guid: 4ac3c10d8ecd77d4d8c6157639b9f43a, type: 3}
+    props:
+    - {fileID: 21300000, guid: 160f40b963fe72b42b132fb5555ba626, type: 3}
+    - {fileID: 21300000, guid: f273666ae81869c43b6a3269136f79d8, type: 3}
+    - {fileID: 21300000, guid: 09b6e42a710b03e4fb071e1a86f74dfb, type: 3}
+    - {fileID: 21300000, guid: 592a3b3ad0311514fba9ffda3ddd68ef, type: 3}
+    - {fileID: 21300000, guid: 0af4d25a87a08d549aad0787c3c681a3, type: 3}
+    - {fileID: 21300000, guid: e9e5cc699551c18448b2d43f36d73704, type: 3}
+    directionArrow: {fileID: 21300000, guid: 84a17eab69961a040840e21a8247a34b, type: 3}
+    gemSprites:
+    - {fileID: 21300000, guid: 518b3e01226b6704abd0a7b915f56390, type: 3}
+    - {fileID: 21300000, guid: 66c387381dc2116408103438c102c92d, type: 3}
+    - {fileID: 21300000, guid: 32d8078533ab26047a1253ab3da76776, type: 3}
+    - {fileID: 21300000, guid: a143aee68cfceda42ad4de3e9078368e, type: 3}
+    coinSprites:
+    - {fileID: 21300000, guid: 9ba10b53a90a50648b0a2cbd1486069e, type: 3}
+    - {fileID: 21300000, guid: dc8d8855edf1df147b210858c2524c9e, type: 3}
+    - {fileID: 21300000, guid: a84c84863decd2044a09b69ec09cd350, type: 3}
+    - {fileID: 21300000, guid: a0fbfae8d5abf444b89a1041919b00af, type: 3}
+    - {fileID: 21300000, guid: a5049ddded357c3449615ac3544fdb85, type: 3}
+    telegraphCircle: {fileID: 21300000, guid: 38bd29b60855d6f43ae3a0ffabbfa833, type: 3}
+    telegraphCircleFill: {fileID: 21300000, guid: 80ce66951a4e040438e2a8938fb75353, type: 3}
+    telegraphRect: {fileID: 21300000, guid: 8301b8958b75c0f4cab73a49eca20989, type: 3}
+    telegraphRectFill: {fileID: 21300000, guid: d11803fc04d1112498ac6e6557263420, type: 3}
+    telegraphCone: {fileID: 21300000, guid: 00acd25a060ae0043979d9351f168095, type: 3}
+    telegraphConeFill: {fileID: 21300000, guid: cfbd7e9c5c856c3489c93d16d161ca87, type: 3}
+    telegraphFill: {fileID: 0}
+    impactSpark: {fileID: 21300000, guid: fec7d164cd29df247a2126967d217707, type: 3}
+    slashArc: {fileID: 21300000, guid: b272f754e0a989a4ebb6fa8fd76413e2, type: 3}
+    glow: {fileID: 21300000, guid: e378d8384911f564fa3c0a206024f8f5, type: 3}
+    explosionRing: {fileID: 21300000, guid: 0c01831cc5c3e3b48936db0c06d18dff, type: 3}
+    levelUpBurst: {fileID: 21300000, guid: 8f6a3900a5997304c86d4a731cad54b9, type: 3}
+  audio:
+    menuMusic: {fileID: 11400000, guid: bb5f0337b707ea64a96f9377d0f430b1, type: 2}
+    arenaMusic: {fileID: 11400000, guid: a9cc37044130573428f050703eef8c95, type: 2}
+    bossMusic: {fileID: 11400000, guid: 75f56b5ac2ee4e34492dfc26bb611014, type: 2}
+    uiMove: {fileID: 11400000, guid: d166758d8c6637e41ad5165d036d1ec5, type: 2}
+    uiConfirm: {fileID: 11400000, guid: 073640210e535cf4a92eaf729c226fa0, type: 2}
+    uiBack: {fileID: 11400000, guid: e379839d87db60e4eb093ad1f3bb03a7, type: 2}
+    uiDenied: {fileID: 11400000, guid: 66fe7b1225508c74c9a4ad3642a5512e, type: 2}
+    purchase: {fileID: 11400000, guid: 29f708b72f13ea040bc77f7289048d17, type: 2}
+    runStart: {fileID: 11400000, guid: f418270d46d001146911293c8406ad9d, type: 2}
+    levelUp: {fileID: 11400000, guid: 955536cb3d6a9cc458bd011776e60a59, type: 2}
+    upgradeSelect: {fileID: 11400000, guid: 60aa4f5583f65ea41ad8d947c781061e, type: 2}
+    gemPickup: {fileID: 11400000, guid: c8856b817acb65642bfaff0f0c1a0891, type: 2}
+    coinPickup: {fileID: 11400000, guid: 2c353358493df2b45a6ab65da85c8e8a, type: 2}
+    chestOpen: {fileID: 11400000, guid: 6e4bbfe819aa3ea4eac88ebcf079a5fd, type: 2}
+    consumableUse: {fileID: 11400000, guid: 7027b762551c7064f96e285fd89bec1c, type: 2}
+    playerHurt: {fileID: 11400000, guid: 6e2fcdf1b57ffdd4187ff0471dd6a861, type: 2}
+    playerDeath: {fileID: 11400000, guid: f5394c640a567594f977e2d5954c1a14, type: 2}
+    enemyHit: {fileID: 11400000, guid: 19111753b904a2d47ace2cc1ad6b57b3, type: 2}
+    enemyDeath: {fileID: 11400000, guid: 5d15a621e8709ff46bcce0b25db6e5e2, type: 2}
+    bossArrival: {fileID: 11400000, guid: bb1a7fd64bc20a44a9318d6309e8993c, type: 2}
+    victory: {fileID: 11400000, guid: 32dc35eb5e4abf7429469f65297299b5, type: 2}
+    defeat: {fileID: 11400000, guid: d02330b971a249a4d9a5b111d76ae7ae, type: 2}
+  ui:
+    panelSettings: {fileID: 11400000, guid: a292387b615a72244bde8438114ed65f, type: 2}
+    mainMenu: {fileID: 0}
+    hud: {fileID: 0}
+    overlays: {fileID: 0}
+    styleSheets:
+    - {fileID: 7433441132597879392, guid: fbd2261bc17b111408c236ae5ecc361c, type: 3}
+    uiSprites: []
+  localization:
+    tables:
+    - {fileID: 4900000, guid: e179ba17cf717f04a8f6cd820289ebf8, type: 3}
+    - {fileID: 4900000, guid: 9a81be979f7600c45aa241f8212e579d, type: 3}
+    - {fileID: 4900000, guid: a15ec79d8b14d3c4d8d3f316bc6e60a5, type: 3}
+    - {fileID: 4900000, guid: b3892c9fb8d4e384ba5d0b0d84cbb69f, type: 3}
+    - {fileID: 4900000, guid: 2655ee93e0a324646b4dc697bddd032e, type: 3}
+    - {fileID: 4900000, guid: b1fdca49d9dbf9c45989ff323185161b, type: 3}
+    fallbackLocale: en
+  input: {fileID: -944628639613478452, guid: 1d308c03dc2d48c45b0917ad77f46095, type: 3}
+  menuScene: MainMenu
+  arenaScene: Arena

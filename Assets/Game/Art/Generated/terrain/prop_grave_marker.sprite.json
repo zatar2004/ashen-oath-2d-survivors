@@ -1,0 +1,12 @@
+{
+  "asset": "prop_grave_marker",
+  "ppu": 128.0,
+  "pivot": [
+    0.5,
+    0.09375
+  ],
+  "size": [
+    96,
+    128
+  ]
+}

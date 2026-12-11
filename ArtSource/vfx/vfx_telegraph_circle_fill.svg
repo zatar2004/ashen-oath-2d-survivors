@@ -1,0 +1,16 @@
+<!-- vfx_telegraph_circle_fill : danger telegraph, circle fill (Telegraph layer). A solid, uniform danger_500
+     disc (radius 120, same as vfx_telegraph_circle) with a soft whitish inner rim, so a radial sweep
+     (scale from the centre) shows a bright leading edge. Authored fully opaque: the runtime sets the
+     translucency (ART_BIBLE 3.3: about 25-30 % for the static zone) and any tint. Pivot = centre.
+     palette: danger_500 #E0443A, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-asset="vfx_telegraph_circle_fill">
+  <defs>
+    <radialGradient id="vfx_telegraph_circle_fill-rim" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="120">
+      <stop offset="0.9" stop-color="#FFF6DE" stop-opacity="0"/>
+      <stop offset="0.975" stop-color="#FFF6DE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFF6DE" stop-opacity="0.3"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="#E0443A"/>
+  <circle cx="128" cy="128" r="120" fill="url(#vfx_telegraph_circle_fill-rim)"/>
+</svg>

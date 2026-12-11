@@ -1,0 +1,18 @@
+<!-- vfx_telegraph_rect_fill : danger telegraph, charge lane fill (Telegraph layer). A solid, uniform
+     danger_500 lane (x 0-250, y 8-120, matching vfx_telegraph_rect) with a soft whitish rim on the leading
+     (right) end, so a sweep that scales X from the pivot shows a bright advancing edge. Pivot / data-anchor
+     (0, 64) at the charging enemy. Authored fully opaque: the runtime sets the translucency (about 25-30 %
+     for the static zone) and any tint.
+     palette: danger_500 #E0443A, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128"
+     data-asset="vfx_telegraph_rect_fill" data-anchor="0 64">
+  <defs>
+    <linearGradient id="vfx_telegraph_rect_fill-rim" gradientUnits="userSpaceOnUse" x1="232" y1="0" x2="250" y2="0">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#FFF6DE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFF6DE" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,8 L244,8 Q250,8 250,14 L250,114 Q250,120 244,120 L0,120 Z" fill="#E0443A"/>
+  <path d="M232,8 L244,8 Q250,8 250,14 L250,114 Q250,120 244,120 L232,120 Z" fill="url(#vfx_telegraph_rect_fill-rim)"/>
+</svg>

@@ -1,0 +1,54 @@
+<!-- wpn_crossbow_turret : floating repeating crossbow (player turret), side view pointing right (+x = aim).
+     Oak stock with a deep butt, steel prod seen edge-on at the front, parchment string, brass-banded bolt magazine
+     on top with an iron cocking lever, a loaded steel bolt tip and sun-gold fletch tails in the magazine.
+     Pivot (data-anchor) at (40, 24), the middle of the stock under the magazine.
+     Outline: ink 2.5 px visible (stroke-width 5) as one silhouette layer under the fills.
+     palette: ink #1E1813, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840, earth_200 #8E7356, brass_700 #6A4B20,
+              brass_500 #A57A33, brass_300 #D6AC5E, parchment_300 #D8C7A1, sun_gold #F4D57E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48"
+     data-asset="wpn_crossbow_turret" data-anchor="40 24">
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M6,21 C6,18.6 8,17.6 11,18 L30,20.4 L80,21 L84,24 L80,27 L30,27.6 L14,33 C9,34.4 6,32.4 6,29 Z"/>
+    <path d="M73,6 C79,13 82,19 82,24 C82,29 79,35 73,42 L69.4,39.6 C74.4,33.6 77,28.6 77,24 C77,19.4 74.4,14.4 69.4,8.4 Z"/>
+    <path d="M82,22.8 L89,22.8 L93,24 L89,25.2 L82,25.2 Z"/>
+    <path d="M34,8 L58,8 L58,21 L34,21 Z"/>
+    <path d="M36,11 L18,6.4 L17,9.6 L34.6,14.4 Z"/>
+    <path d="M30,27 L36,27 L34,36 L29,36 Z"/>
+  </g>
+  <!-- string -->
+  <path d="M71,7.6 L47,23 M71,40.4 L47,25" stroke="#1E1813" stroke-width="3" stroke-linecap="round"/>
+  <path d="M71,7.6 L47,23 M71,40.4 L47,25" stroke="#D8C7A1" stroke-width="1.1" stroke-linecap="round"/>
+  <!-- stock -->
+  <path d="M6,21 C6,18.6 8,17.6 11,18 L30,20.4 L80,21 L84,24 L80,27 L30,27.6 L14,33 C9,34.4 6,32.4 6,29 Z" fill="#725840"/>
+  <path d="M6,21 C6,18.6 8,17.6 11,18 L30,20.4 L80,21 L82,22.6 L8,22.6 Z" fill="#8E7356"/>
+  <path d="M10,30.6 L28,25.6 L80,25.4" fill="none" stroke="#56412F" stroke-width="1" stroke-linecap="round"/>
+  <!-- trigger grip -->
+  <path d="M30,27 L36,27 L34,36 L29,36 Z" fill="#56412F"/>
+  <path d="M30,27 L32.4,27 L31,36 L29,36 Z" fill="#725840"/>
+  <!-- prod -->
+  <path d="M73,6 C79,13 82,19 82,24 C82,29 79,35 73,42 L69.4,39.6 C74.4,33.6 77,28.6 77,24 C77,19.4 74.4,14.4 69.4,8.4 Z" fill="#66717E"/>
+  <path d="M73,6 C79,13 82,19 82,24 L77,24 C77,19.4 74.4,14.4 69.4,8.4 Z" fill="#98A3AE"/>
+  <path d="M73.4,8.4 C77.6,13.6 79.8,18.4 80.2,22.6" fill="none" stroke="#D2D9DE" stroke-width="0.9" stroke-linecap="round"/>
+  <path d="M75,21 L80,21 L80,27 L75,27 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8"/>
+  <!-- loaded bolt tip -->
+  <path d="M82,22.8 L89,22.8 L93,24 L89,25.2 L82,25.2 Z" fill="#66717E"/>
+  <path d="M82,22.8 L89,22.8 L93,24 L82,24 Z" fill="#D2D9DE"/>
+  <!-- magazine -->
+  <path d="M34,8 L58,8 L58,21 L34,21 Z" fill="#725840"/>
+  <path d="M34,8 L58,8 L58,11.4 L34,11.4 Z" fill="#8E7356"/>
+  <path d="M34,18 L58,18 L58,21 L34,21 Z" fill="#56412F"/>
+  <g fill="#A57A33" stroke="#6A4B20" stroke-width="0.8">
+    <path d="M37,7.4 L40,7.4 L40,21.6 L37,21.6 Z"/>
+    <path d="M52,7.4 L55,7.4 L55,21.6 L52,21.6 Z"/>
+  </g>
+  <path d="M37.6,8.2 L39.4,8.2 M52.6,8.2 L54.4,8.2" stroke="#D6AC5E" stroke-width="1" stroke-linecap="round"/>
+  <g fill="#F4D57E" stroke="#6A4B20" stroke-width="0.6">
+    <path d="M42,12 L50,12 L50,14.2 L42,14.2 Z"/><path d="M42,15.4 L50,15.4 L50,17.6 L42,17.6 Z"/>
+  </g>
+  <!-- cocking lever -->
+  <path d="M36,11 L18,6.4 L17,9.6 L34.6,14.4 Z" fill="#3E4652"/>
+  <path d="M36,11 L18,6.4 L17.6,8 L35.4,12.6 Z" fill="#98A3AE"/>
+  <circle cx="35.6" cy="12.6" r="1.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.6"/>
+</svg>

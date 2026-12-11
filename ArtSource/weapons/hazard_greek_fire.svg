@@ -1,0 +1,76 @@
+<!-- hazard_greek_fire : top-down pool of burning Greek fire (GroundFX layer). An irregular spill whose glow fades to
+     fully transparent at the rim: ember_500 outer pool, ember_300 inner pool, sun_gold hot core, and eight flame
+     tongues of different sizes leaning up-screen (three-quarter camera), each ember_500 with ember_300 and
+     sun_gold / holy_white cores, plus a few sparks. Player-side fire: warm accents only.
+     No ink outline; everything translucent so the ground reads through the edges. Pivot = centre.
+     palette: ember_500 #E26A2C, ember_300 #F6B85A, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-asset="hazard_greek_fire">
+  <defs>
+    <radialGradient id="hazard_greek_fire-outer" gradientUnits="userSpaceOnUse" cx="128" cy="134" r="114">
+      <stop offset="0.35" stop-color="#E26A2C" stop-opacity="0.5"/><stop offset="1" stop-color="#E26A2C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hazard_greek_fire-inner" gradientUnits="userSpaceOnUse" cx="128" cy="136" r="76">
+      <stop offset="0.2" stop-color="#F6B85A" stop-opacity="0.6"/><stop offset="1" stop-color="#F6B85A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hazard_greek_fire-core" gradientUnits="userSpaceOnUse" cx="128" cy="138" r="40">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.75"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- pools -->
+  <path d="M128,22 C172,20 218,46 230,94 C242,140 226,190 188,214 C150,240 96,242 62,216 C26,190 14,144 26,100 C38,58 84,24 128,22 Z" fill="url(#hazard_greek_fire-outer)"/>
+  <path d="M126,62 C160,58 196,82 198,120 C200,160 176,192 136,196 C96,200 62,178 58,140 C54,100 88,66 126,62 Z" fill="url(#hazard_greek_fire-inner)"/>
+  <path d="M84,108 C96,96 112,104 120,98 C132,90 150,96 160,108 C168,118 182,122 178,138 C174,152 158,150 150,160 C138,172 116,170 104,160 C92,150 74,150 74,134 C74,122 76,116 84,108 Z" fill="#F6B85A" opacity="0.28"/>
+  <circle cx="128" cy="138" r="40" fill="url(#hazard_greek_fire-core)"/>
+
+  <!-- flame tongues (each: outer ember, mid ember_300, core sun_gold) -->
+  <g transform="translate(128 142) scale(1.5)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.8"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.9"/>
+    <path d="M0,-4 C-3.6,-6 -4,-12 0,-19 C4,-12 3.6,-6 0,-4 Z" fill="#FFF6DE" opacity="0.9"/>
+  </g>
+  <g transform="translate(84 136) scale(1.05)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.8"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.9"/>
+    <path d="M0,-4 C-3.6,-6 -4,-12 0,-19 C4,-12 3.6,-6 0,-4 Z" fill="#F4D57E" opacity="0.9"/>
+  </g>
+  <g transform="translate(172 128) scale(1.1)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.8"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.9"/>
+    <path d="M0,-4 C-3.6,-6 -4,-12 0,-19 C4,-12 3.6,-6 0,-4 Z" fill="#F4D57E" opacity="0.9"/>
+  </g>
+  <g transform="translate(110 98) scale(0.8)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.75"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.85"/>
+  </g>
+  <g transform="translate(150 94) scale(0.7)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.75"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.85"/>
+  </g>
+  <g transform="translate(104 184) scale(0.95)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.8"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.9"/>
+    <path d="M0,-4 C-3.6,-6 -4,-12 0,-19 C4,-12 3.6,-6 0,-4 Z" fill="#F4D57E" opacity="0.9"/>
+  </g>
+  <g transform="translate(156 182) scale(0.85)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.8"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.9"/>
+  </g>
+  <g transform="translate(58 172) scale(0.6)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.7"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.8"/>
+  </g>
+  <g transform="translate(198 168) scale(0.6)">
+    <path d="M0,0 C-11,-4 -13,-18 0,-40 C13,-18 11,-4 0,0 Z" fill="#E26A2C" opacity="0.7"/>
+    <path d="M0,-2 C-7,-5 -8,-15 0,-30 C8,-15 7,-5 0,-2 Z" fill="#F6B85A" opacity="0.8"/>
+  </g>
+
+  <!-- sparks -->
+  <g fill="#F4D57E">
+    <circle cx="96" cy="70" r="2.2"/><circle cx="168" cy="72" r="1.8"/><circle cx="198" cy="118" r="1.6"/>
+    <circle cx="64" cy="118" r="1.8"/><circle cx="132" cy="64" r="1.6"/>
+  </g>
+  <g fill="#FFF6DE">
+    <circle cx="140" cy="56" r="1.4"/><circle cx="80" cy="96" r="1.2"/><circle cx="186" cy="94" r="1.2"/>
+  </g>
+</svg>

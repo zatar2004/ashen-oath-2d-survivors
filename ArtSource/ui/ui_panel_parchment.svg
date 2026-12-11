@@ -1,0 +1,189 @@
+<!-- ui_panel_parchment : 9-slice parchment panel in a blackened-iron frame with forged brass corner caps.
+     Slice 48/48/48/48 (l t r b). Edge strips contain only straight bands, so they stretch cleanly;
+     every ornament sits inside the four 48 px corners; the centre is flat parchment_300.
+     Light from the upper left: every rounded bar is lit on its upper/left half, the top and left
+     bars cast a soft shadow onto the recessed parchment.
+     palette: ink #1E1813, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E,
+              brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E,
+              parchment_500 #BFA77C, parchment_300 #D8C7A1 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"
+     data-asset="ui_panel_parchment" data-slice="48 48 48 48">
+  <defs>
+    <clipPath id="ui_panel_parchment-slab"><rect x="6" y="6" width="180" height="180" rx="6"/></clipPath>
+
+    <!-- rounded iron bars: lit half toward the light, two stops one ramp step apart -->
+    <linearGradient id="ui_panel_parchment-bar-h" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="16">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-bar-hb" gradientUnits="userSpaceOnUse" x1="0" y1="176" x2="0" y2="186">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-bar-v" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="16" y2="0">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-bar-vr" gradientUnits="userSpaceOnUse" x1="176" y1="0" x2="186" y2="0">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+
+    <!-- soft parchment vignette: linear on the edge strips, radial around each slice corner -->
+    <linearGradient id="ui_panel_parchment-vig-t" gradientUnits="userSpaceOnUse" x1="0" y1="22" x2="0" y2="48">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0.9"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-vig-b" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="144">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0.9"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-vig-l" gradientUnits="userSpaceOnUse" x1="22" y1="0" x2="48" y2="0">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0.9"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-vig-r" gradientUnits="userSpaceOnUse" x1="170" y1="0" x2="144" y2="0">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0.9"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ui_panel_parchment-vig-tl" gradientUnits="userSpaceOnUse" cx="48" cy="48" r="26">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0.9"/>
+    </radialGradient>
+    <radialGradient id="ui_panel_parchment-vig-tr" gradientUnits="userSpaceOnUse" cx="144" cy="48" r="26">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0.9"/>
+    </radialGradient>
+    <radialGradient id="ui_panel_parchment-vig-bl" gradientUnits="userSpaceOnUse" cx="48" cy="144" r="26">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0.9"/>
+    </radialGradient>
+    <radialGradient id="ui_panel_parchment-vig-br" gradientUnits="userSpaceOnUse" cx="144" cy="144" r="26">
+      <stop offset="0" stop-color="#BFA77C" stop-opacity="0"/><stop offset="1" stop-color="#BFA77C" stop-opacity="0.9"/>
+    </radialGradient>
+
+    <!-- shadow cast by the top and left bars onto the recessed parchment -->
+    <linearGradient id="ui_panel_parchment-cast-t" gradientUnits="userSpaceOnUse" x1="0" y1="23.5" x2="0" y2="30">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.34"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_panel_parchment-cast-l" gradientUnits="userSpaceOnUse" x1="23.5" y1="0" x2="30" y2="0">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.34"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- forged brass corner cap (top-left authoring; mirrored for the others) -->
+    <clipPath id="ui_panel_parchment-cap-tl">
+      <path d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z"/>
+    </clipPath>
+    <clipPath id="ui_panel_parchment-cap-tr">
+      <path transform="matrix(-1 0 0 1 192 0)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z"/>
+    </clipPath>
+    <clipPath id="ui_panel_parchment-cap-bl">
+      <path transform="matrix(1 0 0 -1 0 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z"/>
+    </clipPath>
+    <clipPath id="ui_panel_parchment-cap-br">
+      <path transform="matrix(-1 0 0 -1 192 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ===== iron frame slab: ink outline 3 px visible ===== -->
+  <rect x="6" y="6" width="180" height="180" rx="6" fill="#262B33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+
+  <!-- bar profile (outside to inside): rounded outer bar, groove, small bead -->
+  <g clip-path="url(#ui_panel_parchment-slab)">
+    <!-- top -->
+    <rect x="0" y="6" width="192" height="10" fill="url(#ui_panel_parchment-bar-h)"/>
+    <rect x="0" y="6.5" width="192" height="1" fill="#66717E"/>
+    <rect x="0" y="16" width="192" height="1.5" fill="#1E1813"/>
+    <rect x="0" y="17.5" width="192" height="1.5" fill="#3E4652"/>
+    <!-- bottom -->
+    <rect x="0" y="176" width="192" height="10" fill="url(#ui_panel_parchment-bar-hb)"/>
+    <rect x="0" y="176" width="192" height="1" fill="#66717E" opacity="0.6"/>
+    <rect x="0" y="174.5" width="192" height="1.5" fill="#1E1813"/>
+    <rect x="0" y="170" width="192" height="1.5" fill="#3E4652"/>
+    <!-- left -->
+    <rect x="6" y="0" width="10" height="192" fill="url(#ui_panel_parchment-bar-v)"/>
+    <rect x="6.5" y="0" width="1" height="192" fill="#66717E"/>
+    <rect x="16" y="0" width="1.5" height="192" fill="#1E1813"/>
+    <rect x="17.5" y="0" width="1.5" height="192" fill="#3E4652"/>
+    <!-- right -->
+    <rect x="176" y="0" width="10" height="192" fill="url(#ui_panel_parchment-bar-vr)"/>
+    <rect x="176" y="0" width="1" height="192" fill="#66717E" opacity="0.6"/>
+    <rect x="174.5" y="0" width="1.5" height="192" fill="#1E1813"/>
+    <rect x="170" y="0" width="1.5" height="192" fill="#3E4652"/>
+  </g>
+
+  <!-- ===== recessed parchment ===== -->
+  <rect x="22" y="22" width="148" height="148" fill="#D8C7A1"/>
+  <rect x="48" y="22" width="96" height="26" fill="url(#ui_panel_parchment-vig-t)"/>
+  <rect x="48" y="144" width="96" height="26" fill="url(#ui_panel_parchment-vig-b)"/>
+  <rect x="22" y="48" width="26" height="96" fill="url(#ui_panel_parchment-vig-l)"/>
+  <rect x="144" y="48" width="26" height="96" fill="url(#ui_panel_parchment-vig-r)"/>
+  <rect x="22" y="22" width="26" height="26" fill="url(#ui_panel_parchment-vig-tl)"/>
+  <rect x="144" y="22" width="26" height="26" fill="url(#ui_panel_parchment-vig-tr)"/>
+  <rect x="22" y="144" width="26" height="26" fill="url(#ui_panel_parchment-vig-bl)"/>
+  <rect x="144" y="144" width="26" height="26" fill="url(#ui_panel_parchment-vig-br)"/>
+  <rect x="22" y="23.5" width="148" height="6.5" fill="url(#ui_panel_parchment-cast-t)"/>
+  <rect x="23.5" y="30" width="6.5" height="140" fill="url(#ui_panel_parchment-cast-l)"/>
+  <rect x="22.75" y="22.75" width="146.5" height="146.5" fill="none" stroke="#1E1813" stroke-width="1.5"/>
+
+  <!-- ===== brass corner caps: cast shadow, body + outline, lit rim (upper-left), shadow rim (lower-right) ===== -->
+  <!-- top-left -->
+  <g transform="translate(2 2)" opacity="0.3">
+    <path d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <path d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <g clip-path="url(#ui_panel_parchment-cap-tl)">
+    <rect x="0" y="0" width="48" height="48" fill="#D6AC5E"/>
+    <g transform="translate(1.5 1.5)">
+      <path d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33"/>
+    </g>
+    <g transform="translate(-2 -2)">
+      <path fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#6A4B20"/>
+    </g>
+  </g>
+  <!-- top-right -->
+  <g transform="translate(2 2)" opacity="0.3">
+    <path transform="matrix(-1 0 0 1 192 0)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <path transform="matrix(-1 0 0 1 192 0)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <g clip-path="url(#ui_panel_parchment-cap-tr)">
+    <rect x="144" y="0" width="48" height="48" fill="#D6AC5E"/>
+    <g transform="translate(1.5 1.5)">
+      <path transform="matrix(-1 0 0 1 192 0)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33"/>
+    </g>
+    <g transform="translate(-2 -2)">
+      <path transform="matrix(-1 0 0 1 192 0)" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#6A4B20"/>
+    </g>
+  </g>
+  <!-- bottom-left -->
+  <g transform="translate(2 2)" opacity="0.3">
+    <path transform="matrix(1 0 0 -1 0 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <path transform="matrix(1 0 0 -1 0 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <g clip-path="url(#ui_panel_parchment-cap-bl)">
+    <rect x="0" y="144" width="48" height="48" fill="#D6AC5E"/>
+    <g transform="translate(1.5 1.5)">
+      <path transform="matrix(1 0 0 -1 0 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33"/>
+    </g>
+    <g transform="translate(-2 -2)">
+      <path transform="matrix(1 0 0 -1 0 192)" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#6A4B20"/>
+    </g>
+  </g>
+  <!-- bottom-right -->
+  <g transform="translate(2 2)" opacity="0.3">
+    <path transform="matrix(-1 0 0 -1 192 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <path transform="matrix(-1 0 0 -1 192 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <g clip-path="url(#ui_panel_parchment-cap-br)">
+    <rect x="144" y="144" width="48" height="48" fill="#D6AC5E"/>
+    <g transform="translate(1.5 1.5)">
+      <path transform="matrix(-1 0 0 -1 192 192)" d="M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#A57A33"/>
+    </g>
+    <g transform="translate(-2 -2)">
+      <path transform="matrix(-1 0 0 -1 192 192)" fill-rule="evenodd" d="M-60,-60 H260 V260 H-60 Z M7.5,3.5 L24,3.5 C25.1,3.5 26,4.4 26,5.5 L26,7 C26,8.1 26.9,9 28,9 L30,9 C31.5,8 33,7 34.5,7 C37.5,7 40,10.5 42,14 C40,17.5 37.5,21 34.5,21 C33,21 31.5,20 30,19 L28,19 C26.9,19 26,19.9 26,21 L26,22 C27,25 29,28 31,31 C28,29 25,27 22,26 L21,26 C19.9,26 19,26.9 19,28 L19,30 C20,31.5 21,33 21,34.5 C21,37.5 17.5,40 14,42 C10.5,40 7,37.5 7,34.5 C7,33 8,31.5 9,30 L9,28 C9,26.9 8.1,26 7,26 L5.5,26 C4.4,26 3.5,25.1 3.5,24 L3.5,7.5 C3.5,5.29 5.29,3.5 7.5,3.5 Z" fill="#6A4B20"/>
+    </g>
+  </g>
+
+  <!-- ===== domed brass rivets: boss rivet + one in each spear leaf ===== -->
+  <g transform="translate(14.5 14.5)"><circle cx="1.2" cy="1.4" r="4.7" fill="#1E1813" opacity="0.45"/><circle r="4.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.7" cy="-0.7" r="3.3" fill="#A57A33"/><circle cx="-1.6" cy="-1.6" r="1.4" fill="#D6AC5E"/></g>
+  <g transform="translate(177.5 14.5)"><circle cx="1.2" cy="1.4" r="4.7" fill="#1E1813" opacity="0.45"/><circle r="4.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.7" cy="-0.7" r="3.3" fill="#A57A33"/><circle cx="-1.6" cy="-1.6" r="1.4" fill="#D6AC5E"/></g>
+  <g transform="translate(14.5 177.5)"><circle cx="1.2" cy="1.4" r="4.7" fill="#1E1813" opacity="0.45"/><circle r="4.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.7" cy="-0.7" r="3.3" fill="#A57A33"/><circle cx="-1.6" cy="-1.6" r="1.4" fill="#D6AC5E"/></g>
+  <g transform="translate(177.5 177.5)"><circle cx="1.2" cy="1.4" r="4.7" fill="#1E1813" opacity="0.45"/><circle r="4.5" fill="#6A4B20" stroke="#1E1813" stroke-width="1"/><circle cx="-0.7" cy="-0.7" r="3.3" fill="#A57A33"/><circle cx="-1.6" cy="-1.6" r="1.4" fill="#D6AC5E"/></g>
+  <g transform="translate(35 14)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(14 35)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(157 14)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(178 35)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(35 178)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(14 157)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(157 178)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+  <g transform="translate(178 157)"><circle cx="0.9" cy="1" r="2.7" fill="#1E1813" opacity="0.45"/><circle r="2.6" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.8" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.8" fill="#D6AC5E"/></g>
+</svg>

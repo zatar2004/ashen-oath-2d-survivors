@@ -1,0 +1,80 @@
+<!-- prop_broken_banner : broken battle banner (GroundDecor set dressing). A timber pole driven into a small
+     rubble mound, leaning to the right, its top snapped off above a short iron-capped crossbar. A torn
+     crimson banner hangs from the crossbar: vertical folds, a ragged bottom with long tatters and a hole.
+     Muted so it never competes with actors: crimson_600 base, crimson_800 folds and shadow side, a single
+     thin crimson_400 lit edge on the left; timber earth ramp; stones stone ramp.
+     Light upper-left. Soft contact shadow ellipse under the mound.
+     The cloth is one group (id "cloth", data-pivot = its hanging point on the crossbar) so the game can sway it.
+     Outline: ink 3 px visible (stroke-width 6, paint-order stroke). Interior lines 1-1.5 px in darker local colours.
+     Anchor (64, 236) = foot of the pole on the ground.
+     palette: ink #1E1813, earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840, earth_200 #8E7356,
+              stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F, stone_300 #938B7E,
+              iron_900 #262B33, iron_700 #3E4652, crimson_800 #4E1717, crimson_600 #7E2622, crimson_400 #B03E33 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="256" viewBox="0 0 128 256" data-asset="prop_broken_banner" data-anchor="64 236">
+  <defs>
+    <radialGradient id="prop_broken_banner-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.4"/><stop offset="0.7" stop-color="#1E1813" stop-opacity="0.26"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- contact shadow (falls a little down-right) -->
+  <ellipse cx="70" cy="237" rx="40" ry="9" fill="url(#prop_broken_banner-shadow)"/>
+
+  <!-- ===== pole (behind the cloth) ===== -->
+  <g id="pole">
+    <path d="M58.5,238 L74.5,40 L80.5,36.5 L82,41 L84.5,38 L82,45 L66.5,239 Z" fill="#725840" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+    <!-- shadow side (right) and lit edge (left) -->
+    <path d="M78.6,44 L82,45 L66.5,239 L63,238.6 Z" fill="#56412F"/>
+    <path d="M59.8,234 L75.4,42 L76.6,41.4 L61.4,234 Z" fill="#8E7356"/>
+    <!-- grain and splinters at the break -->
+    <path d="M69,120 L71.5,92 M65.5,190 L67.4,166" fill="none" stroke="#3A2D22" stroke-width="1" stroke-linecap="round"/>
+    <path d="M75,40.5 L80.5,36.5 L82,41 L84.5,38 L82,45 L78.5,42.4 Z" fill="#8E7356"/>
+    <!-- crossbar -->
+    <path d="M46,62 L108,69 L108,74.5 L46,67.5 Z" fill="#725840" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M46,65.6 L108,72.6 L108,74.5 L46,67.5 Z" fill="#56412F"/>
+    <path d="M46,62 L108,69 L108,70 L46,63 Z" fill="#8E7356"/>
+    <!-- iron caps on the crossbar ends -->
+    <path d="M43,61.4 L49,62 L49,68 L43,67.4 Z" fill="#3E4652" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M105,68.6 L111,69.2 L111,75.2 L105,74.6 Z" fill="#3E4652" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M47,62 L49,62 L49,68 L47,67.8 Z M109,69 L111,69.2 L111,75.2 L109,75 Z" fill="#262B33"/>
+    <!-- lashing where the crossbar meets the pole -->
+    <path d="M71,63 L79,64 L78.6,73 L70.4,72 Z" fill="#3A2D22"/>
+    <path d="M71,66 L79,67 M70.8,69.4 L78.8,70.4" stroke="#56412F" stroke-width="1.2"/>
+  </g>
+
+  <!-- ===== cloth (sways at runtime around its hanging point) ===== -->
+  <g id="cloth" data-pivot="77 70">
+    <path fill-rule="evenodd" d="M49,66.5 L105,73 C106,92 103,112 104,130 C105,140 102,148 100,156 L96,149 L93,166 L88,154 L84,186 L79,160 L73,172 L69,158 L63,196 L60,163 L55,174 L53,152 C50,140 52,120 50,102 C49,90 48,78 49,66.5 Z M82,124 C85,121 89,123 88,128 C87,133 82,134 81,130 C80.4,128 80.8,125.6 82,124 Z"
+          fill="#7E2622" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+    <!-- deep folds (crimson_800), widening toward the shadow side -->
+    <path d="M64,68.2 C63,92 65,122 63,160 L61,174 L60,163 C61,130 60,96 61,68 Z" fill="#4E1717"/>
+    <path d="M81,70.2 C80,96 83,124 81,160 L79,160 C78,126 77,98 78,70 Z" fill="#4E1717"/>
+    <path d="M95,71.8 C96,96 93,122 97,150 L96,149 L93,166 C91,134 93,100 91,71.4 Z" fill="#4E1717"/>
+    <path d="M100,72.5 L105,73 C106,92 103,112 104,130 C105,140 102,148 100,156 C101,130 99,100 100,72.5 Z" fill="#4E1717"/>
+    <!-- hole rim shadow -->
+    <path d="M88,128 C87,133 82,134 81,130 C83,131.6 86,131 88,128 Z" fill="#4E1717"/>
+    <!-- lit left edge and lit fold crests -->
+    <path d="M49,66.5 L52,66.8 C51,80 52,92 53,104 C54,120 52,138 55,152 L53,152 C50,140 52,120 50,102 C49,90 48,78 49,66.5 Z" fill="#B03E33" opacity="0.45"/>
+    <path d="M67,69 C67,92 68,118 67,150 C66,120 66,94 66,69 Z" fill="#B03E33" opacity="0.3"/>
+    <path d="M84,71 C84,96 86,120 85,150 C84,122 83,98 83,71 Z" fill="#B03E33" opacity="0.25"/>
+    <!-- weathering: lower half of the cloth one step darker (dirt and age) -->
+    <path d="M50,128 C64,124 86,126 104,122 C105,140 102,148 100,156 L96,149 L93,166 L88,154 L84,186 L79,160 L73,172 L69,158 L63,196 L60,163 L55,174 L53,152 C51,144 51,136 50,128 Z" fill="#4E1717" opacity="0.55"/>
+    <!-- hem band under the crossbar -->
+    <path d="M49,66.5 L105,73 L105,78 L49,71.6 Z" fill="#4E1717"/>
+    <path d="M49,71.6 L105,78" fill="none" stroke="#B03E33" stroke-width="1" opacity="0.5"/>
+    <!-- frayed threads on the tatters -->
+    <path d="M63,196 L62,202 M84,186 L85,192 M73,172 L72,178" fill="none" stroke="#4E1717" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===== rubble mound at the foot (in front of the pole) ===== -->
+  <path d="M36,236 C38,226 48,222 58,224 C64,220 74,221 80,226 C88,226 94,230 94,236 C88,240 44,241 36,236 Z" fill="#56412F" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M40,234 C48,232 58,230 66,232 C74,229 84,230 92,234 C88,239 46,240 40,234 Z" fill="#3A2D22" opacity="0.6"/>
+  <!-- stones -->
+  <g stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke">
+    <path d="M40,235 C39,229 43,226 49,226 C55,226 58,229 57,234 C56,238 44,239 40,235 Z" fill="#6D675F"/>
+    <path d="M72,236 C71,229 76,226 82,226.5 C88,227 91,231 89,235 C87,239 75,239.4 72,236 Z" fill="#6D675F"/>
+    <path d="M56,238 C55,233 59,231 64,231 C69,231 72,233.6 71,237 C70,240 58,240.6 56,238 Z" fill="#6D675F"/>
+  </g>
+  <path d="M57,234 C56,238 44,239 40,235 C46,236.6 52,236.4 57,234 Z M89,235 C87,239 75,239.4 72,236 C78,237.4 84,237.2 89,235 Z M71,237 C70,240 58,240.6 56,238 C61,239 66,238.8 71,237 Z" fill="#4E4A45"/>
+  <path d="M42,230 C43,227.6 46,227 49,227.2 C46.4,228 44,229 42,230 Z M74,230.6 C75.4,228 78.6,227.4 81.6,227.6 C78.8,228.4 76.2,229.4 74,230.6 Z M58,233.4 C59.4,232 61.6,231.8 63.6,232 C61.6,232.4 59.8,232.8 58,233.4 Z" fill="#938B7E"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "locale": "en",
+  "name": "English",
+  "rtl": false,
+  "strings": {
+    "enemy.gravebound_footman.name": "Gravebound Footman",
+    "enemy.corrupted_guard.name": "Corrupted Guard",
+    "enemy.fallen_iron_knight.name": "Fallen Iron Knight",
+    "enemy.blackwood_crossbowman.name": "Blackwood Crossbowman",
+    "enemy.plague_alchemist.name": "Plague Alchemist",
+    "enemy.crescent_reaver.name": "Crescent Reaver",
+    "boss.hollow_castellan.name": "The Hollow Castellan",
+    "boss.hollow_castellan.title": "Keeper of the Broken Gate",
+    "boss.eclipse_regent.name": "The Eclipse Regent",
+    "boss.eclipse_regent.title": "Crown of the Black Sun"
+  }
+}

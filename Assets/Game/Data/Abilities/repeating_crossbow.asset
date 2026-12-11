@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3e79ff2a3f9edd4587161558ea8d7bc, type: 3}
+  m_Name: repeating_crossbow
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.RepeatingCrossbowDefinition
+  id: repeating_crossbow
+  nameKey: ability.repeating_crossbow.name
+  descriptionKey: ability.repeating_crossbow.desc
+  icon: {fileID: 21300000, guid: 43d4c6ce4252db0468f2021e5727948a, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 5
+  inStagePool: 1
+  activateSound: {fileID: 11400000, guid: fbc04f5869a096a42bef7bf2572388fc, type: 2}
+  impactSound: {fileID: 11400000, guid: 19111753b904a2d47ace2cc1ad6b57b3, type: 2}
+  damage:
+    values:
+    - 5
+    - 10
+    - 12.5
+    - 25
+    - 50
+  cooldown:
+    values:
+    - 2
+    - 1.8
+    - 1.62
+    - 1.458
+    - 1.3122
+  magazine:
+    values: 1000000014000000180000001c00000020000000i
+  fireRate:
+    values:
+    - 6
+    - 6.5
+    - 7
+    - 8
+    - 9
+  speed:
+    values:
+    - 12.45
+  knockback:
+    values:
+    - 1.0500001
+  boltsPerExtraProjectile: 3
+  maxDistance: 24.9
+  hitRadius: 0.15
+  targetRange: 11
+  fireConeDegrees: 25
+  orbitRadius: 1.743
+  orbitSpeed: 1
+  turnSpeed: 540
+  hoverHeight: 0.95
+  bobAmplitude: 0.08
+  turretSprite: {fileID: 21300000, guid: eeeda32e2c6261043b6e23c84c27ff23, type: 3}
+  boltSprite: {fileID: 21300000, guid: e8dbf4f4752e1bc4e9666debc192833c, type: 3}
+  turretWidth: 0.95
+  muzzleFraction: 0.55
+  boltScale: 1.3

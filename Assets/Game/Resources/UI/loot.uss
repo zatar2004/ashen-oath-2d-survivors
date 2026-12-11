@@ -1,0 +1,348 @@
+/* Ashen Oath — loot and progression UI (level-up cards, consumable slots, ability chips, toasts).
+   Loaded at runtime with Resources.Load<StyleSheet>("UI/loot") and added to the run HUD document.
+   Colours follow ART_BIBLE.md section 11: parchment_100 rgb(238,228,204), sun_gold rgb(244,213,126),
+   ink rgb(43,35,29), oath_800 rgb(38,48,61), brass_700 rgb(106,75,32), arcane_400 rgb(110,200,218). */
+
+/* ---------- Level-up panel ---------- */
+
+.ao-panel.lvl-panel {
+    min-width: 820px;
+    max-width: 1780px;
+    padding: 44px 48px 44px 48px;
+    align-items: center;
+}
+
+.lvl-title {
+    margin-bottom: 4px;
+}
+
+.lvl-subtitle {
+    font-size: 24px;
+    color: rgb(86, 65, 47);
+    -unity-text-align: middle-center;
+    margin-bottom: 26px;
+}
+
+.lvl-panel--chest .lvl-title { color: rgb(38, 72, 92); }
+
+.lvl-cards {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.rtl .lvl-cards { flex-direction: row-reverse; }
+
+.unity-button.lvl-card {
+    width: 340px;
+    min-height: 430px;
+    margin: 0 12px;
+    padding: 22px 22px 20px 22px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../../Art/Generated/ui/ui_panel_dark.png");
+    -unity-slice-left: 40; -unity-slice-right: 40; -unity-slice-top: 40; -unity-slice-bottom: 40;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    border-width: 3px;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 14px;
+    color: rgb(238, 228, 204);
+    white-space: normal;
+    -unity-text-align: upper-left;
+    opacity: 1;
+    translate: 0 0;
+    scale: 1 1;
+    transition-property: scale, translate, opacity, border-top-color, border-right-color, border-bottom-color, border-left-color;
+    transition-duration: 0.16s, 0.22s, 0.22s, 0.1s, 0.1s, 0.1s, 0.1s;
+    transition-timing-function: ease-out-back, ease-out, ease-out, linear, linear, linear, linear;
+}
+
+.unity-button.lvl-card:hover {
+    -unity-background-image-tint-color: rgb(255, 240, 214);
+    translate: 0 -6px;
+}
+
+.unity-button.lvl-card:focus {
+    border-color: rgb(244, 213, 126);
+    scale: 1.04 1.04;
+    translate: 0 -6px;
+}
+
+.unity-button.lvl-card:active {
+    -unity-background-image-tint-color: rgb(200, 186, 160);
+    translate: 0 -4px;
+}
+
+.unity-button.lvl-card.lvl-card--enter {
+    opacity: 0;
+    translate: 0 46px;
+    scale: 0.9 0.9;
+}
+
+.lvl-card-header {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.rtl .lvl-card-header { flex-direction: row-reverse; }
+
+.lvl-card-icon-frame {
+    width: 104px;
+    height: 104px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../../Art/Generated/ui/ui_icon_frame.png");
+}
+
+.lvl-card-icon {
+    width: 78px;
+    height: 78px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.lvl-card-icon--missing {
+    width: 46px;
+    height: 46px;
+    border-radius: 23px;
+    background-color: rgb(244, 213, 126);
+}
+
+.lvl-card-headtext {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-left: 14px;
+    align-items: flex-start;
+}
+
+.rtl .lvl-card-headtext { margin-left: 0; margin-right: 14px; align-items: flex-end; }
+
+.lvl-card-tag {
+    font-size: 20px;
+    -unity-font-style: bold;
+    padding: 3px 12px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.lvl-card-tag--new {
+    background-color: rgb(244, 213, 126);
+    color: rgb(43, 35, 29);
+}
+
+.lvl-card-tag--upgrade {
+    border-width: 2px;
+    border-color: rgb(244, 213, 126);
+    color: rgb(244, 213, 126);
+}
+
+.lvl-card-kind {
+    font-size: 18px;
+    color: rgb(170, 160, 140);
+}
+
+.lvl-card-name {
+    font-size: 30px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    white-space: normal;
+    margin-bottom: 8px;
+}
+
+.lvl-card-desc {
+    font-size: 21px;
+    color: rgb(226, 214, 188);
+    white-space: normal;
+    margin-bottom: 12px;
+    flex-grow: 1;
+}
+
+.rtl .lvl-card-name,
+.rtl .lvl-card-desc { -unity-text-align: upper-right; }
+
+.lvl-card-stats {
+    margin-top: 6px;
+    padding-top: 10px;
+    border-top-width: 1px;
+    border-top-color: rgba(244, 213, 126, 0.35);
+}
+
+.lvl-stat {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 3px;
+}
+
+.rtl .lvl-stat { flex-direction: row-reverse; }
+
+.lvl-stat-label {
+    font-size: 20px;
+    color: rgb(216, 199, 161);
+    flex-shrink: 1;
+    white-space: normal;
+}
+
+.lvl-stat-value {
+    font-size: 20px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    margin-left: 10px;
+    flex-shrink: 0;
+}
+
+.rtl .lvl-stat-value { margin-left: 0; margin-right: 10px; }
+
+.lvl-card--upgrade .lvl-stat-value { color: rgb(244, 213, 126); }
+
+/* ---------- Consumable slots (bottom right) ---------- */
+
+.rx-items {
+    position: absolute;
+    right: 24px;
+    bottom: 20px;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.rx-slot {
+    width: 88px;
+    height: 88px;
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(30, 24, 19, 0.6);
+    background-image: url("../../Art/Generated/ui/ui_icon_frame.png");
+    border-radius: 12px;
+    transition-property: scale, opacity;
+    transition-duration: 0.12s;
+}
+
+.rx-slot-icon {
+    width: 62px;
+    height: 62px;
+    -unity-background-scale-mode: scale-to-fit;
+    transition-property: opacity;
+    transition-duration: 0.15s;
+}
+
+.rx-slot-icon--missing {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.rx-slot--empty .rx-slot-icon { opacity: 0.3; }
+.rx-slot--unassigned { opacity: 0.4; }
+
+.rx-slot-count {
+    position: absolute;
+    right: 8px;
+    bottom: 2px;
+    font-size: 24px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    -unity-text-outline-width: 1.5px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.rx-slot--empty .rx-slot-count { color: rgb(150, 140, 120); }
+.rx-slot--full .rx-slot-count { color: rgb(244, 213, 126); }
+
+.rx-slot-key {
+    position: absolute;
+    left: 8px;
+    top: 3px;
+    font-size: 17px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.rx-slot--used { scale: 1.14 1.14; }
+.rx-slot--denied { scale: 0.92 0.92; }
+
+/* ---------- Owned abilities (top left, under the bars) ---------- */
+
+.rx-abilities {
+    position: absolute;
+    left: 24px;
+    top: 134px;
+    max-width: 46%;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.rtl .rx-abilities {
+    left: auto;
+    right: 24px;
+    flex-direction: row-reverse;
+}
+
+.rx-chip {
+    width: 54px;
+    height: 54px;
+    margin: 0 6px 6px 0;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(30, 24, 19, 0.55);
+    background-image: url("../../Art/Generated/ui/ui_icon_frame.png");
+    border-radius: 8px;
+}
+
+.rtl .rx-chip { margin: 0 0 6px 6px; }
+
+.rx-chip--passive { background-color: rgba(38, 48, 61, 0.7); }
+
+.rx-chip-icon {
+    width: 40px;
+    height: 40px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.rx-chip-icon--missing {
+    width: 24px;
+    height: 24px;
+    border-radius: 12px;
+    background-color: rgb(244, 213, 126);
+}
+
+.rx-chip-level {
+    position: absolute;
+    right: 3px;
+    bottom: -3px;
+    font-size: 17px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.rx-chip--max .rx-chip-level { color: rgb(244, 213, 126); }
+
+/* ---------- Toast ---------- */
+
+.rx-toast {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 26%;
+    -unity-text-align: middle-center;
+    font-size: 30px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-outline-width: 1.5px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+    opacity: 0;
+    transition-property: opacity, translate;
+    transition-duration: 0.3s;
+    translate: 0 10px;
+}
+
+.rx-toast--visible {
+    opacity: 1;
+    translate: 0 0;
+}

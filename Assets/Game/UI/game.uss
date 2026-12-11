@@ -1,0 +1,279 @@
+/* Ashen Oath — shared UI Toolkit styles. Colours follow ART_BIBLE.md section 11.
+   Fonts (SIL OFL 1.1, see Assets/Game/Fonts/OFL.txt): body Almarai, headings Bodoni Moda.
+   "-unity-font-definition: initial" lets the plain TTF in -unity-font take effect. */
+
+.ao-root {
+    -unity-font: url("../Fonts/Almarai-Regular.ttf");
+    -unity-font-definition: initial;
+    -unity-text-generator: advanced;
+    color: rgb(238, 228, 204);
+    font-size: 26px;
+}
+
+.ao-screen {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+}
+
+/* ---------- HUD ---------- */
+.hud-top {
+    position: absolute;
+    left: 24px; right: 24px; top: 14px;
+}
+
+.hud-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.rtl .hud-row { flex-direction: row-reverse; }
+
+.ao-bar {
+    height: 30px;
+    background-color: rgba(30, 24, 19, 0.85);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.ao-bar-fill {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 50%;
+}
+
+.ao-bar-frame {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background-image: url("../Art/Generated/ui/ui_bar_frame.png");
+    -unity-slice-left: 20; -unity-slice-right: 20; -unity-slice-top: 14; -unity-slice-bottom: 14;
+}
+
+.hud-xp { height: 22px; }
+.hud-xp .ao-bar-fill { background-color: rgb(110, 200, 218); }
+
+.hud-level {
+    position: absolute;
+    right: 12px; top: -2px;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.hud-hp { width: 360px; }
+.hud-hp .ao-bar-fill { background-color: rgb(176, 62, 51); }
+
+.hud-bar-text {
+    position: absolute;
+    left: 0; right: 0; top: 0; bottom: 0;
+    -unity-text-align: middle-center;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.hud-timer {
+    flex-grow: 1;
+    -unity-text-align: middle-center;
+    font-size: 38px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-outline-width: 1.5px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.hud-counters { width: 260px; }
+
+.hud-counter {
+    font-size: 22px;
+    -unity-text-align: middle-right;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+.rtl .hud-counter { -unity-text-align: middle-left; }
+
+.hud-pause-button {
+    width: 64px; height: 56px;
+    margin-left: 14px;
+    font-size: 24px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    background-color: rgba(38, 48, 61, 0.9);
+    border-width: 2px;
+    border-color: rgb(106, 75, 32);
+    border-radius: 6px;
+}
+
+.hud-boss {
+    position: absolute;
+    left: 22%; right: 22%; bottom: 36px;
+    align-items: center;
+}
+
+.hud-boss-name {
+    font-size: 26px;
+    -unity-font-style: bold;
+    color: rgb(166, 139, 192);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+    margin-bottom: 4px;
+}
+
+.hud-boss-bar { width: 100%; height: 26px; }
+.hud-boss-bar .ao-bar-fill { background-color: rgb(118, 86, 147); }
+
+/* ---------- Overlays ---------- */
+.ao-backdrop {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background-color: rgba(18, 14, 11, 0.62);
+    align-items: center;
+    justify-content: center;
+}
+
+.ao-panel {
+    min-width: 560px;
+    max-width: 900px;
+    padding: 56px 64px 48px 64px;
+    background-image: url("../Art/Generated/ui/ui_panel_parchment.png");
+    -unity-slice-left: 48; -unity-slice-right: 48; -unity-slice-top: 48; -unity-slice-bottom: 48;
+    align-items: stretch;
+    color: rgb(43, 35, 29);
+}
+
+.ao-title {
+    font-size: 48px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgb(78, 23, 23);
+    margin-bottom: 22px;
+}
+
+.results-victory .ao-title { color: rgb(106, 75, 32); }
+
+.ao-line {
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 3px 0;
+    font-size: 26px;
+}
+
+.rtl .ao-line { flex-direction: row-reverse; }
+
+.ao-line-wide { flex-direction: column; }
+.rtl .ao-line-wide { flex-direction: column; }
+
+.ao-line-label { color: rgb(86, 65, 47); }
+.ao-line-value { -unity-font-style: bold; white-space: normal; }
+.rtl .ao-line-value { -unity-text-align: upper-right; }
+
+.ao-button {
+    height: 72px;
+    margin-top: 14px;
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: rgb(238, 228, 204);
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("../Art/Generated/ui/ui_button.png");
+    -unity-slice-left: 28; -unity-slice-right: 28; -unity-slice-top: 28; -unity-slice-bottom: 28;
+    border-width: 0;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    transition-duration: 0.08s;
+}
+
+.ao-button:hover { -unity-background-image-tint-color: rgb(255, 236, 200); scale: 1.02 1.02; }
+.ao-button:active { -unity-background-image-tint-color: rgb(190, 170, 140); translate: 0 1px; }
+.ao-button:focus {
+    border-width: 3px;
+    border-color: rgb(244, 213, 126);
+    border-radius: 8px;
+}
+.ao-button:disabled { opacity: 0.45; }
+
+/* ---------- Main menu (M1) ---------- */
+.menu-root {
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background-color: rgb(30, 24, 19);
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-title {
+    font-size: 96px;
+    -unity-font-style: bold;
+    color: rgb(244, 213, 126);
+    -unity-text-align: middle-center;
+}
+
+.menu-subtitle {
+    font-size: 34px;
+    color: rgb(216, 199, 161);
+    -unity-text-align: middle-center;
+    margin-bottom: 48px;
+}
+
+.menu-buttons { width: 520px; }
+
+/* ---------- Typography ---------- */
+/* Strong labels and numbers use the real Bold / ExtraBold cuts instead of synthetic bold. */
+.hud-level, .hud-bar-text, .hud-pause-button, .ao-line-value, .ao-button {
+    -unity-font: url("../Fonts/Almarai-Bold.ttf");
+    -unity-font-definition: initial;
+    -unity-font-style: normal;
+}
+
+.hud-timer, .hud-counter {
+    -unity-font: url("../Fonts/Almarai-ExtraBold.ttf");
+    -unity-font-definition: initial;
+    -unity-font-style: normal;
+    letter-spacing: 1px;
+}
+
+/* Headings: Bodoni Moda (high-contrast didone; kept bold so hairlines survive at small sizes). */
+.ao-title, .menu-title, .menu-page-title, .menu-section-title, .menu-dialog-title, .hud-boss-name {
+    -unity-font: url("../Fonts/BodoniModa.ttf");
+    -unity-font-definition: initial;
+    -unity-font-style: bold;
+}
+
+.menu-title { letter-spacing: 2px; }
+
+/* Bodoni Moda has no Arabic glyphs: right-to-left locales keep Almarai ExtraBold for headings. */
+.rtl .ao-title, .rtl .menu-title, .rtl .menu-page-title, .rtl .menu-section-title, .rtl .menu-dialog-title, .rtl .hud-boss-name {
+    -unity-font: url("../Fonts/Almarai-ExtraBold.ttf");
+    -unity-font-definition: initial;
+    -unity-font-style: normal;
+    letter-spacing: 0;
+}
+
+/* Run coin purse, top-left under the health bar */
+.hud-left { flex-direction: column; align-items: flex-start; }
+.rtl .hud-left { align-items: flex-end; }
+.hud-coins {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 6px;
+    padding: 2px 14px 2px 6px;
+    background-color: rgba(30, 24, 19, 0.75);
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: rgb(106, 75, 32);
+}
+.hud-coin-icon { width: 30px; height: 30px; -unity-background-scale-mode: scale-to-fit; margin-right: 6px; }
+.hud-coin-text {
+    font-size: 24px;
+    color: rgb(244, 213, 126);
+    -unity-font-style: bold;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgb(30, 24, 19);
+}
+
+/* Visual pass: rounder bars, softer panels */
+.ao-bar { border-radius: 8px; border-width: 1px; border-color: rgba(214, 172, 94, 0.55); }
+.hud-pause-button { border-radius: 10px; background-color: rgba(18, 14, 22, 0.8); }
+.hud-pause-button:hover { border-color: rgb(244, 213, 126); color: rgb(244, 213, 126); }
+.ao-backdrop { background-color: rgba(12, 8, 16, 0.72); }

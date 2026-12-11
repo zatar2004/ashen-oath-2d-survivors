@@ -1,0 +1,33 @@
+<!-- decor_grass_tuft_2 : low, wide dry grass tuft (GroundDecor): two small clumps side by side, short
+     blades splayed flat and a few broken straw stems lying across them. grass_700 shadow blades on the
+     right, grass_500 base, grass_300 lit tips on the left; earth_800 contact shadow.
+     Decal-class line: 1.5 px visible grass_700 rim (stroke-width 3 under the fills), no ink.
+     Anchor (32, 56) = between the roots.
+     palette: earth_800 #3A2D22, grass_700 #3E4A2C, grass_500 #5B6A3A, grass_300 #8A8A4E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" data-asset="decor_grass_tuft_2" data-anchor="32 56">
+  <defs>
+    <radialGradient id="decor_grass_tuft_2-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3A2D22" stop-opacity="0.5"/><stop offset="1" stop-color="#3A2D22" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="26" ry="5" fill="url(#decor_grass_tuft_2-shadow)"/>
+  <g fill="#3E4A2C" stroke="#3E4A2C" stroke-width="3" stroke-linejoin="round">
+    <path d="M22,56 C19,51 14,48 6,47 C13,50 17,53 19,57 Z"/>
+    <path d="M23,56 C22,49 19,43 14,38 C18,44 20,50 21,57 Z"/>
+    <path d="M24,56 C25,48 27,42 31,37 C28,43 27,49 26,57 Z"/>
+    <path d="M25,57 C28,52 32,50 37,50 C32,52 29,54 27,58 Z"/>
+    <path d="M40,56 C38,50 35,46 31,44 C35,47 37,51 38,57 Z"/>
+    <path d="M42,56 C42,48 44,41 48,36 C46,42 45,49 44,57 Z"/>
+    <path d="M43,57 C46,51 51,48 58,48 C52,51 48,54 46,58 Z"/>
+    <path d="M10,54 L34,52 L34,53.6 L10,55.4 Z"/>
+  </g>
+  <path d="M43,57 C46,51 51,48 58,48 C52,51 48,54 46,58 Z" fill="#3E4A2C"/>
+  <path d="M42,56 C42,48 44,41 48,36 C46,42 45,49 44,57 Z" fill="#5B6A3A"/>
+  <path d="M40,56 C38,50 35,46 31,44 C35,47 37,51 38,57 Z" fill="#8A8A4E"/>
+  <path d="M25,57 C28,52 32,50 37,50 C32,52 29,54 27,58 Z" fill="#3E4A2C"/>
+  <path d="M24,56 C25,48 27,42 31,37 C28,43 27,49 26,57 Z" fill="#5B6A3A"/>
+  <path d="M23,56 C22,49 19,43 14,38 C18,44 20,50 21,57 Z" fill="#8A8A4E"/>
+  <path d="M22,56 C19,51 14,48 6,47 C13,50 17,53 19,57 Z" fill="#5B6A3A"/>
+  <path d="M10,54 L34,52 L34,53.6 L10,55.4 Z" fill="#8A8A4E"/>
+  <path d="M10,55.4 L34,53.6 L34,52.9 L10,54.8 Z" fill="#5B6A3A"/>
+</svg>

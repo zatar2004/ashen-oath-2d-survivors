@@ -1,0 +1,167 @@
+{
+  "asset": "hero_ash_knight",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "cape",
+      "parent": "torso",
+      "z": 0,
+      "sprite": "hero_ash_knight__cape.png",
+      "pivotCanvas": [
+        126.0,
+        90.0
+      ],
+      "pivot": [
+        0.6125,
+        0.8640776699029127
+      ],
+      "size": [
+        80,
+        103
+      ]
+    },
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "hero_ash_knight__arm-back.png",
+      "pivotCanvas": [
+        146.0,
+        95.0
+      ],
+      "pivot": [
+        0.4166666666666667,
+        0.8
+      ],
+      "size": [
+        36,
+        90
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "hero_ash_knight__leg-back.png",
+      "pivotCanvas": [
+        137.0,
+        147.0
+      ],
+      "pivot": [
+        0.3953488372093023,
+        0.8556701030927836
+      ],
+      "size": [
+        43,
+        97
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "hero_ash_knight__leg-front.png",
+      "pivotCanvas": [
+        117.0,
+        148.0
+      ],
+      "pivot": [
+        0.46938775510204084,
+        0.846938775510204
+      ],
+      "size": [
+        49,
+        98
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "hero_ash_knight__torso.png",
+      "pivotCanvas": [
+        128.0,
+        148.0
+      ],
+      "pivot": [
+        0.47692307692307695,
+        0.3035714285714286
+      ],
+      "size": [
+        65,
+        112
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "hero_ash_knight__head.png",
+      "pivotCanvas": [
+        128.0,
+        81.0
+      ],
+      "pivot": [
+        0.581081081081081,
+        0.15068493150684936
+      ],
+      "size": [
+        74,
+        73
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "hero_ash_knight__weapon.png",
+      "pivotCanvas": [
+        120.0,
+        154.0
+      ],
+      "pivot": [
+        0.2366412213740458,
+        0.7058823529411764
+      ],
+      "size": [
+        131,
+        68
+      ],
+      "grip": [
+        120.0,
+        154.0
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "hero_ash_knight__arm-front.png",
+      "pivotCanvas": [
+        108.0,
+        95.0
+      ],
+      "pivot": [
+        0.43478260869565216,
+        0.7912087912087912
+      ],
+      "size": [
+        46,
+        91
+      ],
+      "hand": [
+        120.0,
+        154.0
+      ]
+    }
+  ]
+}

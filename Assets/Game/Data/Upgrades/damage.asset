@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8f9d5126de2d2d418c40805d026d24a, type: 3}
+  m_Name: damage
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.PermanentUpgradeDefinition
+  id: damage
+  nameKey: upgrade.damage.name
+  descriptionKey: upgrade.damage.desc
+  icon: {fileID: 21300000, guid: 09d6ab2a5768fe34e96c10263c1ee3cc, type: 3}
+  stat: 4
+  mode: 1
+  ranks:
+  - price: 150
+    totalValue: 0.05
+  - price: 300
+    totalValue: 0.1
+  - price: 500
+    totalValue: 0.15
+  - price: 750
+    totalValue: 0.2
+  - price: 1100
+    totalValue: 0.25

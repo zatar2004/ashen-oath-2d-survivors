@@ -1,0 +1,275 @@
+<!-- portrait_court_alchemist : THE COURT ALCHEMIST portrait bust, 256x256 sprite, transparent background, three-quarter view facing right.
+     Peaked grey hood with brass goggles shadowing a lean, watchful face; dagged grey mantle, leather coat with bandolier
+     vials, flask rack (amber, crimson, arcane) rising behind the shoulder. Built on the hero_court_alchemist rig geometry
+     (x2.4) with extra facial detail.
+     Backdrop: one round vignette disc (two-stop radial gradient, dark) with a thin rim. Outer line ~3.5 px visible
+     (underlay stroke 2.9 at x2.4 / x2.3), interior lines 1-1.5 px in darker local colours, light from the upper left.
+     palette: same tokens as hero_court_alchemist (see that file) plus the vignette tokens #3A2D22, #1E1813, #56412F. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-asset="portrait_court_alchemist">
+  <defs>
+    <radialGradient id="portrait_court_alchemist-vig" gradientUnits="userSpaceOnUse" cx="122" cy="110" r="124">
+      <stop offset="0" stop-color="#3A2D22" stop-opacity="0.95"/><stop offset="1" stop-color="#1E1813" stop-opacity="0.95"/>
+    </radialGradient>
+    <linearGradient id="portrait_court_alchemist-coat-grad" gradientUnits="userSpaceOnUse" x1="106" y1="96" x2="150" y2="170">
+      <stop offset="0" stop-color="#8E5E3B"/><stop offset="1" stop-color="#643F28"/>
+    </linearGradient>
+    <linearGradient id="portrait_court_alchemist-glass-grad" gradientUnits="userSpaceOnUse" x1="110" y1="163" x2="128" y2="183">
+      <stop offset="0" stop-color="#F6B85A"/><stop offset="1" stop-color="#E26A2C"/>
+    </linearGradient>
+    <clipPath id="portrait_court_alchemist-k-board"><path d="M80,84 C88,82 97,82 106,84 L107,129 C98,131 89,131 81,129 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-hood"><path d="M111,94 C106,88 104,79 104.5,70 C105,62 107.5,56 111.5,52.5 C109.5,50.2 107,48.8 104,48.2 C109,45.8 115.5,45.6 121,47.6 C128,46.2 136,47.2 142,51 C147.5,54.5 151,60 151.8,65.5 C148.5,66.5 146,69.5 145.5,74 C145.3,80 146.3,84.5 148,88.5 C141,94.5 124,96.5 111,94 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-face"><path d="M137.5,61 C142,59.8 147.5,60.6 150.4,63 C151.2,65 151.8,66.6 152.2,68 C153.4,69.4 154.5,70.8 154.6,71.8 C154.2,72.8 152.8,73 151.4,73.1 C151.8,74.1 151.6,75.1 151,75.7 C151.4,76.7 151.2,78.3 150,80.1 C148.4,82.3 145.5,83.9 142.5,83.9 C140.2,83.9 138.4,83.1 137.2,81.8 C136,75 136,67.6 137.5,61 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-coat"><path d="M110,93 C116,89 123,88.5 129,89 C136,89 142,88.5 146.5,90.5 C149.5,93.5 150.5,99 149.5,106 C148.5,116 146,126 144.5,134 C146,146 148.5,158 150.5,171 C142.5,174.5 134.5,175.5 127,175 C119.5,174.5 112.5,173.5 105.5,170.5 C107,158 109,146 110.5,134 C109,124 106.5,114 106.5,104 C106.5,99 107.5,95.5 110,93 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-mantle"><path d="M107,99 C108,91 115,86.5 124,86 C134,85.5 144,86.5 149,91 C151.5,94 151.8,98.5 150.2,102.4 L146.6,100.2 L143.4,104.6 L139.8,100.6 L136,104.8 L132.4,101 L128.6,104.6 L125,101.2 L121.2,104.4 L117.6,101.2 L113.6,103.4 L110.4,101 C109,100.6 107.8,100 107,99 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-satchel"><path d="M139,137 C145,136 151,136 156,137.5 C157.5,143 157.5,150 156,157 C150,158.5 144,158.5 139.5,157 C138.5,150 138.3,143 139,137 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-nua"><path d="M102,96 C101,106 102,116 104,125 L116.5,125 C117.5,116 118.5,106 118,96 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-nfa"><path d="M103.5,128 C107,124.5 113,124 116.5,126.5 C118.5,133 120.5,139 122,145.5 L113.5,149 C109.5,143 106,136 103.5,128 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-ncap"><path d="M100,100 C99.4,92.6 104.5,87 112,86.5 C119,86 123.6,90 123.8,96 C124,99.6 123.4,102.4 122.2,104.8 L119.4,102.6 L116.8,107.4 L113.4,103.6 L109.8,107.6 L106.6,103.4 L102.6,105.6 C101.2,104 100.3,102.2 100,100 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-nfist"><path d="M114,149.5 C117,148 122,148.4 124.4,150.6 C126.4,153 126,157 123.8,158.8 C121.2,160.6 116.4,160.2 114.6,158.4 C112.8,156.6 112.4,151.8 114,149.5 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-fua"><path d="M140,96 C139.5,106 140.5,115 142.5,123 L153.5,123 C154.5,115 155,106 154.5,96 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-ffa"><path d="M144,127 C147.5,124 152.5,124 155.5,126 C158,131.5 160.5,137 162,142 L154,145.5 C151,140 147,133.5 144,127 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-nthigh"><path d="M108,140 L130,140 C130,154 129,168 127,182 L111,183 C109.5,170 108.3,156 108,140 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-nboot"><path d="M109.5,176 C115,174.5 122,174.5 128,176 C128.5,188 127.5,201 126,214.5 L112.5,214.5 C110,202 109,189 109.5,176 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-nfoot"><path d="M111.5,211 L125,211 C128.5,213 131.5,215.5 134,217.5 C136.5,218.8 137.5,221.5 136.5,224 L110,224 C108.4,223 108.2,218.5 109,215.5 C109.5,213.5 110.3,212 111.5,211 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-fboot"><path d="M130,176 C135,174.8 140.5,174.8 145.5,176 C146,188 145,201 143.5,214 L133.5,214 C131,202 130,189 130,176 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-ffoot"><path d="M133,211 L144,211 C147.5,213 150.5,215.2 153,217 C155.5,218.3 156.5,220.8 155.5,223 L132,223 C130.4,222 130.2,218 131,215 C131.4,213.3 132.1,211.8 133,211 Z"/></clipPath>
+    <clipPath id="portrait_court_alchemist-k-flask"><path d="M116.2,159 C116.2,161 115,162 112.6,163.6 C109.4,165.8 107.6,169 107.6,172.6 C107.6,178.8 112.6,183.4 119,183.4 C125.4,183.4 130.4,178.8 130.4,172.6 C130.4,169 128.6,165.8 125.4,163.6 C123,162 121.8,161 121.8,159 Z"/></clipPath>
+  
+  </defs>
+  <!-- vignette backdrop -->
+  <circle cx="128" cy="124" r="116" fill="url(#portrait_court_alchemist-vig)" stroke="#56412F" stroke-width="2.5"/>
+  <!-- bust (rig geometry re-used at portrait scale) -->
+  <g transform="translate(134 116) scale(2.4) translate(-130 -70)">
+<g id="bust-cape">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="2.92" stroke-linejoin="round" paint-order="stroke">
+      <path d="M80,84 C88,82 97,82 106,84 L107,129 C98,131 89,131 81,129 Z"/>
+      <path d="M82,79 L88,79 L88,106 C88,108 86.6,109.4 85,109.4 C83.4,109.4 82,108 82,106 Z"/>
+      <path d="M89.5,76 L95.5,76 L95.5,106 C95.5,108 94.1,109.4 92.5,109.4 C90.9,109.4 89.5,108 89.5,106 Z"/>
+      <path d="M97,80 L102.5,80 L102.5,104 C102.5,105.8 101.2,107 99.75,107 C98.3,107 97,105.8 97,104 Z"/>
+      <path d="M81.5,74.5 C81.5,73 83,72.2 85,72.2 C87,72.2 88.5,73 88.5,74.5 L88.5,80 L81.5,80 Z"/>
+      <path d="M89,71.5 C89,70 90.5,69.2 92.5,69.2 C94.5,69.2 96,70 96,71.5 L96,77 L89,77 Z"/>
+      <path d="M96.6,76 C96.6,74.8 98,74 99.75,74 C101.5,74 102.9,74.8 102.9,76 L102.9,81 L96.6,81 Z"/>
+    </g>
+    <!-- wooden back board -->
+    <path d="M80,84 C88,82 97,82 106,84 L107,129 C98,131 89,131 81,129 Z" fill="#56412F"/>
+    <g clip-path="url(#portrait_court_alchemist-k-board)">
+      <path d="M78,82 L84.5,82 L85,132 L78,132 Z" fill="#725840"/>
+      <path d="M101,80 L110,80 L110,134 L101.5,134 Z" fill="#3A2D22"/>
+      <path d="M78,126 C90,128.5 100,128.5 110,125 L110,134 L78,134 Z" fill="#3A2D22"/>
+      <!-- lower row: round amber and crimson flasks -->
+      <path d="M83.5,121 C83.5,116.8 86.4,113.6 90,113.6 C93.6,113.6 96.5,116.8 96.5,121 C96.5,123.6 95.4,125.6 93.6,127 L86.4,127 C84.6,125.6 83.5,123.6 83.5,121 Z" fill="#B03E33" stroke="#4E1717" stroke-width="0.68"/>
+      <path d="M85.6,119.5 C86.2,117 87.8,115.6 89.6,115.4" fill="none" stroke="#EEE4CC" stroke-width="0.53" stroke-linecap="round"/>
+      <path d="M95.5,121 C95.4,123.4 94.4,125.2 92.8,126.4 L96,126.4 Z" fill="#7E2622"/>
+      <path d="M88.6,110 L91.4,110 L91.4,114 L88.6,114 Z" fill="#8E7356"/>
+      <path d="M97.5,122 C97.5,118.6 99.8,116 102.6,116 C105.4,116 107.7,118.6 107.7,122 C107.7,124.2 106.8,125.9 105.4,127 L99.8,127 C98.4,125.9 97.5,124.2 97.5,122 Z" fill="#F6B85A" stroke="#6A4B20" stroke-width="0.68"/>
+      <path d="M99.4,120.6 C99.8,118.9 100.8,117.9 102,117.7" fill="none" stroke="#FFF6DE" stroke-width="0.49" stroke-linecap="round"/>
+    </g>
+    <!-- brass bands -->
+    <path d="M80.4,88 C89,86.2 98,86.2 106.2,88 L106.3,92 C98,90.4 89,90.4 80.5,92 Z" fill="#A57A33" stroke="#2B231D" stroke-width="0.97" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M81.5,88.6 C89,87.2 97,87.2 105,88.6" fill="none" stroke="#D6AC5E" stroke-width="0.49" stroke-linecap="round"/>
+    <path d="M80.9,122.4 C89,120.8 98,120.8 106.8,122.4 L106.9,125.4 C98,124 89,124 81,125.4 Z" fill="#A57A33" stroke="#2B231D" stroke-width="0.97" stroke-linejoin="round" paint-order="stroke"/>
+    <circle cx="83.4" cy="90" r="0.9" fill="#D6AC5E"/>
+    <circle cx="83.8" cy="123.9" r="0.9" fill="#D6AC5E"/>
+    <!-- tall vials: amber, crimson, arcane -->
+    <path d="M82,79 L88,79 L88,106 C88,108 86.6,109.4 85,109.4 C83.4,109.4 82,108 82,106 Z" fill="#F6B85A" stroke="#6A4B20" stroke-width="0.68" stroke-linejoin="round"/>
+    <path d="M86,85 L88,85 L88,106 C88,108 86.6,109.4 85,109.4 Z" fill="#E26A2C"/>
+    <path d="M82,79 L88,79 L88,84.5 L82,84.5 Z" fill="#93A6B9"/>
+    <path d="M83.4,86.5 L83.4,103" fill="none" stroke="#FFF6DE" stroke-width="0.53" stroke-linecap="round"/>
+    <path d="M89.5,76 L95.5,76 L95.5,106 C95.5,108 94.1,109.4 92.5,109.4 C90.9,109.4 89.5,108 89.5,106 Z" fill="#B03E33" stroke="#4E1717" stroke-width="0.68" stroke-linejoin="round"/>
+    <path d="M93.5,83 L95.5,83 L95.5,106 C95.5,108 94.1,109.4 92.5,109.4 Z" fill="#7E2622"/>
+    <path d="M89.5,76 L95.5,76 L95.5,82.5 L89.5,82.5 Z" fill="#93A6B9"/>
+    <path d="M90.9,84.5 L90.9,103" fill="none" stroke="#EEE4CC" stroke-width="0.53" stroke-linecap="round"/>
+    <path d="M97,80 L102.5,80 L102.5,104 C102.5,105.8 101.2,107 99.75,107 C98.3,107 97,105.8 97,104 Z" fill="#6EC8DA" stroke="#26303D" stroke-width="0.68" stroke-linejoin="round"/>
+    <path d="M100.8,86 L102.5,86 L102.5,104 C102.5,105.8 101.2,107 99.75,107 Z" fill="#3E4D60"/>
+    <path d="M97,80 L102.5,80 L102.5,85.5 L97,85.5 Z" fill="#93A6B9"/>
+    <!-- corks -->
+    <path d="M81.5,74.5 C81.5,73 83,72.2 85,72.2 C87,72.2 88.5,73 88.5,74.5 L88.5,80 L81.5,80 Z" fill="#8E7356" stroke="#3A2D22" stroke-width="0.58"/>
+    <path d="M89,71.5 C89,70 90.5,69.2 92.5,69.2 C94.5,69.2 96,70 96,71.5 L96,77 L89,77 Z" fill="#8E7356" stroke="#3A2D22" stroke-width="0.58"/>
+    <path d="M96.6,76 C96.6,74.8 98,74 99.75,74 C101.5,74 102.9,74.8 102.9,76 L102.9,81 L96.6,81 Z" fill="#8E7356" stroke="#3A2D22" stroke-width="0.58"/>
+    <path d="M81.2,78.6 L88.8,78.6 M88.7,75.6 L96.3,75.6 M96.3,79.6 L103.2,79.6" fill="none" stroke="#A57A33" stroke-width="0.78" stroke-linecap="round"/>
+  </g>
+<g id="bust-arm-back">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="2.92" stroke-linejoin="round" paint-order="stroke">
+      <path d="M140,96 C139.5,106 140.5,115 142.5,123 L153.5,123 C154.5,115 155,106 154.5,96 Z"/>
+      <path d="M141.5,121.5 C144,118.5 151.5,118.5 154.5,121.5 C156,125 154.5,129 151,130 C147,131 143,129.5 142,126 C141.5,124.5 141.5,123 141.5,121.5 Z"/>
+      <path d="M144,127 C147.5,124 152.5,124 155.5,126 C158,131.5 160.5,137 162,142 L154,145.5 C151,140 147,133.5 144,127 Z"/>
+      <path d="M155,147 C158,145.5 162.5,146 164.6,148.2 C166.4,150.6 166,154.4 163.8,156.2 C161.2,158 156.8,157.6 155,155.8 C153.2,154 153,149.2 155,147 Z"/>
+      <path d="M151.5,141 L162.5,136.8 C163.6,139.2 164,141.8 163.4,144.2 L154.4,148 C152.8,146 151.8,143.6 151.5,141 Z"/>
+      <path d="M137,93 C138,88 143,85.5 148.5,86 C154,86.5 157,90.5 157,95.5 C157,98.6 156.4,101 155.2,103.2 L152.6,101.4 L150,105.6 L147,101.8 L143.8,105.4 L141.2,101.6 L138.8,102.8 C137.6,99.8 137,96.6 137,93 Z"/>
+    </g>
+    <path d="M140,96 C139.5,106 140.5,115 142.5,123 L153.5,123 C154.5,115 155,106 154.5,96 Z" fill="#643F28"/>
+    <g clip-path="url(#portrait_court_alchemist-k-fua)"><path d="M149.5,90 C151,104 150.5,116 149.5,128 L160,128 L160,90 Z" fill="#3A2D22"/></g>
+    <path d="M141.5,121.5 C144,118.5 151.5,118.5 154.5,121.5 C156,125 154.5,129 151,130 C147,131 143,129.5 142,126 C141.5,124.5 141.5,123 141.5,121.5 Z" fill="#643F28"/>
+    <path d="M144,127 C147.5,124 152.5,124 155.5,126 C158,131.5 160.5,137 162,142 L154,145.5 C151,140 147,133.5 144,127 Z" fill="#643F28"/>
+    <g clip-path="url(#portrait_court_alchemist-k-ffa)"><path d="M153,124 C155.5,131 158,137 159.5,144 L166,144 L166,124 Z" fill="#3A2D22"/></g>
+    <path d="M143.6,126.6 C146.4,129.4 149.6,130.4 153,129.6" fill="none" stroke="#3A2D22" stroke-width="0.58" stroke-linecap="round"/>
+    <path d="M155,147 C158,145.5 162.5,146 164.6,148.2 C166.4,150.6 166,154.4 163.8,156.2 C161.2,158 156.8,157.6 155,155.8 C153.2,154 153,149.2 155,147 Z" fill="#56412F" stroke="#2B231D" stroke-width="1.17" paint-order="stroke"/>
+    <path d="M156.2,149.4 C157.4,147.8 159.4,147.2 161.4,147.4" fill="none" stroke="#725840" stroke-width="0.58" stroke-linecap="round"/>
+    <path d="M151.5,141 L162.5,136.8 C163.6,139.2 164,141.8 163.4,144.2 L154.4,148 C152.8,146 151.8,143.6 151.5,141 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="1.17" stroke-linejoin="round" paint-order="stroke"/>
+    <circle cx="157.6" cy="142.2" r="1" fill="#A57A33"/>
+    <!-- mantle drape over the far shoulder -->
+    <path d="M137,93 C138,88 143,85.5 148.5,86 C154,86.5 157,90.5 157,95.5 C157,98.6 156.4,101 155.2,103.2 L152.6,101.4 L150,105.6 L147,101.8 L143.8,105.4 L141.2,101.6 L138.8,102.8 C137.6,99.8 137,96.6 137,93 Z" fill="#4E4A45" stroke="#353230" stroke-width="1.17" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M139.6,92.4 C140.6,89.2 143.6,87.6 147.4,87.6" fill="none" stroke="#6D675F" stroke-width="0.58" stroke-linecap="round"/>
+  </g>
+<g id="bust-torso">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="2.92" stroke-linejoin="round" paint-order="stroke">
+      <path d="M110,93 C116,89 123,88.5 129,89 C136,89 142,88.5 146.5,90.5 C149.5,93.5 150.5,99 149.5,106 C148.5,116 146,126 144.5,134 C146,146 148.5,158 150.5,171 C142.5,174.5 134.5,175.5 127,175 C119.5,174.5 112.5,173.5 105.5,170.5 C107,158 109,146 110.5,134 C109,124 106.5,114 106.5,104 C106.5,99 107.5,95.5 110,93 Z"/>
+      <path d="M107,99 C108,91 115,86.5 124,86 C134,85.5 144,86.5 149,91 C151.5,94 151.8,98.5 150.2,102.4 L146.6,100.2 L143.4,104.6 L139.8,100.6 L136,104.8 L132.4,101 L128.6,104.6 L125,101.2 L121.2,104.4 L117.6,101.2 L113.6,103.4 L110.4,101 C109,100.6 107.8,100 107,99 Z"/>
+      <path d="M139,137 C145,136 151,136 156,137.5 C157.5,143 157.5,150 156,157 C150,158.5 144,158.5 139.5,157 C138.5,150 138.3,143 139,137 Z"/>
+    </g>
+    <!-- coat -->
+    <path d="M110,93 C116,89 123,88.5 129,89 C136,89 142,88.5 146.5,90.5 C149.5,93.5 150.5,99 149.5,106 C148.5,116 146,126 144.5,134 C146,146 148.5,158 150.5,171 C142.5,174.5 134.5,175.5 127,175 C119.5,174.5 112.5,173.5 105.5,170.5 C107,158 109,146 110.5,134 C109,124 106.5,114 106.5,104 C106.5,99 107.5,95.5 110,93 Z" fill="url(#portrait_court_alchemist-coat-grad)"/>
+    <g clip-path="url(#portrait_court_alchemist-k-coat)">
+      <path d="M145,90 C148,100 147,114 143.5,126 C143,136 144.5,152 146.5,178 L158,178 L158,90 Z" fill="#643F28"/>
+      <path d="M107.5,104 C108,114 109.5,124 111.5,133 C110.5,146 109,158 107.5,170 L105,170 L104,104 Z" fill="#8E7356"/>
+      <path d="M104,165.5 C118,170 136,171 152,166 L152,178 L104,178 Z" fill="#643F28"/>
+      <path d="M106.5,168.6 C120,172.6 136,173.4 151,169" fill="none" stroke="#8E7356" stroke-width="0.58" stroke-linecap="round"/>
+      <!-- front closure and skirt slit -->
+      <path d="M136,92 C136.6,106 137.2,120 137.8,134 C138.4,148 139.2,160 140,174" fill="none" stroke="#3A2D22" stroke-width="0.73" stroke-linecap="round"/>
+      <path d="M137.4,93 C138,106 138.6,120 139.2,134" fill="none" stroke="#8E7356" stroke-width="0.49" stroke-linecap="round"/>
+      <path d="M124.6,176 L128,155 L131.6,176 Z" fill="#3A2D22"/>
+      <path d="M118.5,140 C118,150 117.4,160 116.6,171 M144.6,142 C145.6,150 146.6,158 147.6,168" fill="none" stroke="#643F28" stroke-width="0.63" stroke-linecap="round"/>
+    </g>
+    <circle cx="140" cy="104" r="1.2" fill="#A57A33"/>
+    <circle cx="140.5" cy="114" r="1.2" fill="#A57A33"/>
+    <circle cx="141" cy="124" r="1.2" fill="#A57A33"/>
+    <circle cx="142.4" cy="148" r="1.2" fill="#A57A33"/>
+    <!-- bandolier with three small vials -->
+    <path d="M111.5,100.5 C114,99 116.5,98.5 118.5,99 C128,107 138,116 148.5,126.5 C148.8,129 148.3,131.5 147.2,133.5 C136,123 124,112.5 111.5,100.5 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="0.78" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M117.6,100 C127,108 137.4,117 147.8,127.2" fill="none" stroke="#643F28" stroke-width="0.58" stroke-linecap="round"/>
+    <path d="M122.5,102.8 L125.5,102.8 L125.5,110.6 C125.5,111.6 124.8,112.2 124,112.2 C123.2,112.2 122.5,111.6 122.5,110.6 Z" fill="#F6B85A" stroke="#2B231D" stroke-width="0.78" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M129.8,109.6 L132.8,109.6 L132.8,117.4 C132.8,118.4 132.1,119 131.3,119 C130.5,119 129.8,118.4 129.8,117.4 Z" fill="#B03E33" stroke="#2B231D" stroke-width="0.78" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M137.2,116.4 L140.2,116.4 L140.2,124.2 C140.2,125.2 139.5,125.8 138.7,125.8 C137.9,125.8 137.2,125.2 137.2,124.2 Z" fill="#6EC8DA" stroke="#2B231D" stroke-width="0.78" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M122.2,102.6 L125.8,102.6 M129.5,109.4 L133.1,109.4 M136.9,116.2 L140.5,116.2" fill="none" stroke="#A57A33" stroke-width="0.78" stroke-linecap="round"/>
+    <path d="M123.3,105 L123.3,109.6 M130.6,111.8 L130.6,116.4 M138,118.6 L138,123.2" fill="none" stroke="#FFF6DE" stroke-width="0.44" stroke-linecap="round"/>
+    <path d="M121.4,107.8 L126.6,106.2 M128.7,114.6 L133.9,113 M136.1,121.4 L141.3,119.8" fill="none" stroke="#3A2D22" stroke-width="0.78" stroke-linecap="round"/>
+    <!-- belt -->
+    <path d="M110,128.5 C121,131.5 134,132 145.5,128.5 L146.2,135.5 C134,139 121,138.5 110,135.5 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="1.17" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M111.2,130.4 C121.5,133.2 133.5,133.8 144.8,130.4" fill="none" stroke="#643F28" stroke-width="0.58" stroke-linecap="round"/>
+    <path d="M133.6,130.6 L139.6,130.4 C140.4,130.4 140.9,130.9 140.9,131.7 L140.9,136 C140.9,136.8 140.4,137.3 139.6,137.3 L133.6,137.5 C132.8,137.5 132.3,137 132.3,136.2 L132.3,131.9 C132.3,131.1 132.8,130.6 133.6,130.6 Z M134.4,132.6 L134.4,135.5 L138.9,135.4 L138.9,132.5 Z" fill="#A57A33" fill-rule="evenodd" stroke="#2B231D" stroke-width="0.87" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M133.2,135.8 L133.2,132 C133.2,131.6 133.5,131.4 134,131.4 L139.2,131.3" fill="none" stroke="#D6AC5E" stroke-width="0.44" stroke-linecap="round"/>
+    <!-- satchel on the far hip -->
+    <path d="M144,134.4 L146.6,134 L148.4,138 L145.6,138.6 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="0.78" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M139,137 C145,136 151,136 156,137.5 C157.5,143 157.5,150 156,157 C150,158.5 144,158.5 139.5,157 C138.5,150 138.3,143 139,137 Z" fill="#643F28"/>
+    <g clip-path="url(#portrait_court_alchemist-k-satchel)">
+      <path d="M152.5,136 C154,143 154,150 152.6,159 L160,159 L160,136 Z" fill="#3A2D22"/>
+      <path d="M138,136.5 C145,135 151,135 157,137 C157.4,140.5 157,144 156,146.6 C150,148.2 144,148.2 138.6,146.6 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="0.68"/>
+      <path d="M140,138.4 C145,137.2 150,137.2 155,138.4" fill="none" stroke="#8E7356" stroke-width="0.49" stroke-linecap="round"/>
+      <path d="M140.6,153.4 C145.6,154.6 150.6,154.6 155.4,153.4" fill="none" stroke="#3A2D22" stroke-width="0.53" stroke-linecap="round"/>
+    </g>
+    <path d="M146,145.6 L149.6,145.6 L149.6,149.6 L146,149.6 Z" fill="#A57A33" stroke="#2B231D" stroke-width="0.68" stroke-linejoin="round" paint-order="stroke"/>
+    <!-- grey shoulder mantle (hood capelet) -->
+    <path d="M107,99 C108,91 115,86.5 124,86 C134,85.5 144,86.5 149,91 C151.5,94 151.8,98.5 150.2,102.4 L146.6,100.2 L143.4,104.6 L139.8,100.6 L136,104.8 L132.4,101 L128.6,104.6 L125,101.2 L121.2,104.4 L117.6,101.2 L113.6,103.4 L110.4,101 C109,100.6 107.8,100 107,99 Z" fill="#6D675F"/>
+    <g clip-path="url(#portrait_court_alchemist-k-mantle)">
+      <path d="M106,96.5 C114,99.4 124,99.6 132,98 C138,97 144,97 152,99 L152,104 L106,104 Z" fill="#4E4A45"/>
+      <path d="M144,86 C148,90 149.5,94 149,99 L154,100 L154,86 Z" fill="#4E4A45"/>
+      <path d="M109.4,95.4 C111,90.4 116,87.8 122,87.6" fill="none" stroke="#938B7E" stroke-width="0.63" stroke-linecap="round"/>
+      <path d="M128,88 C127,92 127,95.5 128,99 M138,88 C138.4,91.6 138.6,94.6 138.2,98" fill="none" stroke="#4E4A45" stroke-width="0.58" stroke-linecap="round"/>
+    </g>
+    <path d="M114.6,99.6 L117.4,99.4" fill="none" stroke="#353230" stroke-width="0.49" stroke-linecap="round"/>
+    <!-- portrait detail -->
+    <path d="M124,104.4 L125.4,106 M131.4,111.2 L132.8,112.8" fill="none" stroke="#D6AC5E" stroke-width="0.5" stroke-linecap="round"/>
+  </g>
+<g id="bust-head">
+   <g transform="rotate(6 129 86)">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="2.92" stroke-linejoin="round" paint-order="stroke">
+      <path d="M111,94 C106,88 104,79 104.5,70 C105,62 107.5,56 111.5,52.5 C109.5,50.2 107,48.8 104,48.2 C109,45.8 115.5,45.6 121,47.6 C128,46.2 136,47.2 142,51 C147.5,54.5 151,60 151.8,65.5 C148.5,66.5 146,69.5 145.5,74 C145.3,80 146.3,84.5 148,88.5 C141,94.5 124,96.5 111,94 Z"/>
+      <path d="M137.5,61 C142,59.8 147.5,60.6 150.4,63 C151.2,65 151.8,66.6 152.2,68 C153.4,69.4 154.5,70.8 154.6,71.8 C154.2,72.8 152.8,73 151.4,73.1 C151.8,74.1 151.6,75.1 151,75.7 C151.4,76.7 151.2,78.3 150,80.1 C148.4,82.3 145.5,83.9 142.5,83.9 C140.2,83.9 138.4,83.1 137.2,81.8 C136,75 136,67.6 137.5,61 Z"/>
+      <path d="M129,58.2 C135.5,52.8 146.5,53.2 153,61.6 C153.6,63.2 153,64.8 151.6,65.2 C145.5,60.6 138,60 132.2,63 C130.6,61.8 129.6,60.2 129,58.2 Z"/>
+    </g>
+    <!-- hood shell -->
+    <path d="M111,94 C106,88 104,79 104.5,70 C105,62 107.5,56 111.5,52.5 C109.5,50.2 107,48.8 104,48.2 C109,45.8 115.5,45.6 121,47.6 C128,46.2 136,47.2 142,51 C147.5,54.5 151,60 151.8,65.5 C148.5,66.5 146,69.5 145.5,74 C145.3,80 146.3,84.5 148,88.5 C141,94.5 124,96.5 111,94 Z" fill="#6D675F"/>
+    <g clip-path="url(#portrait_court_alchemist-k-hood)">
+      <path d="M107.6,74 C107.6,63 111.6,56 119.6,52.6 C114.4,57.4 111.4,64 111.2,74 Z" fill="#938B7E"/>
+      <path d="M105,48.6 C110,47 115.4,47 120.4,48.6 C115.4,48.8 111.2,49.8 108.4,51.4 Z" fill="#938B7E"/>
+      <path d="M141.6,50.6 C147,54.4 150.4,59.6 151.2,65.6 L157,67 L157,48 Z" fill="#4E4A45"/>
+      <path d="M103,85.6 C114,90.2 130,91.2 150,86.2 L150,100 L103,100 Z" fill="#4E4A45"/>
+      <path d="M126,48.4 C120,57 117.4,69 118.8,86.6" fill="none" stroke="#4E4A45" stroke-width="0.68" stroke-linecap="round"/>
+      <path d="M111.6,52.6 C114.6,51.6 117.6,51.6 120.6,52.4" fill="none" stroke="#4E4A45" stroke-width="0.58" stroke-linecap="round"/>
+      <path d="M113.6,85 C115,87.4 117,89.2 119.6,90.4" fill="none" stroke="#938B7E" stroke-width="0.53" stroke-linecap="round"/>
+      <!-- deep opening around the face -->
+      <path d="M133.5,61 C139,58.2 146,58.6 151,62.5 L151.5,84.5 C146,88.5 139.5,89 135.5,86 C132.5,78.5 132.2,68.5 133.5,61 Z" fill="#2B231D"/>
+      <!-- thick cloth rim of the opening -->
+      <path d="M131.4,62.4 C129.2,70 129.4,79.4 133,88 L137,88.4 C134.2,80 134,70.6 135.6,62.2 Z" fill="#6D675F"/>
+      <path d="M131.6,64.4 C130.4,71 130.8,79.2 133.6,86.6" fill="none" stroke="#938B7E" stroke-width="0.58" stroke-linecap="round"/>
+    </g>
+    <!-- lean face -->
+    <path d="M137.5,61 C142,59.8 147.5,60.6 150.4,63 C151.2,65 151.8,66.6 152.2,68 C153.4,69.4 154.5,70.8 154.6,71.8 C154.2,72.8 152.8,73 151.4,73.1 C151.8,74.1 151.6,75.1 151,75.7 C151.4,76.7 151.2,78.3 150,80.1 C148.4,82.3 145.5,83.9 142.5,83.9 C140.2,83.9 138.4,83.1 137.2,81.8 C136,75 136,67.6 137.5,61 Z" fill="#D29C7C"/>
+    <g clip-path="url(#portrait_court_alchemist-k-face)">
+      <path d="M133,58 L156,58 L156,65.8 C147,63.6 141,63.8 133,66.2 Z" fill="#A87458"/>
+      <path d="M134,67 C138,68 140.2,71 140.8,75 C141.4,78.4 142.2,81 144,83.4 L134,86 Z" fill="#A87458"/>
+      <path d="M141,79 C143.8,80.8 146.8,81.2 150.4,79.8 L152,86 L140,86 Z" fill="#A87458"/>
+      <path d="M150.6,67 C151.6,68.6 152.6,69.8 153.8,71" fill="none" stroke="#EEE4CC" stroke-width="0.44" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <path d="M143.6,66.9 C145.1,65.9 147.1,65.9 148.6,66.9 C147.1,68.1 145.1,68.1 143.6,66.9 Z" fill="#1E1813"/>
+    <circle cx="147.3" cy="66.6" r="0.5" fill="#EEE4CC"/>
+    <path d="M147.8,77 L150.8,76.6" fill="none" stroke="#A87458" stroke-width="0.53" stroke-linecap="round"/>
+    <!-- hood brim projecting over the brow -->
+    <path d="M129,58.2 C135.5,52.8 146.5,53.2 153,61.6 C153.6,63.2 153,64.8 151.6,65.2 C145.5,60.6 138,60 132.2,63 C130.6,61.8 129.6,60.2 129,58.2 Z" fill="#6D675F" stroke="#353230" stroke-width="0.78" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M130.6,57.6 C136,54 145,54.4 151.2,60.2" fill="none" stroke="#938B7E" stroke-width="0.58" stroke-linecap="round"/>
+    <path d="M138,50.4 C134.4,52.4 131.6,55 130,58" fill="none" stroke="#4E4A45" stroke-width="0.58" stroke-linecap="round"/>
+    <!-- brass goggles pushed up on the hood -->
+    <path d="M114.5,59.6 C119,56.4 124.5,54.8 130,54.6 L130.6,57.4 C125,57.8 119.6,59.4 115.4,62.4 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="0.68" stroke-linejoin="round" paint-order="stroke"/>
+    <ellipse cx="133.4" cy="54.2" rx="3.6" ry="3.2" fill="#A57A33" stroke="#2B231D" stroke-width="0.97" paint-order="stroke"/>
+    <ellipse cx="133.6" cy="54.3" rx="2.2" ry="1.9" fill="#3E4652"/>
+    <path d="M132.6,53.6 C133,53 133.6,52.7 134.3,52.7" fill="none" stroke="#D2D9DE" stroke-width="0.44" stroke-linecap="round"/>
+    <path d="M130.2,52.4 C131,51.4 132.2,50.8 133.6,50.7" fill="none" stroke="#D6AC5E" stroke-width="0.44" stroke-linecap="round"/>
+   </g>
+    <!-- portrait detail -->
+    <g transform="rotate(6 129 86)">
+      <g clip-path="url(#portrait_court_alchemist-k-face)">
+        <path d="M143.2,69.6 C145,70.3 147,70.3 148.8,69.6" fill="none" stroke="#A87458" stroke-width="0.6" stroke-linecap="round"/>
+        <path d="M151.2,72.6 C150.4,72.2 149.8,71.6 149.6,70.8" fill="none" stroke="#643F28" stroke-width="0.55" stroke-linecap="round"/>
+        <path d="M147.4,77.6 C148.6,78.2 149.8,78.2 150.8,77.6" fill="none" stroke="#B03E33" stroke-width="0.5" stroke-linecap="round" opacity="0.6"/>
+      </g>
+      <circle cx="146.4" cy="66.6" r="0.75" fill="#6EC8DA"/>
+      <circle cx="146.9" cy="66.3" r="0.35" fill="#FFF6DE"/>
+      <path d="M142.2,63.9 C143,63.5 143.8,63.4 144.6,63.6" fill="none" stroke="#643F28" stroke-width="0.5" stroke-linecap="round"/>
+      <path d="M118,62 C117.4,70 118.2,78 120.6,85" fill="none" stroke="#4E4A45" stroke-width="0.6" stroke-linecap="round"/>
+    </g>
+  </g>
+<g id="bust-arm-front">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="2.92" stroke-linejoin="round" paint-order="stroke">
+      <path d="M102,96 C101,106 102,116 104,125 L116.5,125 C117.5,116 118.5,106 118,96 Z"/>
+      <path d="M102.5,124 C106,120.5 114,120.5 117.5,124.5 C119,129 116.5,133.5 111.5,134 C106.5,134.5 102.5,132 101.8,128 C101.6,126.6 101.8,125.2 102.5,124 Z"/>
+      <path d="M103.5,128 C107,124.5 113,124 116.5,126.5 C118.5,133 120.5,139 122,145.5 L113.5,149 C109.5,143 106,136 103.5,128 Z"/>
+      <path d="M114,149.5 C117,148 122,148.4 124.4,150.6 C126.4,153 126,157 123.8,158.8 C121.2,160.6 116.4,160.2 114.6,158.4 C112.8,156.6 112.4,151.8 114,149.5 Z"/>
+      <path d="M110.5,143 L122.5,138.5 C123.8,141 124.3,143.8 123.6,146.4 L113.8,150.6 C112,148.6 111,146 110.5,143 Z"/>
+      <path d="M100,100 C99.4,92.6 104.5,87 112,86.5 C119,86 123.6,90 123.8,96 C124,99.6 123.4,102.4 122.2,104.8 L119.4,102.6 L116.8,107.4 L113.4,103.6 L109.8,107.6 L106.6,103.4 L102.6,105.6 C101.2,104 100.3,102.2 100,100 Z"/>
+    </g>
+    <!-- upper sleeve -->
+    <path d="M102,96 C101,106 102,116 104,125 L116.5,125 C117.5,116 118.5,106 118,96 Z" fill="#8E5E3B"/>
+    <g clip-path="url(#portrait_court_alchemist-k-nua)">
+      <path d="M112.5,90 C114,104 113.5,116 112.5,130 L122,130 L122,90 Z" fill="#643F28"/>
+      <path d="M103.6,106 C103.4,112 104,118 105.4,123" fill="none" stroke="#8E7356" stroke-width="0.58" stroke-linecap="round"/>
+    </g>
+    <!-- elbow and forearm -->
+    <path d="M102.5,124 C106,120.5 114,120.5 117.5,124.5 C119,129 116.5,133.5 111.5,134 C106.5,134.5 102.5,132 101.8,128 C101.6,126.6 101.8,125.2 102.5,124 Z" fill="#8E5E3B"/>
+    <path d="M103.5,128 C107,124.5 113,124 116.5,126.5 C118.5,133 120.5,139 122,145.5 L113.5,149 C109.5,143 106,136 103.5,128 Z" fill="#8E5E3B"/>
+    <g clip-path="url(#portrait_court_alchemist-k-nfa)">
+      <path d="M114,125 C116.5,132 119,139 120.4,146 L128,146 L128,125 Z" fill="#643F28"/>
+      <path d="M106,133 C108,137.4 110.4,141.4 112.8,145" fill="none" stroke="#8E7356" stroke-width="0.58" stroke-linecap="round"/>
+    </g>
+    <path d="M103.2,127.4 C106.6,130.6 111,131.6 116.4,130" fill="none" stroke="#643F28" stroke-width="0.63" stroke-linecap="round"/>
+    <!-- hide glove round the flask neck -->
+    <path d="M114,149.5 C117,148 122,148.4 124.4,150.6 C126.4,153 126,157 123.8,158.8 C121.2,160.6 116.4,160.2 114.6,158.4 C112.8,156.6 112.4,151.8 114,149.5 Z" fill="#56412F" stroke="#2B231D" stroke-width="1.17" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#portrait_court_alchemist-k-nfist)">
+      <path d="M127,152 C127,157 124,160.5 118.5,161 L128,163 Z" fill="#3A2D22"/>
+      <path d="M121.8,149.4 C122.4,152.4 121.2,155.4 119.2,157.8 M124.8,151.4 C125,154 123.8,156.6 122,158.6" fill="none" stroke="#3A2D22" stroke-width="0.53" stroke-linecap="round"/>
+      <path d="M114.8,152 C116,150 118,149.2 120,149.2" fill="none" stroke="#725840" stroke-width="0.58" stroke-linecap="round"/>
+    </g>
+    <!-- turned-back cuff -->
+    <path d="M110.5,143 L122.5,138.5 C123.8,141 124.3,143.8 123.6,146.4 L113.8,150.6 C112,148.6 111,146 110.5,143 Z" fill="#643F28" stroke="#2B231D" stroke-width="1.17" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M111.6,143.4 L121.8,139.6" fill="none" stroke="#8E5E3B" stroke-width="0.53" stroke-linecap="round"/>
+    <circle cx="117.4" cy="144.6" r="1.1" fill="#A57A33"/>
+    <!-- mantle drape over the near shoulder -->
+    <path d="M100,100 C99.4,92.6 104.5,87 112,86.5 C119,86 123.6,90 123.8,96 C124,99.6 123.4,102.4 122.2,104.8 L119.4,102.6 L116.8,107.4 L113.4,103.6 L109.8,107.6 L106.6,103.4 L102.6,105.6 C101.2,104 100.3,102.2 100,100 Z" fill="#6D675F" stroke="#353230" stroke-width="1.17" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#portrait_court_alchemist-k-ncap)">
+      <path d="M102.6,96 C103,91 106.6,88.2 111.6,88" fill="none" stroke="#938B7E" stroke-width="0.68" stroke-linecap="round"/>
+      <path d="M124,94 C124.4,99 122.4,103 118.6,106 L126,108 Z" fill="#4E4A45"/>
+      <path d="M99,100 C106,103.6 114,104.6 124,103 L124,108 L99,108 Z" fill="#4E4A45"/>
+      <path d="M111,90 C110.4,94 110.6,98 111.6,102.6 M117.4,90.6 C118,94 118,97.6 117.4,101.6" fill="none" stroke="#4E4A45" stroke-width="0.53" stroke-linecap="round"/>
+    </g>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<!-- pickup_gem_2 : experience gem, value 2. A teal-green, point-up hexagonal gem with a flat hexagonal
+     table and six bevel facets. Teal-green is built from heal_400 under arcane_400 at 55% opacity
+     (no new colour). Light from the upper left: upper-left bevels lit with holy_white, lower-right
+     bevels shaded with oath_800; a soft highlight across the table and a small glint.
+     Outline: ink 2 px visible (stroke-width 4, paint-order stroke). No halo (reserved for value 50).
+     palette: ink #1E1813, heal_400 #8FD27A, arcane_400 #6EC8DA, holy_white #FFF6DE,
+              oath_600 #3E4D60, oath_800 #26303D -->
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" data-asset="pickup_gem_2">
+  <!-- silhouette + outline, then the teal mix layer -->
+  <path d="M26,9.5 L40.6,18 L40.6,35 L26,43.5 L11.4,35 L11.4,18 Z" fill="#8FD27A" stroke="#1E1813" stroke-width="4" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M26,9.5 L40.6,18 L40.6,35 L26,43.5 L11.4,35 L11.4,18 Z" fill="#6EC8DA" opacity="0.55"/>
+
+  <!-- bevel facets (outer hexagon to table) -->
+  <path d="M26,9.5 L11.4,18 L17.6,21.3 L25,17 Z" fill="#FFF6DE" opacity="0.55"/>
+  <path d="M11.4,18 L11.4,35 L17.6,29.8 L17.6,21.3 Z" fill="#FFF6DE" opacity="0.28"/>
+  <path d="M26,9.5 L25,17 L32.4,21.3 L40.6,18 Z" fill="#FFF6DE" opacity="0.18"/>
+  <path d="M40.6,18 L32.4,21.3 L32.4,29.8 L40.6,35 Z" fill="#3E4D60" opacity="0.18"/>
+  <path d="M11.4,35 L17.6,29.8 L25,34 L26,43.5 Z" fill="#3E4D60" opacity="0.3"/>
+  <path d="M40.6,35 L32.4,29.8 L25,34 L26,43.5 Z" fill="#26303D" opacity="0.5"/>
+
+  <!-- table with a soft diagonal highlight -->
+  <path d="M25,17 L32.4,21.3 L32.4,29.8 L25,34 L17.6,29.8 L17.6,21.3 Z" fill="#6EC8DA" opacity="0.25"/>
+  <path d="M25,17 L32.4,21.3 L32.4,22.6 L19,30.6 L17.6,29.8 L17.6,21.3 Z" fill="#FFF6DE" opacity="0.3"/>
+  <!-- table rim: thin lit line on the upper-left, darker line on the lower-right -->
+  <path d="M17.6,29.4 L17.6,21.3 L25,17 L32,21" fill="none" stroke="#FFF6DE" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+  <path d="M32.4,22 L32.4,29.8 L25,34 L18.4,30.2" fill="none" stroke="#26303D" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" opacity="0.4"/>
+  <!-- lit outer edge -->
+  <path d="M24.8,11 L12.9,18 L12.9,32" fill="none" stroke="#FFF6DE" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- glint -->
+  <path d="M20.6,14.6 C20.9,16.6 21.4,17.1 23.3,17.5 C21.4,17.9 20.9,18.4 20.6,20.4 C20.3,18.4 19.8,17.9 17.9,17.5 C19.8,17.1 20.3,16.6 20.6,14.6 Z" fill="#FFF6DE"/>
+</svg>

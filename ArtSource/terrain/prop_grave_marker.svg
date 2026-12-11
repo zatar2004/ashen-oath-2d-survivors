@@ -1,0 +1,63 @@
+<!-- prop_grave_marker : weathered grave marker (GroundDecor set dressing). A round-topped stone slab tilted
+     slightly back and to the right, set in a low earth mound ringed by a few cairn stones. Three-quarter view:
+     front face (stone_500, lit stone_300 rim upper-left), right side thickness (stone_700, oblique depth
+     (7, -5)), chipped top edge. A shallow carved ring-and-cross relief (symmetric, mirror-safe), a diagonal
+     crack, grass_700 lichen spots. Desaturated stone and earth only. Soft contact shadow.
+     Outline: ink 3 px visible (stroke-width 6, paint-order stroke). Interior lines 1-1.5 px stone_900 / stone_700.
+     Anchor (48, 116) = front of the mound on the ground.
+     palette: ink #1E1813, earth_800 #3A2D22, earth_600 #56412F, earth_400 #725840,
+              stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F, stone_300 #938B7E, grass_700 #3E4A2C -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128" data-asset="prop_grave_marker" data-anchor="48 116">
+  <defs>
+    <radialGradient id="prop_grave_marker-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.4"/><stop offset="0.7" stop-color="#1E1813" stop-opacity="0.26"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="prop_grave_marker-face">
+      <path d="M26,104 L25,50 C25,36 34,28 44,28 C54,28 62,35 63,48 L64,104 Z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="51" cy="113" rx="40" ry="9" fill="url(#prop_grave_marker-shadow)"/>
+
+  <!-- ===== slab: silhouette with outline ===== -->
+  <path d="M26,104 L25,50 C25,36 34,28 44,28 C50,28 56,30 59,34 C64,34 69,40 70,44 L71,100 L64,106 Z" fill="#6D675F" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <!-- right side thickness (shadow) -->
+  <path d="M63,48 C62,38 58,32 51,29 C59,29 66,34 69,40 C70,42 70,44 70,44 L71,100 L64,106 Z" fill="#4E4A45"/>
+  <!-- front face -->
+  <path d="M26,104 L25,50 C25,36 34,28 44,28 C54,28 62,35 63,48 L64,104 Z" fill="#6D675F"/>
+  <g clip-path="url(#prop_grave_marker-face)">
+    <!-- lit rim upper-left -->
+    <path d="M25,104 L24,50 C24,35 34,27 44,27 C52,27 58,30 61,36 C56,32 50,31 44,31.4 C35,32 29,39 29,50 L30,104 Z" fill="#938B7E"/>
+    <!-- lower face darkens toward the ground (one step) -->
+    <path d="M20,86 C34,90 50,88 70,84 L70,110 L20,110 Z" fill="#4E4A45" opacity="0.45"/>
+    <!-- chip out of the top-right edge -->
+    <path d="M52,27 C55,31 59,31 60,35 C62,38 66,38 66,38 L66,26 Z" fill="#4E4A45"/>
+  </g>
+  <!-- carved ring and cross -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="44.5" cy="54" rx="9" ry="9.5" stroke="#353230" stroke-width="1.5"/>
+    <path d="M44.5,42 L44.5,78 M35,54 L54,54" stroke="#353230" stroke-width="1.6"/>
+    <path d="M46,43 L46,78 M36,55.6 L54.6,55.6" stroke="#938B7E" stroke-width="1" opacity="0.7"/>
+    <path d="M54.4,56 C53.6,60.6 49.8,63.8 45,64" stroke="#938B7E" stroke-width="1" opacity="0.7"/>
+  </g>
+  <!-- crack -->
+  <path d="M60,66 L55,74 L57,80 L51,90" fill="none" stroke="#353230" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lichen -->
+  <g fill="#3E4A2C" opacity="0.8">
+    <path d="M28,92 C30,88 35,89 36,92 C37,95 33,97 30,96 C28,95.4 27.4,93.6 28,92 Z"/>
+    <path d="M55,40 C56.6,38.4 59,39 59,41 C59,43 56.6,43.6 55.4,42.6 C54.8,42 54.8,40.8 55,40 Z"/>
+    <circle cx="39" cy="98" r="1.6"/><circle cx="33" cy="84" r="1.2"/>
+  </g>
+
+  <!-- ===== mound and cairn stones (in front of the slab foot) ===== -->
+  <path d="M14,112 C16,104 26,100 38,101 C48,98 62,99 70,103 C80,104 84,108 83,113 C70,118 26,119 14,112 Z" fill="#56412F" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M18,110 C30,108 48,106 66,108 C74,108 80,110 82,112 C70,117 28,117.6 18,110 Z" fill="#3A2D22" opacity="0.55"/>
+  <path d="M22,106 C28,103 36,102.6 42,103 C36,104 28,105 22,106 Z" fill="#725840"/>
+  <g stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke" fill="#6D675F">
+    <path d="M14,111 C13,106 17,103 22,103.4 C27,103.8 29,107 28,110.6 C27,114 17,114.6 14,111 Z"/>
+    <path d="M66,110 C65,104.6 70,102 75,102.6 C80,103.2 82,106.6 81,110 C80,113.6 69,114 66,110 Z"/>
+    <path d="M38,114 C37,110 41,108 46,108 C51,108 54,110.4 53,113.6 C52,116.6 41,117 38,114 Z"/>
+  </g>
+  <path d="M28,110.6 C27,114 17,114.6 14,111 C19,112.4 24,112.2 28,110.6 Z M81,110 C80,113.6 69,114 66,110 C71,111.6 77,111.6 81,110 Z M53,113.6 C52,116.6 41,117 38,114 C43,115.2 48,115 53,113.6 Z" fill="#4E4A45"/>
+  <path d="M16,107 C17,104.6 19.6,104 22,104.2 C19.8,105 17.8,105.8 16,107 Z M68,106 C69.4,103.6 72.4,103 75,103.4 C72.6,104.2 70.2,105 68,106 Z M40,110.6 C41.4,109.2 43.6,108.8 46,109 C43.8,109.4 41.8,110 40,110.6 Z" fill="#938B7E"/>
+</svg>

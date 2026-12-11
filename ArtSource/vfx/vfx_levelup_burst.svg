@@ -1,0 +1,57 @@
+<!-- vfx_levelup_burst : level-up burst (AirFX). Sixteen sun_gold rays (eight long, eight short, kite-shaped
+     so they read as radiance rather than spikes) filled with one radial gradient: holy_white at the centre,
+     sun_gold through the body, transparent at the tips. A holy_white core glow, a thin sun_gold halo ring
+     and six four-point sparkles between the rays. Player / holy effect: warm and light, no outline.
+     Pivot = centre.
+     palette: sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-asset="vfx_levelup_burst">
+  <defs>
+    <radialGradient id="vfx_levelup_burst-rays" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="124">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="1"/>
+      <stop offset="0.3" stop-color="#F4D57E" stop-opacity="0.95"/>
+      <stop offset="0.7" stop-color="#F4D57E" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vfx_levelup_burst-core" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="46">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#FFF6DE" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- halo ring -->
+  <circle cx="128" cy="128" r="58" fill="none" stroke="#F4D57E" stroke-width="2.5" opacity="0.55"/>
+
+  <!-- rays -->
+  <g fill="url(#vfx_levelup_burst-rays)">
+    <path d="M128,112 L135,88 L128,4 L121,88 Z"/>
+    <path d="M134.1,113.2 L145.6,98.5 L162.4,44.9 L136.4,94.7 Z"/>
+    <path d="M139.3,116.7 L161.2,104.7 L215.7,40.3 L151.3,94.8 Z"/>
+    <path d="M142.8,121.9 L161.3,119.6 L211.1,93.6 L157.5,110.4 Z"/>
+    <path d="M144,128 L168,135 L252,128 L168,121 Z"/>
+    <path d="M142.8,134.1 L157.5,145.6 L211.1,162.4 L161.3,136.4 Z"/>
+    <path d="M139.3,139.3 L151.3,161.2 L215.7,215.7 L161.2,151.3 Z"/>
+    <path d="M134.1,142.8 L136.4,161.3 L162.4,211.1 L145.6,157.5 Z"/>
+    <path d="M128,144 L121,168 L128,252 L135,168 Z"/>
+    <path d="M121.9,142.8 L110.4,157.5 L93.6,211.1 L119.6,161.3 Z"/>
+    <path d="M116.7,139.3 L94.8,151.3 L40.3,215.7 L104.7,161.2 Z"/>
+    <path d="M113.2,134.1 L94.7,136.4 L44.9,162.4 L98.5,145.6 Z"/>
+    <path d="M112,128 L88,121 L4,128 L88,135 Z"/>
+    <path d="M113.2,121.9 L98.5,110.4 L44.9,93.6 L94.7,119.6 Z"/>
+    <path d="M116.7,116.7 L104.7,94.8 L40.3,40.3 L94.8,104.7 Z"/>
+    <path d="M121.9,113.2 L119.6,94.7 L93.6,44.9 L110.4,98.5 Z"/>
+  </g>
+
+  <!-- core glow -->
+  <circle cx="128" cy="128" r="46" fill="url(#vfx_levelup_burst-core)"/>
+
+  <!-- sparkles -->
+  <g fill="#FFF6DE">
+    <path transform="translate(144.4 45.6)" d="M0,-8 C0.7,-2.4 2.4,-0.7 8,0 C2.4,0.7 0.7,2.4 0,8 C-0.7,2.4 -2.4,0.7 -8,0 C-2.4,-0.7 -0.7,-2.4 0,-8 Z"/>
+    <path transform="translate(201.8 132.8)" d="M0,-6 C0.5,-1.8 1.8,-0.5 6,0 C1.8,0.5 0.5,1.8 0,6 C-0.5,1.8 -1.8,0.5 -6,0 C-1.8,-0.5 -0.5,-1.8 0,-6 Z"/>
+    <path transform="translate(191.2 183.4)" d="M0,-8 C0.7,-2.4 2.4,-0.7 8,0 C2.4,0.7 0.7,2.4 0,8 C-0.7,2.4 -2.4,0.7 -8,0 C-2.4,-0.7 -0.7,-2.4 0,-8 Z"/>
+    <path transform="translate(86.9 189.5)" d="M0,-6 C0.5,-1.8 1.8,-0.5 6,0 C1.8,0.5 0.5,1.8 0,6 C-0.5,1.8 -1.8,0.5 -6,0 C-1.8,-0.5 -0.5,-1.8 0,-6 Z"/>
+    <path transform="translate(48.5 155)" d="M0,-8 C0.7,-2.4 2.4,-0.7 8,0 C2.4,0.7 0.7,2.4 0,8 C-0.7,2.4 -2.4,0.7 -8,0 C-2.4,-0.7 -0.7,-2.4 0,-8 Z"/>
+    <path transform="translate(95.3 61.6)" d="M0,-6 C0.5,-1.8 1.8,-0.5 6,0 C1.8,0.5 0.5,1.8 0,6 C-0.5,1.8 -1.8,0.5 -6,0 C-1.8,-0.5 -0.5,-1.8 0,-6 Z"/>
+  </g>
+</svg>

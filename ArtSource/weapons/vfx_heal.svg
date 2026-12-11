@@ -1,0 +1,42 @@
+<!-- vfx_heal : healing sparkle burst (played on the hero when healed). A soft heal_400 radial glow with a holy_white
+     heart of light, a thin heal_400 ring, eight four-point sparkles (holy_white and heal_400) scattered around it
+     and small rising motes. Player effect: no ink outline, translucent; the game scales and fades it out.
+     Pivot = centre.
+     palette: heal_400 #8FD27A, holy_white #FFF6DE, sun_gold #F4D57E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="vfx_heal">
+  <defs>
+    <radialGradient id="vfx_heal-glow" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="58">
+      <stop offset="0" stop-color="#8FD27A" stop-opacity="0.55"/><stop offset="1" stop-color="#8FD27A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vfx_heal-core" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="22">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="0.95"/><stop offset="1" stop-color="#FFF6DE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="58" fill="url(#vfx_heal-glow)"/>
+  <circle cx="64" cy="64" r="40" fill="none" stroke="#8FD27A" stroke-width="3" opacity="0.7"/>
+  <circle cx="64" cy="64" r="40" fill="none" stroke="#FFF6DE" stroke-width="1" opacity="0.6"/>
+  <circle cx="64" cy="64" r="22" fill="url(#vfx_heal-core)"/>
+
+  <!-- big holy_white sparkle in the centre -->
+  <path d="M64,40 C65.6,56 68,60.4 84,64 C68,67.6 65.6,72 64,88 C62.4,72 60,67.6 44,64 C60,60.4 62.4,56 64,40 Z" fill="#FFF6DE" opacity="0.95"/>
+
+  <!-- ring sparkles -->
+  <g fill="#FFF6DE">
+    <path d="M64,10 C64.9,17 66,18.4 72,19.5 C66,20.6 64.9,22 64,29 C63.1,22 62,20.6 56,19.5 C62,18.4 63.1,17 64,10 Z"/>
+    <path d="M108,60 C108.7,65.4 109.6,66.4 114,67.2 C109.6,68 108.7,69 108,74.4 C107.3,69 106.4,68 102,67.2 C106.4,66.4 107.3,65.4 108,60 Z"/>
+    <path d="M30,94 C30.7,99.4 31.6,100.4 36,101.2 C31.6,102 30.7,103 30,108.4 C29.3,103 28.4,102 24,101.2 C28.4,100.4 29.3,99.4 30,94 Z"/>
+    <path d="M26,34 C26.5,38 27.2,38.7 30.4,39.3 C27.2,39.9 26.5,40.6 26,44.6 C25.5,40.6 24.8,39.9 21.6,39.3 C24.8,38.7 25.5,38 26,34 Z"/>
+  </g>
+  <g fill="#8FD27A">
+    <path d="M98,22 C98.7,27.4 99.6,28.4 104,29.2 C99.6,30 98.7,31 98,36.4 C97.3,31 96.4,30 92,29.2 C96.4,28.4 97.3,27.4 98,22 Z"/>
+    <path d="M14,66 C14.6,70.4 15.4,71.2 19,71.9 C15.4,72.6 14.6,73.4 14,77.8 C13.4,73.4 12.6,72.6 9,71.9 C12.6,71.2 13.4,70.4 14,66 Z"/>
+    <path d="M90,98 C90.7,103.4 91.6,104.4 96,105.2 C91.6,106 90.7,107 90,112.4 C89.3,107 88.4,106 84,105.2 C88.4,104.4 89.3,103.4 90,98 Z"/>
+    <path d="M62,104 C62.5,108 63.2,108.7 66.4,109.3 C63.2,109.9 62.5,110.6 62,114.6 C61.5,110.6 60.8,109.9 57.6,109.3 C60.8,108.7 61.5,108 62,104 Z"/>
+  </g>
+  <!-- rising motes -->
+  <g fill="#8FD27A" opacity="0.9">
+    <ellipse cx="44" cy="50" rx="2" ry="3"/><ellipse cx="84" cy="44" rx="2.2" ry="3.2"/><ellipse cx="78" cy="84" rx="1.8" ry="2.8"/>
+    <ellipse cx="48" cy="80" rx="1.6" ry="2.4"/>
+  </g>
+  <g fill="#F4D57E"><circle cx="40" cy="22" r="1.4"/><circle cx="110" cy="44" r="1.2"/></g>
+</svg>

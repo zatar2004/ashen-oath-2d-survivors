@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd0a04169f1fa948b64196207548da8, type: 3}
+  m_Name: music_arena
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.AudioCue
+  id: music_arena
+  clips:
+  - {fileID: 8300000, guid: 20a24a701b3c7df499f5b626b9201596, type: 3}
+  bus: 1
+  volume: 0.62
+  pitchRange: {x: 1, y: 1}
+  maxConcurrent: 1
+  minInterval: 0
+  loop: 1

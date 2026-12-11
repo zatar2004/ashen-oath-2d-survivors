@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cedf8404f0c239f4aa16fe50b8e7f63e, type: 3}
+  m_Name: oathsteel_thrust
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.ThrustWeaponDefinition
+  id: oathsteel_thrust
+  nameKey: ability.oathsteel_thrust.name
+  descriptionKey: ability.oathsteel_thrust.desc
+  icon: {fileID: 21300000, guid: ecbedc0d98ff2534194ab343ed3cfd46, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 1
+  inStagePool: 0
+  activateSound: {fileID: 11400000, guid: 2a036fe3fab40e544ab1c99afc282cd4, type: 2}
+  impactSound: {fileID: 0}
+  damage:
+    values:
+    - 30
+  cooldown:
+    values:
+    - 1.25
+  length:
+    values:
+    - 3.2
+  width:
+    values:
+    - 0.8
+  knockback:
+    values:
+    - 7
+  thrusts:
+    values: 01000000i
+  sequenceInterval: 0.12
+  heightOffset: 0.55
+  effectSprite: {fileID: 21300000, guid: 3814fc82850065c48adf876cae1fad1e, type: 3}
+  effectNativeLength: 2.375

@@ -1,0 +1,11 @@
+<!-- proj_fragment : flask fragment (burst from proj_boss_flask). A small angular violet shard: violet_600
+     body, eclipse_400 lit facet on the upper left, violet_800 shadow facet. Enemy projectile: dark ink
+     outline, violet, no sun-gold. Pivot = centre.
+     Outline: ink 2 px visible (stroke-width 4, paint-order stroke).
+     palette: ink #1E1813, violet_800 #2D1F3A, violet_600 #4D3466, eclipse_400 #A673F0, violet_200 #A68BC0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" data-asset="proj_fragment">
+  <path d="M4.5,14 L12.5,4.5 L19.5,10.5 L14,19.5 Z" fill="#4D3466" stroke="#1E1813" stroke-width="4" stroke-linejoin="round" paint-order="stroke"/>
+  <path d="M4.5,14 L12.5,4.5 L13,11.5 Z" fill="#A673F0"/>
+  <path d="M13,11.5 L19.5,10.5 L14,19.5 Z" fill="#2D1F3A"/>
+  <path d="M6,13.4 L12,6.4" stroke="#A68BC0" stroke-width="1" stroke-linecap="round"/>
+</svg>

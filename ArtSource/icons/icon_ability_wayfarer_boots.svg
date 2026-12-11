@@ -1,0 +1,56 @@
+<!-- icon_ability_wayfarer_boots : ability icon (passive), Wayfarer Boots. A tall, well-worn leather travelling boot in
+     side view (toe to the right) with a folded cuff, a brass-buckled instep strap and a thick sole, kicking up a
+     little road dust behind the heel.
+     Passive motif: soft sun_gold halo disc and faint halo ring behind the object.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, leather_600 #643F28, leather_400 #8E5E3B, earth_800 #3A2D22, earth_600 #56412F,
+              earth_200 #8E7356, parchment_300 #D8C7A1, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E,
+              sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_wayfarer_boots">
+  <defs>
+    <radialGradient id="icon_ability_wayfarer_boots-halo" gradientUnits="userSpaceOnUse" cx="64" cy="64" r="50">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0.32"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="url(#icon_ability_wayfarer_boots-halo)"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#F4D57E" stroke-width="1.4" opacity="0.3"/>
+
+  <!-- road dust -->
+  <g fill="#D8C7A1" opacity="0.55">
+    <circle cx="26" cy="96" r="7"/><circle cx="16" cy="90" r="4.6"/><circle cx="34" cy="102" r="4"/>
+  </g>
+  <path d="M10,78 L28,78 M14,70 L30,70" stroke="#FFF6DE" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- ink silhouette -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44,30 L74,30 C73,44 72,58 73,68 C82,71 94,75 102,80 C108,84 110,89 108,95 L40,95 C41,76 43,52 44,30 Z"/>
+    <path d="M38,94 L109,94 C110.4,97 109.4,102 104,102 L42,102 C38.6,102 37.4,98 38,94 Z"/>
+    <path d="M38,18 C48,15 68,15 80,18 L78,34 C68,31 48,31 40,34 Z"/>
+  </g>
+  <!-- boot -->
+  <path d="M44,30 L74,30 C73,44 72,58 73,68 C82,71 94,75 102,80 C108,84 110,89 108,95 L40,95 C41,76 43,52 44,30 Z" fill="#643F28"/>
+  <path d="M44,30 L52,30 C51,52 50,76 50,95 L40,95 C41,76 43,52 44,30 Z" fill="#8E5E3B"/>
+  <path d="M76,72 C86,75 96,79 102,83 C106,86 107,90 106,94 L96,94 C98,88 92,82 76,76 Z" fill="#3A2D22" opacity="0.55"/>
+  <path d="M74,69 C84,72 94,76 101,80.6" fill="none" stroke="#8E5E3B" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- creases -->
+  <g fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round">
+    <path d="M56,62 C60,64 66,64 70,62"/><path d="M58,68 C62,70 66,70 70,68.6"/><path d="M56,44 C60,45.6 64,45.6 68,44"/>
+  </g>
+  <!-- instep strap and buckle -->
+  <path d="M66,66 L80,70 L76,92 L62,90 Z" fill="#3A2D22"/>
+  <path d="M66,66 L80,70 L79.4,73 L65.6,69 Z" fill="#56412F"/>
+  <path d="M65,76 L75,78 L73.6,86 L63.6,84 Z" fill="none" stroke="#1E1813" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M65,76 L75,78 L73.6,86 L63.6,84 Z" fill="none" stroke="#D6AC5E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M69.6,77 L68.6,85" stroke="#A57A33" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- sole -->
+  <path d="M38,94 L109,94 C110.4,97 109.4,102 104,102 L42,102 C38.6,102 37.4,98 38,94 Z" fill="#3A2D22"/>
+  <path d="M38,94 L109,94 L109.2,96 L38,96 Z" fill="#8E7356"/>
+  <g fill="#8E7356"><circle cx="48" cy="99" r="1"/><circle cx="60" cy="99" r="1"/><circle cx="72" cy="99" r="1"/><circle cx="84" cy="99" r="1"/><circle cx="96" cy="99" r="1"/></g>
+  <!-- folded cuff -->
+  <path d="M38,18 C48,15 68,15 80,18 L78,34 C68,31 48,31 40,34 Z" fill="#8E5E3B"/>
+  <path d="M38,18 C48,15 68,15 80,18 L79.6,21 C68,18.4 48,18.4 38.4,21 Z" fill="#D8C7A1" opacity="0.6"/>
+  <path d="M68,31.6 C72,32 75.6,32.8 78,34 L79.6,20 C76,19.2 72,18.6 70,18.4 Z" fill="#643F28"/>
+  <g fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.8">
+    <circle cx="46" cy="26" r="1.6"/><circle cx="58" cy="25" r="1.6"/>
+  </g>
+</svg>

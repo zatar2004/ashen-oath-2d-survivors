@@ -1,0 +1,25 @@
+{
+  "locale": "en",
+  "name": "English",
+  "rtl": false,
+  "strings": {
+    "ability.serrated_dagger.name": "Serrated Dagger",
+    "ability.serrated_dagger.desc": "Quick stabs at the nearest foe. The jagged edge leaves wounds that keep bleeding.",
+    "ability.iron_war_mace.name": "Iron War Mace",
+    "ability.iron_war_mace.desc": "Heavy sweeping blows that crush everything in a wide arc and hurl it back.",
+    "ability.throwing_knives.name": "Throwing Knives",
+    "ability.throwing_knives.desc": "Hurls a rapid volley of knives at the nearest enemy.",
+    "ability.repeating_crossbow.name": "Repeating Crossbow",
+    "ability.repeating_crossbow.desc": "A floating crossbow circles you, turns on your enemies and empties its magazine at them.",
+    "ability.runic_siege_arbalest.name": "Runic Siege Arbalest",
+    "ability.runic_siege_arbalest.desc": "Launches rune-carved siege bolts that burst on impact, blasting every enemy nearby.",
+    "ability.warding_grimoire.name": "Warding Grimoire",
+    "ability.warding_grimoire.desc": "Spinning grimoires circle you and strike any enemy they touch.",
+    "stat.fire_rate": "Fire rate",
+    "stat.bleed_interval": "Bleed tick",
+    "stat.bleed_duration": "Bleed duration",
+    "stat.orbit_radius": "Orbit radius",
+    "stat.explosion_radius": "Blast radius",
+    "stat.rehit_interval": "Re-hit delay"
+  }
+}

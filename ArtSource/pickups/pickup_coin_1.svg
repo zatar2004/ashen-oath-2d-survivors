@@ -1,0 +1,32 @@
+<!-- pickup_coin_1 : coin, value 1. A small copper-brass coin standing upright, turned slightly so its
+     milled edge shows on the right (shadow side). Copper tone = brass_500 face under leather_400 at 40%.
+     Raised rim lit on the upper-left (brass_300) and shaded on the lower-right (brass_700); a small
+     embossed lozenge-and-pellet mark in the centre; sun_gold glint on the upper-left rim.
+     Outline: ink 2 px visible (stroke-width 4, paint-order stroke).
+     palette: ink #1E1813, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E,
+              leather_400 #8E5E3B, sun_gold #F4D57E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" data-asset="pickup_coin_1">
+  <!-- silhouette (face + edge) + outline -->
+  <path d="M18.5,7.5 L21.5,7.5 A10,12.5 0 0 1 21.5,32.5 L18.5,32.5 A10,12.5 0 0 1 18.5,7.5 Z" fill="#6A4B20" stroke="#1E1813" stroke-width="4" stroke-linejoin="round" paint-order="stroke"/>
+  <!-- milled edge -->
+  <g stroke="#A57A33" stroke-width="0.9" stroke-linecap="round" opacity="0.8">
+    <path d="M27.2,12.5 L28.8,12.5"/><path d="M28.7,16.2 L30.3,16.2"/><path d="M29.2,20 L30.8,20"/>
+    <path d="M28.7,23.8 L30.3,23.8"/><path d="M27.2,27.5 L28.8,27.5"/>
+  </g>
+
+  <!-- face -->
+  <ellipse cx="18.5" cy="20" rx="10" ry="12.5" fill="#A57A33"/>
+  <ellipse cx="18.5" cy="20" rx="10" ry="12.5" fill="#8E5E3B" opacity="0.4"/>
+  <!-- raised rim: lit upper-left, shaded lower-right -->
+  <path d="M9.84,26.25 A10,12.5 0 0 1 26.16,11.97 L24.86,13.19 A8.3,10.6 0 0 0 11.31,25.3 Z" fill="#D6AC5E"/>
+  <path d="M28.16,16.76 A10,12.5 0 0 1 15.08,31.75 L15.66,29.96 A8.3,10.6 0 0 0 26.52,17.26 Z" fill="#6A4B20" opacity="0.7"/>
+  <ellipse cx="18.5" cy="20" rx="8.3" ry="10.6" fill="none" stroke="#6A4B20" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- embossed lozenge with a pellet -->
+  <path d="M18.5,13.6 L23,20 L18.5,26.4 L14,20 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="0.9" stroke-linejoin="round"/>
+  <path d="M18.5,13.6 L14,20 L15.3,20 L18.5,15.5 Z" fill="#D6AC5E"/>
+  <circle cx="18.5" cy="20" r="1.6" fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.7"/>
+
+  <!-- glint -->
+  <path d="M12.6,9.6 C12.9,11.6 13.4,12.1 15.4,12.5 C13.4,12.9 12.9,13.4 12.6,15.4 C12.3,13.4 11.8,12.9 9.8,12.5 C11.8,12.1 12.3,11.6 12.6,9.6 Z" fill="#F4D57E"/>
+</svg>

@@ -1,0 +1,68 @@
+<!-- item_alchemists_bomb : consumable, Alchemist's Bomb. A round black-iron bomb (radial gradient iron_700 ->
+     iron_900 lit from the upper left, steel specular) with a riveted iron band, a brass fuse collar tilted
+     up-right and a curling fuse cord ending in an ember spark (ember_500 / ember_300 / holy_white star with
+     flying sparks). Player-side heat, so ember colours.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills; the fuse gets a
+     slightly lighter ink line so it stays a thin cord.
+     palette: ink #1E1813, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE,
+              steel_100 #D2D9DE, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, earth_800 #3A2D22,
+              earth_200 #8E7356, parchment_500 #BFA77C, ember_500 #E26A2C, ember_300 #F6B85A, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" data-asset="item_alchemists_bomb">
+  <defs>
+    <radialGradient id="item_alchemists_bomb-iron" gradientUnits="userSpaceOnUse" cx="36" cy="50" r="38">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </radialGradient>
+    <clipPath id="item_alchemists_bomb-ball"><circle cx="45" cy="60" r="25"/></clipPath>
+  </defs>
+
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M57.4,36.4 C60,29 54,25 59,19 C62,15.4 66,15.6 68.6,13" fill="none" stroke-width="9"/>
+    <circle cx="45" cy="60" r="25" stroke-width="7"/>
+    <path transform="translate(56 39) rotate(28)" d="M-7.5,5 L-7.5,-3 A7.5,2.8 0 0 1 7.5,-3 L7.5,5 A7.5,2.8 0 0 1 -7.5,5 Z" stroke-width="7"/>
+  </g>
+
+  <!-- ===== iron ball ===== -->
+  <circle cx="45" cy="60" r="25" fill="url(#item_alchemists_bomb-iron)"/>
+  <g clip-path="url(#item_alchemists_bomb-ball)">
+    <!-- reflected rim light on the lower right -->
+    <path d="M70,60 C70,74 59,85 45,85 C56,81.5 64.6,72.6 66.6,60 Z" fill="#66717E" opacity="0.55"/>
+    <!-- riveted band (front half of the equator, seen from above) -->
+    <path d="M18,59 A27,9.5 0 0 0 72,59" fill="none" stroke="#262B33" stroke-width="7"/>
+    <path d="M18,59 A27,9.5 0 0 0 72,59" fill="none" stroke="#3E4652" stroke-width="4.6"/>
+    <path d="M19.4,57.2 A26,8.4 0 0 0 46,65.6" fill="none" stroke="#66717E" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+  <g fill="#98A3AE" stroke="#262B33" stroke-width="0.7">
+    <circle cx="27" cy="64.8" r="1.4"/><circle cx="38" cy="68" r="1.4"/><circle cx="50" cy="68.2" r="1.4"/><circle cx="61.6" cy="65.6" r="1.4"/>
+  </g>
+  <!-- specular -->
+  <ellipse cx="35" cy="47.5" rx="7.5" ry="4.6" transform="rotate(-38 35 47.5)" fill="#98A3AE" opacity="0.75"/>
+  <circle cx="32.6" cy="46" r="1.8" fill="#D2D9DE"/>
+
+  <!-- ===== brass fuse collar ===== -->
+  <g transform="translate(56 39) rotate(28)">
+    <path d="M-7.5,5 L-7.5,-3 A7.5,2.8 0 0 1 7.5,-3 L7.5,5 A7.5,2.8 0 0 1 -7.5,5 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M-7.5,5 L-7.5,-3 L-4,-3 L-4,6.8 C-5.6,6.6 -6.8,6 -7.5,5 Z" fill="#D6AC5E"/>
+    <path d="M4.5,-1 L7.5,-1 L7.5,5 C7,6 6,6.6 4.5,6.9 Z" fill="#6A4B20" opacity="0.7"/>
+    <ellipse cx="0" cy="-3" rx="7.5" ry="2.8" fill="#D6AC5E" stroke="#6A4B20" stroke-width="1"/>
+    <ellipse cx="0" cy="-3" rx="3" ry="1.2" fill="#262B33"/>
+  </g>
+
+  <!-- ===== fuse cord ===== -->
+  <path d="M57.4,36.4 C60,29 54,25 59,19 C62,15.4 66,15.6 68.6,13" fill="none" stroke="#8E7356" stroke-width="3" stroke-linecap="round"/>
+  <path d="M56.6,33 C57.6,29.4 55.6,26.8 56.8,23.2" fill="none" stroke="#BFA77C" stroke-width="1" stroke-linecap="round"/>
+  <g stroke="#3A2D22" stroke-width="0.9" stroke-linecap="round">
+    <path d="M56.6,34.2 L59,33.4"/><path d="M56.6,29.6 L58.6,28.4"/><path d="M57,25.2 L59,23.8"/><path d="M60,19.6 L61.6,21.4"/><path d="M63.6,16.4 L64.6,18.4"/>
+  </g>
+
+  <!-- ===== ember spark ===== -->
+  <g transform="translate(69.5 12)">
+    <path d="M0,-11 L2.2,-3.4 L8.6,-6.6 L4.6,-0.6 L11,1.6 L3.6,3 L5.6,9.4 L0.4,4.6 L-4.6,9.6 L-3.2,3 L-10.4,2 L-4,-1 L-7.6,-7.4 L-1.8,-3.6 Z" fill="#E26A2C"/>
+    <path d="M0,-6.6 L1.4,-2 L5.4,-3.8 L2.8,-0.2 L6.6,1.2 L2.2,1.8 L3.2,5.6 L0.2,2.8 L-2.8,5.8 L-2,1.8 L-6.2,1 L-2.4,-0.6 L-4.4,-4.4 L-1.2,-2.2 Z" fill="#F6B85A"/>
+    <circle cx="0" cy="0" r="2.2" fill="#FFF6DE"/>
+  </g>
+  <g fill="#F6B85A">
+    <circle cx="82" cy="8" r="1.2"/><circle cx="80.5" cy="22" r="1"/><circle cx="58.5" cy="7" r="1"/>
+  </g>
+  <circle cx="85.5" cy="15.5" r="0.8" fill="#E26A2C"/>
+</svg>

@@ -1,0 +1,48 @@
+<!-- vfx_thrust : Oathsteel Thrust attack shape. A horizontal piercing lance of steel and light pointing
+     right; pivot (data-anchor) at the hero end (16, 48). Layers fade in from the hero end and are
+     brightest at the point: soft sun_gold sheath, steel_100 body, holy_white core and hot line,
+     sun_gold / steel_100 speed streaks on the edges, a small star glint near the tip.
+     Player effect: warm and light, no ink outline, partly translucent.
+     palette: steel_100 #D2D9DE, steel_300 #98A3AE, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96"
+     data-asset="vfx_thrust" data-anchor="16 48">
+  <defs>
+    <linearGradient id="vfx_thrust-sheath" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="250" y2="0">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="vfx_thrust-steel" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="240" y2="0">
+      <stop offset="0" stop-color="#D2D9DE" stop-opacity="0"/><stop offset="1" stop-color="#D2D9DE" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="vfx_thrust-core" gradientUnits="userSpaceOnUse" x1="32" y1="0" x2="220" y2="0">
+      <stop offset="0" stop-color="#FFF6DE" stop-opacity="0.1"/><stop offset="1" stop-color="#FFF6DE" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="vfx_thrust-streak" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="240" y2="0">
+      <stop offset="0" stop-color="#F4D57E" stop-opacity="0"/><stop offset="1" stop-color="#F4D57E" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="vfx_thrust-streak2" gradientUnits="userSpaceOnUse" x1="130" y1="0" x2="262" y2="0">
+      <stop offset="0" stop-color="#D2D9DE" stop-opacity="0"/><stop offset="1" stop-color="#D2D9DE" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sun_gold sheath (outer rim of the lance) -->
+  <path d="M16,48 C80,45 150,35 205,33 C245,32 285,40 316,48 C285,56 245,64 205,63 C150,61 80,51 16,48 Z" fill="url(#vfx_thrust-sheath)"/>
+  <!-- steel body -->
+  <path d="M24,48 C90,46 160,39.5 210,38.5 C248,38 286,43 314,48 C286,53 248,58 210,57.5 C160,56.5 90,50 24,48 Z" fill="url(#vfx_thrust-steel)"/>
+  <!-- edge speed streaks -->
+  <path d="M70,40 C130,33 190,28.5 248,27 C196,31 136,35.5 70,40 Z" fill="url(#vfx_thrust-streak)"/>
+  <path d="M70,56 C130,63 190,67.5 248,69 C196,65 136,60.5 70,56 Z" fill="url(#vfx_thrust-streak)"/>
+  <path d="M130,30 C176,23 222,19 268,18.5 C226,22 180,25.5 130,30 Z" fill="url(#vfx_thrust-streak2)"/>
+  <path d="M130,66 C176,73 222,77 268,77.5 C226,74 180,70.5 130,66 Z" fill="url(#vfx_thrust-streak2)"/>
+  <!-- holy_white core and hot line -->
+  <path d="M32,48 C110,47 175,43.5 220,43 C255,42.8 290,45.5 318,48 C290,50.5 255,53.2 220,53 C175,52.5 110,49 32,48 Z" fill="url(#vfx_thrust-core)"/>
+  <path d="M120,48 C190,46.8 250,46 318,48 C250,50 190,49.2 120,48 Z" fill="#FFF6DE"/>
+  <!-- thin steel edge lines between gold rim and steel body -->
+  <path d="M150,40.6 C190,37 226,35.6 262,37.4" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+  <path d="M150,55.4 C190,59 226,60.4 262,58.6" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- star glint near the point -->
+  <g transform="translate(294 48)">
+    <path d="M0,-16 C1.2,-5 3.5,-2.5 13,0 C3.5,2.5 1.2,5 0,16 C-1.2,5 -3.5,2.5 -13,0 C-3.5,-2.5 -1.2,-5 0,-16 Z" fill="#F4D57E" opacity="0.8"/>
+    <path d="M0,-10 C0.8,-3 2.2,-1.6 8,0 C2.2,1.6 0.8,3 0,10 C-0.8,3 -2.2,1.6 -8,0 C-2.2,-1.6 -0.8,-3 0,-10 Z" fill="#FFF6DE"/>
+  </g>
+</svg>

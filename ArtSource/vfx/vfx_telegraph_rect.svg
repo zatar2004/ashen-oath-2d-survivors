@@ -1,0 +1,21 @@
+<!-- vfx_telegraph_rect : danger telegraph, charge lane outline (Telegraph layer). The lane starts at the left
+     edge (pivot / data-anchor 0 64, the charging enemy) and runs to the right; scale X for lane length and
+     Y for lane width. Border: holy_white dashes edged in crimson_800 (same treatment as the circle),
+     inset 8 px top and bottom. Inside: three chevrons pointing right along the centre line, the pattern that
+     says "charge, this way". Transparent elsewhere. Pair with vfx_telegraph_rect_fill.
+     palette: holy_white #FFF6DE, crimson_800 #4E1717 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128"
+     data-asset="vfx_telegraph_rect" data-anchor="0 64">
+  <!-- faint continuous guide just inside the border -->
+  <path d="M5,15 L243,15 L243,113 L5,113" fill="none" stroke="#FFF6DE" stroke-width="2" stroke-linejoin="round" opacity="0.4"/>
+  <!-- dashed border -->
+  <path d="M5,8 L244,8 Q250,8 250,14 L250,114 Q250,120 244,120 L5,120 Z" fill="none" stroke="#4E1717" stroke-width="9.5"
+        stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12" opacity="0.85"/>
+  <path d="M5,8 L244,8 Q250,8 250,14 L250,114 Q250,120 244,120 L5,120 Z" fill="none" stroke="#FFF6DE" stroke-width="5.5"
+        stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 12"/>
+  <!-- chevrons -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58,38 L82,64 L58,90 M118,38 L142,64 L118,90 M178,38 L202,64 L178,90" stroke="#4E1717" stroke-width="14" opacity="0.7"/>
+    <path d="M58,38 L82,64 L58,90 M118,38 L142,64 L118,90 M178,38 L202,64 L178,90" stroke="#FFF6DE" stroke-width="9" opacity="0.9"/>
+  </g>
+</svg>

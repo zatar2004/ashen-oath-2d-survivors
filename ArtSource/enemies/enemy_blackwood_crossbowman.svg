@@ -1,0 +1,330 @@
+<!-- enemy_blackwood_crossbowman : Blackwood Crossbowman, ranged (rig master, 256 canvas, faces screen-right).
+     Lean hooded marksman of the Blackwood: peaked hood and ragged shoulder mantle in stained green-brown
+     cloth, a grey corrupted face lost in the hood shadow with two faint green eye glints, dark leather
+     jerkin with lacing and a diagonal quiver strap, back quiver with bolt fletchings above the near shoulder,
+     belt and pouch, cloth tunic skirt, dark trousers, pale leg wraps, soft leather boots, leather spaulder,
+     bracers and gloves. A large blackwood crossbow (steel prod, stirrup, loaded bolt) is held forward in the
+     near hand at low ready, angled 44 deg down so the shared Shoot clip (arm +70..82 deg) raises it to aim.
+     Light from the upper left; far limbs one ramp step darker.
+     Proportion skeleton (~165 px tall, ~5.3 heads, lean):
+       hood peak 61 (back), crown 62 | eyes 77 (in hood shadow) | chin 94 | mantle 96-118
+       shoulders 102 | chest 112 | belt 137-145 (w 45) | hips / crotch 150-152 | skirt hem 164-171
+       knees 186 | wraps 186-210 | ankles 212 | soles 224
+     Joints: neck 132 96, near shoulder 110 102, far shoulder 146 102, near hip 119 152, far hip 138 151,
+     near hand / crossbow grip 126 146. Ground anchor 128 224.
+     Construction: one ink underlay (stroke 6 = 3 px visible) per part layer, 1.5 px darker inner lines.
+     palette: ink #1E1813, shadow_deep #2B231D, stone_300 #938B7E, earth_800 #3A2D22, earth_600 #56412F,
+              earth_400 #725840, earth_200 #8E7356, grass_700 #3E4A2C, grass_500 #5B6A3A, grass_300 #8A8A4E,
+              parchment_500 #BFA77C, parchment_300 #D8C7A1, iron_700 #3E4652, steel_500 #66717E,
+              steel_300 #98A3AE, brass_500 #A57A33, leather_600 #643F28, leather_400 #8E5E3B,
+              crimson_800 #4E1717, crimson_600 #7E2622, grave_400 #A9AE8F, corruption_500 #7DAA4E,
+              corruption_300 #B6D774 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"
+     data-asset="enemy_blackwood_crossbowman" data-anchor="128 224" data-rig="humanoid">
+  <defs>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-back-1"><path d="M139.6,102 C139,111 140,119 142,126 L153.4,126 C154.4,119 155,111 154.4,102 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-back-2"><path d="M142.6,129 C144.6,125 151.6,124 155,126.6 C158,131 161,135 164,139 L157,143.6 C152.6,139.4 147,134.6 142.6,129 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-back-3"><path d="M157.6,137.6 C160.8,135.8 166,136.2 168.4,138.6 C170.4,141 170,145.4 167.6,147.2 C164.8,149 160,148.6 158,146.6 C156,144.6 155.8,139.8 157.6,137.6 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-back-1"><path d="M129.4,148 C129.4,143.6 133.4,142 138.4,142 C143.8,142 148,144 148,148.6 C148.4,160 147.2,172 145,184 L132,185 C130,173 129,160 129.4,148 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-back-2"><path d="M131.8,183 L145.2,183 C146,191 145.4,200 144.2,209 L134,209 C131.8,200 131,191 131.8,183 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-back-3"><path d="M133,205 L144.4,205 C148,207.4 151.4,209.8 154.8,212 C157.8,213.8 159,217 158,221.6 C157.6,222.4 156.8,222.8 155.8,222.8 L131.4,222.8 C130,221.6 129.6,217 130.2,213 C130.6,209.6 131.6,206.8 133,205 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-front-1"><path d="M110,148 C110,143.6 114,142 119,142 C124.4,142 128.6,144 128.6,148.6 C129,160 127.8,172 125.6,184 L112.6,185 C110.6,173 109.6,160 110,148 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-front-2"><path d="M112.4,183 L125.8,183 C126.6,191 126,200 124.8,209 L114.6,209 C112.4,200 111.6,191 112.4,183 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-front-3"><path d="M113.6,205 L125,205 C128.6,207.4 132,209.8 135.4,212 C138.4,213.8 139.6,217 138.6,221.6 C138.2,222.4 137.4,222.8 136.4,222.8 L112,222.8 C110.6,221.6 110.2,217 110.8,213 C111.2,209.6 112.2,206.8 113.6,205 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-leg-front-4"><path d="M113.6,180.6 C116,178.2 122.4,178 125.4,180.6 C127.2,183.2 126.6,187 124,188.6 C120.8,190 116,189.6 114,187.6 C112.8,185.6 112.8,182.6 113.6,180.6 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-torso-1"><path d="M96.4,90.6 C99,87.4 104.4,86.6 108,88.8 L118.6,133.6 C116.4,136.8 112,137.6 109,136 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-torso-2"><path d="M108.6,136 C120,139 140,139 151.6,135 C153,144 155,153 156,164 L151.6,162 L148.6,168.4 L144,163.4 L140,169 L135.6,163.6 L131,168.6 L127,163 L122.6,168 L118.4,162.6 L114,167 L110.6,161.4 L107,163.6 C106.6,154 107.4,145 108.6,136 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-torso-3"><path d="M111,99.6 C120,96 138,96 148.4,99 C153.4,103 155.4,110 155,118 C154.4,126 152.6,132 151.6,139 C138,143 120,143 108.4,139.4 C106.4,129 105.8,118 107,109 C107.8,104 109,101.4 111,99.6 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-torso-4"><path d="M112.6,101.4 L119,99.4 C129.4,111.6 140.6,123.2 152,133.6 L149.6,138.8 C137.4,128.4 125.4,116.2 112.6,101.4 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-torso-5"><path d="M107.6,135.4 C120,139.4 140,139.4 152.4,134.8 L153.4,141.6 C140,146 120,146 108,142.2 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-torso-6"><path d="M143.4,141.6 L152.4,140.4 L153.4,151 C150.4,153.4 146.4,153.6 144,151.4 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-head-1"><path d="M107.6,101.5 C113,96.1 123,94.9 132,96.5 C140,97.9 148,97.9 154,100.1 C159.4,103.1 161.6,108.5 160.6,113.7 L156.4,116.1 L153.4,112.3 L149.6,117.7 L145,113.3 L140.4,118.5 L135.8,113.5 L130.8,118.1 L126.2,113.3 L121.4,117.5 L117.2,112.9 L112.4,115.5 C108.2,112.1 106.4,106.9 107.6,101.5 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-head-2"><path d="M113,102.5 C108.6,94.5 107.6,84.5 110,75.5 C111.4,69.5 113.4,64.9 116,61.5 C119.4,62.9 123.4,62.5 127.4,62.1 C135.4,61.3 142.6,63.9 147,69.1 C150.6,73.3 152.6,78.1 152.4,82.9 C152.2,87.1 150.8,91.1 148.4,94.5 C146,98.5 142,101.9 137,103.9 C129,106.1 120,105.9 113,102.5 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-head-3"><path d="M133.6,71.1 C139.6,69.7 146.4,70.7 150.6,74.3 C151.8,77.9 151.8,82.5 150.8,86.9 C149.8,90.9 147.8,94.1 144.8,96.5 C140.8,98.1 137,97.9 134.4,95.7 C132.4,87.5 132.2,78.5 133.6,71.1 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-weapon-1"><path d="M53.76,-28.16 C60.16,-17.92 63.23,-7.68 63.23,0 C63.23,7.68 60.16,17.92 53.76,28.16 L57.6,29.18 C64.77,18.69 68.1,7.68 68.1,0 C68.1,-7.68 64.77,-18.69 57.6,-29.18 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-weapon-2"><path d="M-38.4,-3.33 C-25.6,-4.35 -7.68,-4.35 10.24,-4.1 L66.56,-3.58 L66.56,3.58 L10.24,4.1 C0,4.35 -7.68,5.12 -12.8,6.4 C-20.48,8.45 -28.16,11.01 -35.84,12.29 C-38.91,12.54 -40.45,10.24 -40.19,6.4 C-40.19,2.56 -39.68,-0.51 -38.4,-3.33 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-weapon-3"><path d="M23.81,-4.61 L28.67,-4.61 L28.67,4.61 L23.81,4.61 Z M48.13,-4.35 L52.48,-4.35 L52.48,4.35 L48.13,4.35 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-weapon-4"><path d="M17.92,-7.68 L62.72,-7.42 L62.72,-4.86 L17.92,-5.12 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-weapon-5"><path d="M62.21,-9.73 L72.45,-6.27 L62.21,-2.82 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-front-1"><path d="M102,106 C101,114 101.6,122 103.4,129 L115,129 C116,122 116.6,114 116,106 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-front-2"><path d="M103.6,131 C105,127 111,125.4 115.4,127 C118,132 121,136.4 124,140.4 L116.6,145.6 C112,141 107,136 103.6,131 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-front-3"><path d="M120,140.8 C123.2,139 128.6,139.4 131,141.8 C133,144.2 132.6,148.6 130.2,150.4 C127.4,152.2 122.4,151.8 120.4,149.8 C118.4,147.8 118.2,143 120,140.8 Z"/></clipPath>
+    <clipPath id="enemy_blackwood_crossbowman-k-arm-front-4"><path d="M99,104 C98,97 103,92 110.4,91.6 C117.6,91.2 122.4,95.4 122.4,101 C122.4,104.6 121,107.4 118.6,109.2 C112,107.6 105.4,106.2 99,104 Z"/></clipPath>
+  </defs>
+  <!-- ground shadow placement reference (not exported as a part) -->
+  <g id="shadow"><ellipse cx="129" cy="224" rx="22" ry="6.5" fill="#1E1813" opacity="0.35"/></g>
+  <!-- FAR ARM: cloth sleeve, bracer, glove reaching forward (one step darker) -->
+  <g id="part-arm-back" data-pivot="146 102" data-parent="torso" data-z="5">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M139.6,102 C139,111 140,119 142,126 L153.4,126 C154.4,119 155,111 154.4,102 Z"/>
+    <path d="M142.6,129 C144.6,125 151.6,124 155,126.6 C158,131 161,135 164,139 L157,143.6 C152.6,139.4 147,134.6 142.6,129 Z"/>
+    <path d="M157.6,137.6 C160.8,135.8 166,136.2 168.4,138.6 C170.4,141 170,145.4 167.6,147.2 C164.8,149 160,148.6 158,146.6 C156,144.6 155.8,139.8 157.6,137.6 Z"/>
+   </g>
+   <path d="M139.6,102 C139,111 140,119 142,126 L153.4,126 C154.4,119 155,111 154.4,102 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-back-1)">
+    <path d="M141.2,108 C141,114 141.6,120 143,125 L144.8,125 C143.6,120 143.2,114 143.4,108 Z" fill="#56412F"/>
+   </g>
+   <path d="M142.6,129 C144.6,125 151.6,124 155,126.6 C158,131 161,135 164,139 L157,143.6 C152.6,139.4 147,134.6 142.6,129 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-back-2)">
+    <path d="M145,130.4 C149,134.6 153,138.4 157.4,141.6" fill="none" stroke="#643F28" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M157.6,137.6 C160.8,135.8 166,136.2 168.4,138.6 C170.4,141 170,145.4 167.6,147.2 C164.8,149 160,148.6 158,146.6 C156,144.6 155.8,139.8 157.6,137.6 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-back-3)">
+    <path d="M158.6,139.6 C160,138 162.2,137.4 164.2,137.6" fill="none" stroke="#643F28" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- FAR LEG: trousers, leg wraps, soft boot (one step darker) -->
+  <g id="part-leg-back" data-pivot="138 151" data-parent="root" data-z="10">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M129.4,148 C129.4,143.6 133.4,142 138.4,142 C143.8,142 148,144 148,148.6 C148.4,160 147.2,172 145,184 L132,185 C130,173 129,160 129.4,148 Z"/>
+    <path d="M131.8,183 L145.2,183 C146,191 145.4,200 144.2,209 L134,209 C131.8,200 131,191 131.8,183 Z"/>
+    <path d="M133,205 L144.4,205 C148,207.4 151.4,209.8 154.8,212 C157.8,213.8 159,217 158,221.6 C157.6,222.4 156.8,222.8 155.8,222.8 L131.4,222.8 C130,221.6 129.6,217 130.2,213 C130.6,209.6 131.6,206.8 133,205 Z"/>
+    <path d="M133.6,180.6 C136,178.4 142,178.2 144.8,180.6 C146.4,183 146,186.6 143.6,188 C140.6,189.4 136,189 134,187.2 C132.8,185.4 132.8,182.4 133.6,180.6 Z"/>
+   </g>
+   <path d="M129.4,148 C129.4,143.6 133.4,142 138.4,142 C143.8,142 148,144 148,148.6 C148.4,160 147.2,172 145,184 L132,185 C130,173 129,160 129.4,148 Z" fill="#2B231D"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-back-1)">
+    <path d="M131.4,150 C131.6,162 132.6,173 134.4,182 L136.2,182 C134.6,173 133.8,162 133.6,150 Z" fill="#3A2D22"/>
+   </g>
+   <path d="M131.8,183 L145.2,183 C146,191 145.4,200 144.2,209 L134,209 C131.8,200 131,191 131.8,183 Z" fill="#BFA77C"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-back-2)">
+    <path d="M140.6,182 C141.6,191 141.2,200 140,210 L148,210 L148,182 Z" fill="#8E7356"/>
+    <path d="M131.6,187.6 L145.4,184.6 M131.8,193 L145.6,189.8 M132.4,198.4 L145.2,195.2 M133,203.8 L144.6,200.6 M133.8,209 L144.2,206" fill="none" stroke="#8E7356" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M133,205 L144.4,205 C148,207.4 151.4,209.8 154.8,212 C157.8,213.8 159,217 158,221.6 C157.6,222.4 156.8,222.8 155.8,222.8 L131.4,222.8 C130,221.6 129.6,217 130.2,213 C130.6,209.6 131.6,206.8 133,205 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-back-3)">
+    <path d="M126,220.4 L162,220.4 L162,226 L126,226 Z" fill="#2B231D"/>
+    <path d="M144.8,206.4 C147,209 147.8,212.2 147.4,215.8" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M133.6,180.6 C136,178.4 142,178.2 144.8,180.6 C146.4,183 146,186.6 143.6,188 C140.6,189.4 136,189 134,187.2 C132.8,185.4 132.8,182.4 133.6,180.6 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+  </g>
+  <!-- NEAR LEG: trousers, leather knee pad, pale leg wraps, soft boot -->
+  <g id="part-leg-front" data-pivot="119 152" data-parent="root" data-z="20">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M110,148 C110,143.6 114,142 119,142 C124.4,142 128.6,144 128.6,148.6 C129,160 127.8,172 125.6,184 L112.6,185 C110.6,173 109.6,160 110,148 Z"/>
+    <path d="M112.4,183 L125.8,183 C126.6,191 126,200 124.8,209 L114.6,209 C112.4,200 111.6,191 112.4,183 Z"/>
+    <path d="M113.6,205 L125,205 C128.6,207.4 132,209.8 135.4,212 C138.4,213.8 139.6,217 138.6,221.6 C138.2,222.4 137.4,222.8 136.4,222.8 L112,222.8 C110.6,221.6 110.2,217 110.8,213 C111.2,209.6 112.2,206.8 113.6,205 Z"/>
+    <path d="M113.6,180.6 C116,178.2 122.4,178 125.4,180.6 C127.2,183.2 126.6,187 124,188.6 C120.8,190 116,189.6 114,187.6 C112.8,185.6 112.8,182.6 113.6,180.6 Z"/>
+   </g>
+   <path d="M110,148 C110,143.6 114,142 119,142 C124.4,142 128.6,144 128.6,148.6 C129,160 127.8,172 125.6,184 L112.6,185 C110.6,173 109.6,160 110,148 Z" fill="#3A2D22"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-front-1)">
+    <path d="M122.4,142 C123.4,156 123,170 121.4,186 L132,186 L132,142 Z" fill="#2B231D"/>
+    <path d="M112,150 C112.2,162 113.2,173 115,182 L117,182 C115.4,173 114.6,162 114.4,150 Z" fill="#56412F"/>
+   </g>
+   <path d="M112.4,183 L125.8,183 C126.6,191 126,200 124.8,209 L114.6,209 C112.4,200 111.6,191 112.4,183 Z" fill="#D8C7A1"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-front-2)">
+    <path d="M121.2,182 C122.2,191 121.8,200 120.6,210 L129,210 L129,182 Z" fill="#BFA77C"/>
+    <path d="M112.2,187.6 L126,184.6 M112.4,193 L126.2,189.8 M113,198.4 L125.8,195.2 M113.6,203.8 L125.2,200.6 M114.4,209 L124.8,206" fill="none" stroke="#BFA77C" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M118,188.6 C117.4,190.6 117.6,192.4 118.2,194.2" fill="none" stroke="#8E7356" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M113.6,205 L125,205 C128.6,207.4 132,209.8 135.4,212 C138.4,213.8 139.6,217 138.6,221.6 C138.2,222.4 137.4,222.8 136.4,222.8 L112,222.8 C110.6,221.6 110.2,217 110.8,213 C111.2,209.6 112.2,206.8 113.6,205 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-front-3)">
+    <path d="M106,220.4 L142,220.4 L142,226 L106,226 Z" fill="#3A2D22"/>
+    <path d="M132,211 C136,213 138.6,215.4 138.4,219 L142,219 L142,209 Z" fill="#3A2D22"/>
+    <path d="M125.4,206.4 C127.6,209 128.4,212.2 128,215.8" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M126.4,208.4 C129.4,209.6 132.2,211.2 134.6,213.2" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112,211 C111.6,213.4 111.6,215.8 112,218" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M113.6,180.6 C116,178.2 122.4,178 125.4,180.6 C127.2,183.2 126.6,187 124,188.6 C120.8,190 116,189.6 114,187.6 C112.8,185.6 112.8,182.6 113.6,180.6 Z" fill="#643F28" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-leg-front-4)">
+    <path d="M115,182 C116.6,180.4 119.4,179.8 121.8,180.2" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- TORSO: back quiver with bolts, cloth tunic skirt, leather jerkin, quiver strap, belt and pouch -->
+  <g id="part-torso" data-pivot="128 152" data-parent="root" data-z="30">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M96.4,90.6 C99,87.4 104.4,86.6 108,88.8 L118.6,133.6 C116.4,136.8 112,137.6 109,136 Z"/>
+    <path d="M92.6,81.6 L95.6,78.4 L97.4,83.4 L95.4,86.4 Z" stroke-width="4"/>
+    <path d="M98.6,80 L101.2,76.6 L103.4,81.6 L101.6,84.8 Z" stroke-width="4"/>
+    <path d="M104.8,81.4 L107.4,78.2 L109.8,82.8 L108,86 Z" stroke-width="4"/>
+    <path d="M108.6,136 C120,139 140,139 151.6,135 C153,144 155,153 156,164 L151.6,162 L148.6,168.4 L144,163.4 L140,169 L135.6,163.6 L131,168.6 L127,163 L122.6,168 L118.4,162.6 L114,167 L110.6,161.4 L107,163.6 C106.6,154 107.4,145 108.6,136 Z"/>
+    <path d="M111,99.6 C120,96 138,96 148.4,99 C153.4,103 155.4,110 155,118 C154.4,126 152.6,132 151.6,139 C138,143 120,143 108.4,139.4 C106.4,129 105.8,118 107,109 C107.8,104 109,101.4 111,99.6 Z"/>
+    <path d="M112.6,101.4 L119,99.4 C129.4,111.6 140.6,123.2 152,133.6 L149.6,138.8 C137.4,128.4 125.4,116.2 112.6,101.4 Z"/>
+    <path d="M107.6,135.4 C120,139.4 140,139.4 152.4,134.8 L153.4,141.6 C140,146 120,146 108,142.2 Z"/>
+    <path d="M143.4,141.6 L152.4,140.4 L153.4,151 C150.4,153.4 146.4,153.6 144,151.4 Z"/>
+   </g>
+   <!-- back quiver -->
+   <path d="M96.4,90.6 C99,87.4 104.4,86.6 108,88.8 L118.6,133.6 C116.4,136.8 112,137.6 109,136 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-torso-1)">
+    <path d="M103,86 C107,100 111,116 114.6,138 L122,138 L122,86 Z" fill="#3A2D22"/>
+    <path d="M98.6,95 C101.4,94 104.6,93.6 107.4,94.4 M101.6,108 C104.4,107 107.4,106.6 110.4,107.4" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M97.6,92.6 C99.8,91 102.4,90.4 104.8,90.6" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M99.6,89.6 L95.6,78.4" fill="none" stroke="#1E1813" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M99.6,89.6 L95.6,78.4" fill="none" stroke="#725840" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M103.2,89.2 L101.2,76.6" fill="none" stroke="#1E1813" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M103.2,89.2 L101.2,76.6" fill="none" stroke="#725840" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M106.6,89.6 L107.4,78.2" fill="none" stroke="#1E1813" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M106.6,89.6 L107.4,78.2" fill="none" stroke="#725840" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M92.6,81.6 L95.6,78.4 L97.4,83.4 L95.4,86.4 Z" fill="#D8C7A1" stroke="#BFA77C" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M98.6,80 L101.2,76.6 L103.4,81.6 L101.6,84.8 Z" fill="#7E2622" stroke="#4E1717" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M104.8,81.4 L107.4,78.2 L109.8,82.8 L108,86 Z" fill="#D8C7A1" stroke="#BFA77C" stroke-width="1" stroke-linejoin="round" paint-order="stroke"/>
+   <!-- stained cloth tunic skirt -->
+   <path d="M108.6,136 C120,139 140,139 151.6,135 C153,144 155,153 156,164 L151.6,162 L148.6,168.4 L144,163.4 L140,169 L135.6,163.6 L131,168.6 L127,163 L122.6,168 L118.4,162.6 L114,167 L110.6,161.4 L107,163.6 C106.6,154 107.4,145 108.6,136 Z" fill="#3E4A2C"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-torso-2)">
+    <path d="M145,135 C148,145 149.6,155 150.4,170 L160,170 L160,135 Z" fill="#3A2D22"/>
+    <path d="M109.4,142 C109,149 109.2,155 109.8,161 L112,161 C111.4,155 111.4,149 111.8,142 Z" fill="#5B6A3A"/>
+    <path d="M116,150 C119,149 122,150.4 122,153 C119.6,155 116.6,154 116,150 Z M131,156 C133.6,155 136,156.4 135.6,158.8 C133.4,160.4 131.2,159.4 131,156 Z" fill="#56412F" opacity="0.8"/>
+    <path d="M124,146 C123.6,152 123.8,158 124.6,164" fill="none" stroke="#3A2D22" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M136.6,146 C137,152 137.4,158 137.4,164" fill="none" stroke="#3A2D22" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- leather jerkin (lacing toward the facing side) -->
+   <path d="M111,99.6 C120,96 138,96 148.4,99 C153.4,103 155.4,110 155,118 C154.4,126 152.6,132 151.6,139 C138,143 120,143 108.4,139.4 C106.4,129 105.8,118 107,109 C107.8,104 109,101.4 111,99.6 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-torso-3)">
+    <path d="M146,98 C152,108 152,122 148.6,134 L148,142 L160,142 L160,98 Z" fill="#3A2D22"/>
+    <path d="M109.6,108 C109,117 109.4,126 111,134 L113.4,134 C112,126 111.8,117 112.4,108 Z" fill="#8E5E3B"/>
+    <path d="M118,112 C120.6,111 123.4,112.4 123.2,115 C121,116.8 118.2,115.8 118,112 Z" fill="#3A2D22" opacity="0.7"/>
+    <path d="M141.6,101 C142.6,112 142.2,124 140.4,138" fill="none" stroke="#3A2D22" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M138.8,106 L144.4,108 M138.6,112 L144.4,114 M138.4,118 L144,120 M138,124 L143.6,126 M137.6,130 L143,132" fill="none" stroke="#BFA77C" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M109.4,124 C113,125 116,125.4 119,125.4" fill="none" stroke="#3A2D22" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- quiver strap -->
+   <path d="M112.6,101.4 L119,99.4 C129.4,111.6 140.6,123.2 152,133.6 L149.6,138.8 C137.4,128.4 125.4,116.2 112.6,101.4 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-torso-4)">
+    <path d="M116.2,101.6 C126,113 136.4,124 147.6,134" fill="none" stroke="#643F28" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- belt -->
+   <path d="M107.6,135.4 C120,139.4 140,139.4 152.4,134.8 L153.4,141.6 C140,146 120,146 108,142.2 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-torso-5)">
+    <path d="M108.6,137.2 C121,140.8 139,140.8 152.2,136.6" fill="none" stroke="#643F28" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <path d="M126.4,137.8 L132.6,138 C133.4,138 133.8,138.6 133.8,139.4 L133.6,144 C133.6,144.8 133,145.2 132.2,145.2 L126.2,145 C125.4,145 125,144.4 125,143.6 L125.2,139 C125.2,138.2 125.6,137.8 126.4,137.8 Z M127.2,139.8 L127.1,143.2 L131.8,143.4 L131.9,140 Z" fill="#A57A33" stroke="#2B231D" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+   <!-- pouch -->
+   <path d="M143.4,141.6 L152.4,140.4 L153.4,151 C150.4,153.4 146.4,153.6 144,151.4 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-torso-6)">
+    <path d="M150,140 L156,140 L156,154 L150.4,154 Z" fill="#643F28"/>
+    <path d="M143.6,145 C146.6,144.6 149.6,144.2 152.8,143.6" fill="none" stroke="#643F28" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <!-- HEAD: peaked hood with deep shadow, grey face, green eye glints; ragged shoulder mantle -->
+  <g id="part-head" data-pivot="132 96" data-parent="torso" data-z="40">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M107.6,101.5 C113,96.1 123,94.9 132,96.5 C140,97.9 148,97.9 154,100.1 C159.4,103.1 161.6,108.5 160.6,113.7 L156.4,116.1 L153.4,112.3 L149.6,117.7 L145,113.3 L140.4,118.5 L135.8,113.5 L130.8,118.1 L126.2,113.3 L121.4,117.5 L117.2,112.9 L112.4,115.5 C108.2,112.1 106.4,106.9 107.6,101.5 Z"/>
+    <path d="M113,102.5 C108.6,94.5 107.6,84.5 110,75.5 C111.4,69.5 113.4,64.9 116,61.5 C119.4,62.9 123.4,62.5 127.4,62.1 C135.4,61.3 142.6,63.9 147,69.1 C150.6,73.3 152.6,78.1 152.4,82.9 C152.2,87.1 150.8,91.1 148.4,94.5 C146,98.5 142,101.9 137,103.9 C129,106.1 120,105.9 113,102.5 Z"/>
+   </g>
+   <!-- shoulder mantle (ragged hem) -->
+   <path d="M107.6,101.5 C113,96.1 123,94.9 132,96.5 C140,97.9 148,97.9 154,100.1 C159.4,103.1 161.6,108.5 160.6,113.7 L156.4,116.1 L153.4,112.3 L149.6,117.7 L145,113.3 L140.4,118.5 L135.8,113.5 L130.8,118.1 L126.2,113.3 L121.4,117.5 L117.2,112.9 L112.4,115.5 C108.2,112.1 106.4,106.9 107.6,101.5 Z" fill="#5B6A3A"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-head-1)">
+    <path d="M146,96.5 C154,101.5 156.4,108.5 155,118.5 L166,118.5 L166,96.5 Z" fill="#3E4A2C"/>
+    <path d="M104,109.1 C120,110.5 140,110.5 162,107.1 L162,120.5 L104,120.5 Z" fill="#3E4A2C"/>
+    <path d="M110,101.9 C116,98.5 124,97.5 131,98.1 C124,99.9 117,102.1 111.6,105.5 Z" fill="#8A8A4E"/>
+    <path d="M124,105.5 C124.4,108.5 125,111.1 126,113.5 M138,105.9 C139,108.9 139.8,111.5 140.6,114.5" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- peaked hood -->
+   <path d="M113,102.5 C108.6,94.5 107.6,84.5 110,75.5 C111.4,69.5 113.4,64.9 116,61.5 C119.4,62.9 123.4,62.5 127.4,62.1 C135.4,61.3 142.6,63.9 147,69.1 C150.6,73.3 152.6,78.1 152.4,82.9 C152.2,87.1 150.8,91.1 148.4,94.5 C146,98.5 142,101.9 137,103.9 C129,106.1 120,105.9 113,102.5 Z" fill="#5B6A3A" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-head-2)">
+    <path d="M108,86.5 C112,96.5 122,102.5 136,103.5 L136,108.5 L106,108.5 Z" fill="#3E4A2C"/>
+    <path d="M112.4,78.5 C113,70.5 117,65.1 123,63.5 C119,67.5 116.4,72.5 115.4,79.5 Z" fill="#8A8A4E"/>
+    <path d="M126,62.5 C120,68.5 117.6,76.5 118.6,86.5 C119.6,92.5 122.4,97.5 126.6,100.9 C121,99.5 116.4,95.5 114,89.5 Z" fill="#3E4A2C" opacity="0.7"/>
+    <path d="M127,64.1 C122.6,70.5 121,79.5 122.6,88.5 C123.6,93.5 126,98.1 129.6,101.1" fill="none" stroke="#3E4A2C" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M134.4,69.3 C140.4,68.1 146.6,70.1 150.2,74.1" fill="none" stroke="#8A8A4E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- hood opening (shadow) with face -->
+   <path d="M133.6,71.1 C139.6,69.7 146.4,70.7 150.6,74.3 C151.8,77.9 151.8,82.5 150.8,86.9 C149.8,90.9 147.8,94.1 144.8,96.5 C140.8,98.1 137,97.9 134.4,95.7 C132.4,87.5 132.2,78.5 133.6,71.1 Z" fill="#2B231D"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-head-3)">
+    <path d="M141.6,82.5 C144,81.7 146.4,81.9 147.6,82.7 C148.4,83.3 149.4,83.7 151.8,85.1 C152.4,85.9 152,86.7 150.8,87.1 C151,88.9 150.4,90.7 149,91.9 C148.6,93.5 147,95.1 144.8,96.1 C142,97.1 139.4,96.9 137.6,95.5 C138.4,91.1 139.6,86.5 141.6,82.5 Z" fill="#A9AE8F"/>
+    <path d="M138,95.1 C141,96.1 145,95.3 147.6,93.1 L152,92.5 L152,99.5 L136,99.5 Z" fill="#938B7E"/>
+    <path d="M139.6,84.5 C141,87.1 141.4,90.1 140.6,93.3 L137,95.5 L137,84.5 Z" fill="#938B7E"/>
+    <path d="M144.2,91.3 C145.8,90.9 147.6,91.1 149,91.7 C147.8,92.7 145.8,92.7 144.2,91.3 Z" fill="#2B231D"/>
+    <path d="M146.8,83.1 C148.4,83.7 150,84.5 151.2,85.3 C149.8,85.5 148.2,84.9 146.8,83.1 Z" fill="#D8C7A1"/>
+    <path d="M143.7,79.1 C143.7,80.1 142.7,81 141.4,81 C140.1,81 139.1,80.1 139.1,79.1 C139.1,78.1 140.1,77.2 141.4,77.2 C142.7,77.2 143.7,78.1 143.7,79.1 Z" fill="#7DAA4E" opacity="0.55"/>
+    <path d="M142.7,79.1 C142.7,79.7 142.1,80.2 141.4,80.2 C140.7,80.2 140.1,79.7 140.1,79.1 C140.1,78.5 140.7,78 141.4,78 C142.1,78 142.7,78.5 142.7,79.1 Z" fill="#B6D774"/>
+    <path d="M149.8,78.9 C149.8,79.8 149,80.5 148,80.5 C147,80.5 146.2,79.8 146.2,78.9 C146.2,78 147,77.3 148,77.3 C149,77.3 149.8,78 149.8,78.9 Z" fill="#7DAA4E" opacity="0.55"/>
+    <path d="M149,78.9 C149,79.4 148.6,79.8 148,79.8 C147.4,79.8 147,79.4 147,78.9 C147,78.4 147.4,78 148,78 C148.6,78 149,78.4 149,78.9 Z" fill="#B6D774"/>
+   </g>
+   <path d="M134.2,71.7 C140,70.3 146.4,71.3 150.4,74.7" fill="none" stroke="#3E4A2C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- CROSSBOW: drawn along +x from the grip, rotated 44 deg forward-down (low ready) -->
+  <g id="part-weapon" data-pivot="126 146" data-parent="arm-front" data-z="45" data-grip="126 146">
+   <g transform="translate(126 146) rotate(44)">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+     <path d="M53.76,-28.16 C60.16,-17.92 63.23,-7.68 63.23,0 C63.23,7.68 60.16,17.92 53.76,28.16 L57.6,29.18 C64.77,18.69 68.1,7.68 68.1,0 C68.1,-7.68 64.77,-18.69 57.6,-29.18 Z" stroke-width="5"/>
+     <path d="M52.48,-31.49 L58.37,-30.21 L57.6,-26.11 L53.5,-26.88 Z M52.48,31.49 L58.37,30.21 L57.6,26.11 L53.5,26.88 Z" stroke-width="4"/>
+    </g>
+    <!-- steel prod -->
+    <path d="M53.76,-28.16 C60.16,-17.92 63.23,-7.68 63.23,0 C63.23,7.68 60.16,17.92 53.76,28.16 L57.6,29.18 C64.77,18.69 68.1,7.68 68.1,0 C68.1,-7.68 64.77,-18.69 57.6,-29.18 Z" fill="#66717E"/>
+    <g clip-path="url(#enemy_blackwood_crossbowman-k-weapon-1)">
+     <path d="M61.44,0 L71.68,0 L71.68,30.72 L51.2,30.72 Z" fill="#3E4652"/>
+     <path d="M55.81,-26.88 C60.93,-17.92 63.74,-8.96 64.51,-1.28" fill="none" stroke="#98A3AE" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M52.48,-31.49 L58.37,-30.21 L57.6,-26.11 L53.5,-26.88 Z M52.48,31.49 L58.37,30.21 L57.6,26.11 L53.5,26.88 Z" fill="#3E4652"/>
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+     <path d="M-38.4,-3.33 C-25.6,-4.35 -7.68,-4.35 10.24,-4.1 L66.56,-3.58 L66.56,3.58 L10.24,4.1 C0,4.35 -7.68,5.12 -12.8,6.4 C-20.48,8.45 -28.16,11.01 -35.84,12.29 C-38.91,12.54 -40.45,10.24 -40.19,6.4 C-40.19,2.56 -39.68,-0.51 -38.4,-3.33 Z" stroke-width="5"/>
+     <path d="M23.81,-4.61 L28.67,-4.61 L28.67,4.61 L23.81,4.61 Z M48.13,-4.35 L52.48,-4.35 L52.48,4.35 L48.13,4.35 Z" stroke-width="4"/>
+     <path d="M66.56,-5.89 C71.68,-7.17 76.8,-5.12 77.57,0 C76.8,5.12 71.68,7.17 66.56,5.89 L67.07,3.33 C70.4,4.1 73.73,2.82 73.98,0 C73.73,-2.82 70.4,-4.1 67.07,-3.33 Z" stroke-width="4"/>
+     <path d="M-1.28,3.84 C-6.4,9.47 -13.57,13.57 -21.76,15.87 L-22.53,12.8 C-15.36,10.75 -9.73,7.42 -5.63,3.84 Z" stroke-width="4"/>
+     <path d="M16.13,-0.51 L21.25,-0.51 L21.25,-5.89 L16.13,-5.89 Z" stroke-width="3.5"/>
+     <path d="M17.92,-7.68 L62.72,-7.42 L62.72,-4.86 L17.92,-5.12 Z" stroke-width="4"/>
+     <path d="M62.21,-9.73 L72.45,-6.27 L62.21,-2.82 Z" stroke-width="4"/>
+     <path d="M15.36,-6.91 L25.09,-6.66 L20.22,-12.29 Z" stroke-width="3.5"/>
+    </g>
+    <path d="M55.04,-27.65 L17.92,-0.77 M55.04,27.65 L17.92,0.77" fill="none" stroke="#1E1813" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M55.04,-27.65 L17.92,-0.77 M55.04,27.65 L17.92,0.77" fill="none" stroke="#D8C7A1" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- blackwood stock -->
+    <path d="M-38.4,-3.33 C-25.6,-4.35 -7.68,-4.35 10.24,-4.1 L66.56,-3.58 L66.56,3.58 L10.24,4.1 C0,4.35 -7.68,5.12 -12.8,6.4 C-20.48,8.45 -28.16,11.01 -35.84,12.29 C-38.91,12.54 -40.45,10.24 -40.19,6.4 C-40.19,2.56 -39.68,-0.51 -38.4,-3.33 Z" fill="#56412F"/>
+    <g clip-path="url(#enemy_blackwood_crossbowman-k-weapon-2)">
+     <path d="M-43.52,1.54 L71.68,1.02 L71.68,15.36 L-43.52,15.36 Z" fill="#3A2D22"/>
+     <path d="M-35.84,-2.56 C-20.48,-3.58 -2.56,-3.58 12.8,-3.33 L64,-2.82 L64,-1.28 L-35.84,-0.77 Z" fill="#725840"/>
+     <path d="M-30.72,6.14 C-25.6,5.12 -19.2,4.1 -12.8,3.58" fill="none" stroke="#725840" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M23.81,-4.61 L28.67,-4.61 L28.67,4.61 L23.81,4.61 Z M48.13,-4.35 L52.48,-4.35 L52.48,4.35 L48.13,4.35 Z" fill="#3E4652"/>
+    <g clip-path="url(#enemy_blackwood_crossbowman-k-weapon-3)">
+     <path d="M24.83,-3.84 L24.83,0 M49.15,-3.58 L49.15,0" fill="none" stroke="#98A3AE" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- stirrup -->
+    <path d="M66.56,-5.89 C71.68,-7.17 76.8,-5.12 77.57,0 C76.8,5.12 71.68,7.17 66.56,5.89 L67.07,3.33 C70.4,4.1 73.73,2.82 73.98,0 C73.73,-2.82 70.4,-4.1 67.07,-3.33 Z" fill="#3E4652"/>
+    <!-- trigger lever -->
+    <path d="M-1.28,3.84 C-6.4,9.47 -13.57,13.57 -21.76,15.87 L-22.53,12.8 C-15.36,10.75 -9.73,7.42 -5.63,3.84 Z" fill="#3E4652"/>
+    <path d="M16.13,-0.51 L21.25,-0.51 L21.25,-5.89 L16.13,-5.89 Z" fill="#3E4652"/>
+    <!-- loaded bolt -->
+    <path d="M17.92,-7.68 L62.72,-7.42 L62.72,-4.86 L17.92,-5.12 Z" fill="#8E7356"/>
+    <g clip-path="url(#enemy_blackwood_crossbowman-k-weapon-4)">
+     <path d="M19.2,-6.91 L61.44,-6.66" fill="none" stroke="#D8C7A1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M62.21,-9.73 L72.45,-6.27 L62.21,-2.82 Z" fill="#98A3AE"/>
+    <g clip-path="url(#enemy_blackwood_crossbowman-k-weapon-5)">
+     <path d="M61.44,-6.27 L74.24,-6.27 L74.24,-1.28 L61.44,-1.28 Z" fill="#66717E"/>
+    </g>
+    <path d="M15.36,-6.91 L25.09,-6.66 L20.22,-12.29 Z" fill="#7E2622"/>
+   </g>
+  </g>
+  <!-- NEAR ARM: two-lame leather spaulder, cloth sleeve, strapped bracer, glove on the crossbow grip -->
+  <g id="part-arm-front" data-pivot="110 102" data-parent="torso" data-z="50" data-hand="126 146">
+   <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <path d="M102,106 C101,114 101.6,122 103.4,129 L115,129 C116,122 116.6,114 116,106 Z"/>
+    <path d="M103.6,131 C105,127 111,125.4 115.4,127 C118,132 121,136.4 124,140.4 L116.6,145.6 C112,141 107,136 103.6,131 Z"/>
+    <path d="M120,140.8 C123.2,139 128.6,139.4 131,141.8 C133,144.2 132.6,148.6 130.2,150.4 C127.4,152.2 122.4,151.8 120.4,149.8 C118.4,147.8 118.2,143 120,140.8 Z"/>
+    <path d="M99.4,103 C105.6,105 112,106.6 118.6,108 C117.8,111 115.6,113.2 112.8,114 C108,113 103.6,111.6 101,110.4 C99.8,108.2 99.3,105.8 99.4,103 Z"/>
+    <path d="M99,104 C98,97 103,92 110.4,91.6 C117.6,91.2 122.4,95.4 122.4,101 C122.4,104.6 121,107.4 118.6,109.2 C112,107.6 105.4,106.2 99,104 Z"/>
+   </g>
+   <!-- sleeve -->
+   <path d="M102,106 C101,114 101.6,122 103.4,129 L115,129 C116,122 116.6,114 116,106 Z" fill="#56412F"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-front-1)">
+    <path d="M111,102 C112.6,112 112.4,121 111,131 L120,131 L120,102 Z" fill="#3A2D22"/>
+    <path d="M103.4,110 C103,116 103.4,122 104.6,127 L106.4,127 C105.4,122 105.2,116 105.4,110 Z" fill="#725840"/>
+   </g>
+   <!-- bracer -->
+   <path d="M103.6,131 C105,127 111,125.4 115.4,127 C118,132 121,136.4 124,140.4 L116.6,145.6 C112,141 107,136 103.6,131 Z" fill="#643F28"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-front-2)">
+    <path d="M114,125 C117,131 120,135.6 123.6,141 L130,141 L130,125 Z" fill="#3A2D22"/>
+    <path d="M106.4,128.6 L111.6,135.4 M110.6,127.4 L116,134.4" fill="none" stroke="#3A2D22" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M105.6,132.6 C108.4,136.6 111.6,140.2 115.4,143.4" fill="none" stroke="#8E5E3B" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- glove -->
+   <path d="M120,140.8 C123.2,139 128.6,139.4 131,141.8 C133,144.2 132.6,148.6 130.2,150.4 C127.4,152.2 122.4,151.8 120.4,149.8 C118.4,147.8 118.2,143 120,140.8 Z" fill="#643F28" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-front-3)">
+    <path d="M133.4,144 C133.4,149 130.4,152.4 124.4,153 L134,155 Z" fill="#3A2D22"/>
+    <path d="M128,140.4 C128.6,143.4 127.4,146.4 125.4,148.8" fill="none" stroke="#3A2D22" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M120.6,143 C121.8,141.2 123.8,140.4 125.8,140.4" fill="none" stroke="#8E5E3B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <!-- spaulder -->
+   <path d="M99.4,103 C105.6,105 112,106.6 118.6,108 C117.8,111 115.6,113.2 112.8,114 C108,113 103.6,111.6 101,110.4 C99.8,108.2 99.3,105.8 99.4,103 Z" fill="#643F28" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <path d="M99,104 C98,97 103,92 110.4,91.6 C117.6,91.2 122.4,95.4 122.4,101 C122.4,104.6 121,107.4 118.6,109.2 C112,107.6 105.4,106.2 99,104 Z" fill="#8E5E3B" stroke="#3A2D22" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+   <g clip-path="url(#enemy_blackwood_crossbowman-k-arm-front-4)">
+    <path d="M123,99 C123,104 121.4,107.6 118,109.6 L127,111 Z" fill="#643F28"/>
+    <path d="M98,103 C106,103.4 114,104.8 122,107.6 L122,112 L98,112 Z" fill="#643F28"/>
+    <path d="M101.6,100.4 C101.6,96.4 104.6,93.6 109.6,93.2 C106,94.8 103.8,97 103.4,100.6 Z" fill="#8E7356"/>
+    <path d="M100.6,101.6 C107,102.6 113.6,103.8 120.6,105.6" fill="none" stroke="#3A2D22" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+   </g>
+   <circle cx="110.6" cy="98.4" r="1.1" fill="#A57A33"/>
+  </g>
+</svg>

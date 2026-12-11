@@ -1,0 +1,172 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4fe9ff5bec86f246b0e0c38e5a2533a, type: 3}
+  m_Name: fallen_watch
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.StageDefinition
+  id: fallen_watch
+  nameKey: stage.fallen_watch.name
+  duration: 600
+  minibossTime: 300
+  miniboss: {fileID: 11400000, guid: 760e60764af5c6e4597d95ff2b3d0303, type: 2}
+  finalBoss: {fileID: 11400000, guid: cdab43ab881b6df41a122f93923e7cc9, type: 2}
+  enemyTypes:
+  - {fileID: 11400000, guid: 19ffbf9d88a141146a10c512e20ad37f, type: 2}
+  - {fileID: 11400000, guid: 8bc48cc1a4952d94ba9b1d61de46e85a, type: 2}
+  - {fileID: 11400000, guid: 5e6c8fdade2ff2d408f1c8879fea8b81, type: 2}
+  - {fileID: 11400000, guid: 84e00f67f26dabf428d044c3ead641a9, type: 2}
+  - {fileID: 11400000, guid: 0585a8fcc1f26264a8c84f42b397b3ad, type: 2}
+  - {fileID: 11400000, guid: bae926279fac24b489c11162f9d5a8ab, type: 2}
+  spawnRate:
+  - time: 0
+    perSecond: 1
+  - time: 60
+    perSecond: 3
+  - time: 258
+    perSecond: 4.5
+  - time: 288
+    perSecond: 1
+  - time: 330
+    perSecond: 1.5
+  - time: 390
+    perSecond: 3.5
+  - time: 585
+    perSecond: 6
+  - time: 600
+    perSecond: 2
+  probabilities:
+  - time: 0
+    weights:
+    - 100
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - time: 30
+    weights:
+    - 100
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - time: 150
+    weights:
+    - 25
+    - 75
+    - 0
+    - 0
+    - 0
+    - 0
+  - time: 210
+    weights:
+    - 15
+    - 60
+    - 25
+    - 0
+    - 0
+    - 0
+  - time: 258
+    weights:
+    - 0
+    - 25
+    - 75
+    - 0
+    - 0
+    - 0
+  - time: 288
+    weights:
+    - 80
+    - 10
+    - 10
+    - 0
+    - 0
+    - 0
+  - time: 330
+    weights:
+    - 100
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  - time: 360
+    weights:
+    - 30
+    - 30
+    - 30
+    - 10
+    - 0
+    - 0
+  - time: 420
+    weights:
+    - 30
+    - 30
+    - 30
+    - 0
+    - 10
+    - 0
+  - time: 480
+    weights:
+    - 30
+    - 30
+    - 30
+    - 0
+    - 0
+    - 10
+  - time: 540
+    weights:
+    - 25
+    - 25
+    - 25
+    - 5
+    - 10
+    - 10
+  - time: 600
+    weights:
+    - 30
+    - 30
+    - 40
+    - 0
+    - 0
+    - 0
+  meleeHealth:
+  - time: 0
+    additive: 0
+    multiplier: 1
+  - time: 300
+    additive: 0
+    multiplier: 2
+  - time: 570
+    additive: 0
+    multiplier: 3
+  specialistHealth:
+  - time: 0
+    additive: 0
+    multiplier: 1
+  - time: 600
+    additive: 0
+    multiplier: 2
+  spawnBuffer: 1.5
+  movementDirectionBias: 0.45
+  maxSpawnsPerFrame: 12
+  initialGems: 25
+  initialGemRadius: 6
+  initialChests: 1
+  chestInterval: 30
+  chestsPerInterval: 2
+  treasureChest: {fileID: 11400000, guid: e0e9e5e738f0c21488f4ebdc738ab0e9, type: 2}
+  abilityChest: {fileID: 11400000, guid: 38efe068c56b0d24bb8cdafbaaddaaf4, type: 2}
+  chestMinDistance: 5
+  chestMaxDistance: 11
+  music: {fileID: 11400000, guid: a9cc37044130573428f050703eef8c95, type: 2}
+  bossMusic: {fileID: 11400000, guid: 75f56b5ac2ee4e34492dfc26bb611014, type: 2}

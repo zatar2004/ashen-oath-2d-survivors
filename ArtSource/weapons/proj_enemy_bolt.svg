@@ -1,0 +1,29 @@
+<!-- proj_enemy_bolt : enemy crossbow bolt (Blackwood Crossbowman), pointing right (+x = travel).
+     Dark leather_600 shaft, blackened iron bodkin head with a steel_500 top edge, corruption_500 fletching
+     (corruption_300 lit vane), small nock. Enemy projectile: dark ink outline, no sun-gold. Pivot = centre.
+     Outline: ink 2 px visible (stroke-width 4) as one silhouette layer under the fills.
+     palette: ink #1E1813, earth_800 #3A2D22, leather_600 #643F28, leather_400 #8E5E3B, iron_900 #262B33,
+              iron_700 #3E4652, steel_500 #66717E, corruption_500 #7DAA4E, corruption_300 #B6D774, grass_700 #3E4A2C -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="16" viewBox="0 0 64 16" data-asset="proj_enemy_bolt">
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="4" stroke-linejoin="round">
+    <path d="M4,6.9 L50,6.9 L50,9.1 L4,9.1 Z"/>
+    <path d="M46,5 L54,5.8 L61,8 L54,10.2 L46,11 Z"/>
+    <path d="M5,7 L8.5,2.6 L18,4.8 L18,7 Z"/>
+    <path d="M5,9 L8.5,13.4 L18,11.2 L18,9 Z"/>
+  </g>
+  <!-- shaft -->
+  <path d="M4,6.9 L50,6.9 L50,9.1 L4,9.1 Z" fill="#643F28"/>
+  <path d="M18,7 L48,7" stroke="#8E5E3B" stroke-width="0.8"/>
+  <!-- fletching -->
+  <path d="M5,7 L8.5,2.6 L18,4.8 L18,7 Z" fill="#B6D774"/>
+  <path d="M7.5,6.4 L9.6,3.8 L16.6,5.4" fill="none" stroke="#7DAA4E" stroke-width="0.8"/>
+  <path d="M5,9 L8.5,13.4 L18,11.2 L18,9 Z" fill="#7DAA4E"/>
+  <path d="M8,10 L10,12.2 L16.6,10.6" fill="none" stroke="#3E4A2C" stroke-width="0.8"/>
+  <!-- binding and nock -->
+  <path d="M19,6.6 L21,6.6 L21,9.4 L19,9.4 Z" fill="#3A2D22"/>
+  <path d="M3.4,6.8 L5,6.8 L5,9.2 L3.4,9.2 Z" fill="#3A2D22"/>
+  <!-- bodkin head -->
+  <path d="M46,5 L54,5.8 L61,8 L54,10.2 L46,11 Z" fill="#262B33"/>
+  <path d="M46,5 L54,5.8 L61,8 L46,8 Z" fill="#3E4652"/>
+  <path d="M47,5.6 L54,6.3 L59.6,7.9" fill="none" stroke="#66717E" stroke-width="0.9" stroke-linecap="round"/>
+</svg>

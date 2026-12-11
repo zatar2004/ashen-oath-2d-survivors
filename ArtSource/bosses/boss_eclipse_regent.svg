@@ -1,0 +1,583 @@
+<!-- boss_eclipse_regent : THE ECLIPSE REGENT, final boss. Articulated humanoid rig master, 640 canvas, faces screen-right.
+     A fallen king of the eclipse: tall and regal, blackened ornate plate with brass filigree over violet robes, a tarnished
+     brass crown in a violet hood, a pale serene mask with eclipse-lit eyes, an eclipse halo behind the head (dark disc,
+     thin eclipse_400 rim, sun_gold corona ring and brass rays), long flowing violet cape, and a long sceptre-blade
+     (eclipse-disc guard, glowing fuller, orb finial) lowered forward in the near hand; far hand is an open iron claw.
+     Proportion skeleton (ART_BIBLE 6.1, boss ~6 heads, tall): crown spikes 99.5 (height 460), crown band 116-136, hood top 112,
+     brow 134, eyes 146-151, chin 192, gorget 186-214, pauldron tops 176-196, shoulder joints y 222-226, chest 250 (w 88),
+     belt 318-336 (waist w 76), hips 350-352, robe hem 470-484 (w 152), knees 448-476, ankles 528-532, soles 557-560.
+     Halo: centre 316 128, disc r 49, rays to r 84 (top at 44; rises above the head like a plume, not counted in height).
+     Ground anchor 320 560. Joints: neck 320 192, near shoulder 272 226, far shoulder 368 222, near hip 296 352,
+     far hip 340 350, hand/grip 304 362 (sceptre-blade tilted 32 deg down-forward).
+     Construction: one ink underlay per part (stroke 9 = 4.5 px visible; weapon stroke 7, halo stroke 6); plates separated
+     by 1.75 px ink / iron_900 lines. Light from the upper left; far arm and far leg one ramp step darker.
+     palette: ink #1E1813, iron_900 #262B33, shadow_deep #2B231D, violet_800 #2D1F3A, earth_800 #3A2D22
+               iron_700 #3E4652, violet_600 #4D3466, leather_600 #643F28, steel_500 #66717E, brass_700 #6A4B20
+               violet_400 #765693, steel_300 #98A3AE, brass_500 #A57A33, eclipse_400 #A673F0, violet_200 #A68BC0
+               parchment_500 #BFA77C, steel_100 #D2D9DE, brass_300 #D6AC5E, parchment_300 #D8C7A1
+               parchment_100 #EEE4CC, sun_gold #F4D57E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640"
+     data-asset="boss_eclipse_regent" data-anchor="320 560" data-rig="humanoid">
+  <defs>
+    <linearGradient id="boss_eclipse_regent-cape-grad" gradientUnits="userSpaceOnUse" x1="226" y1="230" x2="360" y2="540"><stop offset="0" stop-color="#4D3466"/><stop offset="1" stop-color="#2D1F3A"/></linearGradient>
+    <clipPath id="boss_eclipse_regent-k1"><path d="M300,200 C276,198 254,206 244,222 C232,262 220,322 207,382 C196,432 184,488 168,542 C186,552 208,556 230,550 C252,545 270,556 296,553 C322,550 340,558 366,553 C388,549 406,556 424,548 C420,520 418,484 412,446 C406,390 398,310 390,244 C382,214 340,200 300,200 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k2"><path d="M352,232 C350,260 352,290 356,312 C354,322 351,332 348,342 C362,350 386,352 406,344 C403,331 399,318 394,306 C394,280 392,256 390,232 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k3"><path d="M368,344 C376,340 390,341 396,347 C400,354 398,362 393,367 C386,371 375,370 370,365 C366,359 366,350 368,344 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k4"><path d="M368,362 C364.6,370 366,376 372,386 C370.6,375 371.4,370 374,361 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k5"><path d="M375,366 C373.6,376 375,382 382,391 C379.6,381 380.4,376 381,365 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k6"><path d="M383,366 C384.6,375 386,381 394,388 C390.6,380 391.4,375 389,365 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k7"><path d="M390,361 C394.6,367 396,373 404,378 C400.6,372 401.4,367 396,360 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k8"><path d="M348,230 C362,232 378,235 392,239 C390,246 386,250 382,252 C372,250 360,249 351,248 C349,242 348,236 348,230 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k9"><path d="M346,214 C346,200 358,192 372,192 C388,192 400,202 400,216 C400,226 396,234 390,240 C378,236 362,234 348,232 C345,226 345,220 346,214 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k10"><path d="M328,462 L354,462 C356,484 355,506 352,530 L332,530 C328,506 326,484 328,462 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k11"><path d="M330,524 L352,524 C362,530 374,536 388,540 C396,542 400,546 396,550 C392,553 384,555 376,555 L330,555 C327,551 327,541 328,534 C328,530 329,527 330,524 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k12"><path d="M326,450 C331,442 352,441 358,449 C362,457 360,468 353,473 C344,478 332,477 328,470 C324,464 324,456 326,450 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k13"><path d="M276,338 C282,330 312,330 318,338 C320,372 318,412 314,454 L286,456 C282,416 278,378 276,338 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k14"><path d="M284,470 L312,470 C314,490 313,510 310,532 L290,532 C286,510 282,490 284,470 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k15"><path d="M286,528 L310,528 C320,534 334,540 348,544 C356,546 360,550 356,555 C352,558 344,560 336,560 L284,560 C281,556 281,546 282,538 C282,534 284,530 286,528 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k16"><path d="M285,524 C294,522.5 302,522.5 311,524 L311.6,532.5 C302,531 294,531 284.6,532.5 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k17"><path d="M284,450 C290,440 314,440 320,450 C324,460 320,472 312,476 C302,480 290,478 286,470 C282,464 282,456 284,450 Z"/></clipPath>
+    <linearGradient id="boss_eclipse_regent-robe-grad" gradientUnits="userSpaceOnUse" x1="262" y1="330" x2="380" y2="480"><stop offset="0" stop-color="#4D3466"/><stop offset="1" stop-color="#2D1F3A"/></linearGradient>
+    <clipPath id="boss_eclipse_regent-k18"><path d="M286,322 C270,368 258,418 246,472 C262,480 280,484 298,481 C312,479 326,484 342,483 C362,482 380,484 398,474 C390,420 378,370 360,322 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k19"><path d="M282,326 L316,330 L314,384 C304,388 292,386 282,382 C280,364 280,344 282,326 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k20"><path d="M352,326 L366,324 C370,342 372,360 372,378 C366,382 360,383 354,382 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k21"><path d="M316,328 L358,326 C360,380 362,440 366,500 C356,508 336,512 314,510 C312,450 313,390 316,328 Z"/></clipPath>
+    <linearGradient id="boss_eclipse_regent-cuirass-grad" gradientUnits="userSpaceOnUse" x1="284" y1="208" x2="358" y2="320"><stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/></linearGradient>
+    <clipPath id="boss_eclipse_regent-k22"><path d="M282,206 C302,198 342,198 362,206 C368,232 368,264 362,290 C358,306 354,318 352,328 L290,328 C286,314 282,300 280,284 C276,258 277,230 282,206 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k23"><path d="M286,318 C306,324 336,324 358,316 L359,333 C336,341 306,341 287,335 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k24"><path d="M326,318.5 C330,316.5 338,316.5 342,318.5 L343,334 C338,337 330,337 325.5,334.5 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k25"><path d="M292,188 C304,183 338,183 350,188 L356,212 C340,219 304,219 288,212 Z"/></clipPath>
+    <radialGradient id="boss_eclipse_regent-disc-grad" gradientUnits="userSpaceOnUse" cx="308" cy="118" r="54"><stop offset="0" stop-color="#2D1F3A"/><stop offset="1" stop-color="#4D3466"/></radialGradient>
+    <clipPath id="boss_eclipse_regent-k26"><path d="M300,112 C286,118 277,134 277,154 C277,170 281,183 288,194 C302,199 318,199 332,196 L346,186 L346,122 C334,110 314,106 300,112 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k27"><path d="M320,128 C332,123 346,125 353,132 C357,138 358,144 357,150 L361.5,160 C360,163 357.5,165 355,166 C356,172 355,178 351,184 C347,189 339,192 331,192 C325,190 321,184 319.5,176 C317.5,160 317.5,142 320,128 Z"/></clipPath>
+    <radialGradient id="boss_eclipse_regent-eye-glow" gradientUnits="userSpaceOnUse" cx="336.5" cy="148.6" r="7"><stop offset="0" stop-color="#A673F0" stop-opacity="1"/><stop offset="1" stop-color="#4D3466" stop-opacity="0"/></radialGradient>
+    <clipPath id="boss_eclipse_regent-k28"><path d="M289,138 L289,124 L291,123.79 Q293.2,119.9 293,112 Q294.8,119.47 299,122.95 L303,122.53 Q306.2,116.52 307,106.5 Q308.8,115.99 313,121.48 L317,121.06 Q320.2,114.03 321,103 Q322.8,113.5 327,120.01 L331,119.59 Q335.2,111.55 337,99.5 Q338.8,110.91 343,118.33 L346,118.02 Q350.2,114.76 352,107.5 Q352.3,114.28 355,117.07 L358,116.75 L358,133 C338,128 308,130 289,138 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k29"><path d="M-88,-4.6 L36,-4.6 L36,4.6 L-88,4.6 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k30"><path d="M-16,-6 L16,-6 L16,6 L-16,6 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k31"><path d="M-66,-6.4 L-58,-6.4 L-58,6.4 L-66,6.4 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k32"><path d="M20,-6.4 L28,-6.4 L28,6.4 L20,6.4 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k33"><path d="M-118,0 C-118,-8 -112,-13 -104,-13 C-96,-13 -90,-8 -90,0 C-90,8 -96,13 -104,13 C-112,13 -118,8 -118,0 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k34"><path d="M50,-9 C110,-9.5 180,-8 230,-5 C246,-3.8 258,-2 270,0 C258,2 246,3.8 230,5 C180,8 110,9.5 50,9 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k35"><path d="M24,0 C24,-9 31,-16 40,-16 C49,-16 56,-9 56,0 C56,9 49,16 40,16 C31,16 24,9 24,0 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k36"><path d="M252,232 C247,260 244,290 243,318 C242,332 244,344 250,352 C258,346 266,336 274,326 C283,314 289,298 292,280 L290,236 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k37"><path d="M256,240 C254,258 255,276 258,294 L286,294 C289,276 290,258 289,240 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k38"><path d="M262,310 C268,302 280,298 288,300 C294,314 300,328 308,342 L294,354 C284,340 272,326 262,310 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k39"><path d="M297.8,349.28 Q301.24,343.77 306.75,347.21 L316.08,353.04 Q321.6,356.49 318.15,362 L310.2,374.72 Q306.76,380.23 301.25,376.79 L291.92,370.96 Q286.4,367.51 289.85,362 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k40"><path d="M294,350 C298,346 306,346 310,350 C312,353 310,356 306,356 L296,357 C293,356 292.5,353 294,350 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k41"><path d="M284,349 L304,336.5 C308,339 311,343 312,347 L291.6,360.4 C288,357 285.4,353 284,349 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k42"><path d="M258,296 C264,288 284,288 290,296 C294,304 290,316 282,320 C272,324 262,320 258,312 C256,307 256,301 258,296 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k43"><path d="M232,256 C252,260 276,264 298,268 C296,275 292,279 287,281 C270,279 252,276 236,273 C234,268 232,262 232,256 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k44"><path d="M228,238 C252,242 280,246 306,252 C305,260 301,266 295,269 C274,266 252,262 232,259 C229,252 228,245 228,238 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k45"><path d="M238,216 C225.5,203.0 218,193 219,186 C227,192 245.5,192.5 260,203 Z"/></clipPath>
+    <clipPath id="boss_eclipse_regent-k46"><path d="M257,204 C247.0,192.5 242,184 243,177 C251,183 269.5,185.0 284,197 Z"/></clipPath>
+    <linearGradient id="boss_eclipse_regent-pauldron-grad" gradientUnits="userSpaceOnUse" x1="234" y1="200" x2="306" y2="250"><stop offset="0" stop-color="#66717E"/><stop offset="1" stop-color="#3E4652"/></linearGradient>
+    <clipPath id="boss_eclipse_regent-k47"><path d="M228,240 C224,218 238,198 264,194 C290,190 308,202 312,220 C314,232 310,244 302,252 C278,248 252,244 228,240 Z"/></clipPath>
+  </defs>
+  <!-- ground shadow placement reference (not exported as a part) -->
+  <g id="shadow"><ellipse cx="322" cy="559" rx="50" ry="15" fill="#1E1813" opacity="0.35"/></g>
+
+  <!-- ===================== LONG FLOWING CAPE (behind everything) ===================== -->
+  <g id="part-cape" data-pivot="318 214" data-parent="torso" data-z="0">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M300,200 C276,198 254,206 244,222 C232,262 220,322 207,382 C196,432 184,488 168,542 C186,552 208,556 230,550 C252,545 270,556 296,553 C322,550 340,558 366,553 C388,549 406,556 424,548 C420,520 418,484 412,446 C406,390 398,310 390,244 C382,214 340,200 300,200 Z"/>
+    </g>
+    <path d="M300,200 C276,198 254,206 244,222 C232,262 220,322 207,382 C196,432 184,488 168,542 C186,552 208,556 230,550 C252,545 270,556 296,553 C322,550 340,558 366,553 C388,549 406,556 424,548 C420,520 418,484 412,446 C406,390 398,310 390,244 C382,214 340,200 300,200 Z" fill="url(#boss_eclipse_regent-cape-grad)"/>
+    <g clip-path="url(#boss_eclipse_regent-k1)">
+      <path d="M244,224 C232,264 220,324 207,384 C196,434 184,490 168,544 L184,547 C196,492 208,436 220,382 C232,324 244,266 256,228 Z" fill="#765693"/>
+      <path d="M240,240 C230,290 218,350 206,404" fill="none" stroke="#A68BC0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+      <path d="M248,232 C240,262 232,300 225,336" fill="none" stroke="#765693" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M262,250 C254,330 242,420 230,548" fill="none" stroke="#2D1F3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M268,262 C262,340 256,430 252,544" fill="none" stroke="#765693" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M300,300 C298,380 296,460 296,552" fill="none" stroke="#2D1F3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M396,300 C402,380 408,460 416,548" fill="none" stroke="#2D1F3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M174,538 C192,546 210,548 228,544 C252,539 272,550 296,547 C322,544 340,552 366,547 C388,543 406,550 422,543" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M380,240 C388,300 398,380 406,446 C410,484 414,520 424,550 L440,550 L440,240 Z" fill="#2D1F3A"/>
+    </g>
+  </g>
+
+  <!-- ===================== FAR ARM (one step darker: bell sleeve, open iron claw) ===================== -->
+  <g id="part-arm-back" data-pivot="368 222" data-parent="torso" data-z="5">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M352,232 C350,260 352,290 356,312 C354,322 351,332 348,342 C362,350 386,352 406,344 C403,331 399,318 394,306 C394,280 392,256 390,232 Z"/>
+      <path d="M368,344 C376,340 390,341 396,347 C400,354 398,362 393,367 C386,371 375,370 370,365 C366,359 366,350 368,344 Z"/>
+      <path d="M348,230 C362,232 378,235 392,239 C390,246 386,250 382,252 C372,250 360,249 351,248 C349,242 348,236 348,230 Z"/>
+      <path d="M346,214 C346,200 358,192 372,192 C388,192 400,202 400,216 C400,226 396,234 390,240 C378,236 362,234 348,232 C345,226 345,220 346,214 Z"/>
+    </g>
+    <path d="M352,232 C350,260 352,290 356,312 C354,322 351,332 348,342 C362,350 386,352 406,344 C403,331 399,318 394,306 C394,280 392,256 390,232 Z" fill="#2D1F3A"/>
+    <g clip-path="url(#boss_eclipse_regent-k2)">
+      <path d="M352,232 C350,258 351,286 355,310 C353,322 350,334 346,346 L362,348 C364,330 366,300 366,232 Z" fill="#4D3466"/>
+      <path d="M372,250 C373,280 374,310 376,344" fill="none" stroke="#1E1813" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M386,246 C388,280 392,314 398,344" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M350,340 C362,347 386,349 405,342" fill="none" stroke="#6A4B20" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M390,232 C392,256 394,280 394,306 C399,318 403,331 406,344" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M352,342 C364,348 386,350 404,344 C400,350 392,354 380,354 C366,354 356,350 352,342 Z" fill="#1E1813"/>
+    <path d="M368,344 C376,340 390,341 396,347 C400,354 398,362 393,367 C386,371 375,370 370,365 C366,359 366,350 368,344 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k3)">
+      <path d="M371,348 C375,345 381,344 387,345" fill="none" stroke="#3E4652" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M368,362 C364.6,370 366,376 372,386 C370.6,375 371.4,370 374,361 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k4)">
+      <path d="M370,364 C366.6,372 368,376 370.0,380.0" fill="none" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M375,366 C373.6,376 375,382 382,391 C379.6,381 380.4,376 381,365 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k5)">
+      <path d="M377,368 C375.6,378 377,382 379.5,385.5" fill="none" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M383,366 C384.6,375 386,381 394,388 C390.6,380 391.4,375 389,365 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k6)">
+      <path d="M385,368 C386.6,377 388,381 391.0,383.5" fill="none" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M390,361 C394.6,367 396,373 404,378 C400.6,372 401.4,367 396,360 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k7)">
+      <path d="M392,363 C396.6,369 398,373 401.0,374.5" fill="none" stroke="#3E4652" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M348,230 C362,232 378,235 392,239 C390,246 386,250 382,252 C372,250 360,249 351,248 C349,242 348,236 348,230 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k8)">
+      <path d="M350,233 C363,235 377,238 390,241.4" fill="none" stroke="#6A4B20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M346,214 C346,200 358,192 372,192 C388,192 400,202 400,216 C400,226 396,234 390,240 C378,236 362,234 348,232 C345,226 345,220 346,214 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k9)">
+      <path d="M350,214 C350,204 358,197 368,196 C362,201 358,207 357,215 Z" fill="#3E4652"/>
+      <path d="M348,228 C362,229.5 376,232 392,236" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M402,212 C402,226 397,236 388,242 L408,244 Z" fill="#1E1813"/>
+      <path d="M372,192 C388,192 400,202 400,216 C400,226 396,234 390,240" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <circle cx="372" cy="213" r="2.2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+  </g>
+
+  <!-- ===================== FAR LEG (one step darker; mostly under the robe) ===================== -->
+  <g id="part-leg-back" data-pivot="340 350" data-parent="root" data-z="10">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M322,338 C328,330 352,330 358,338 C360,372 358,412 354,452 L328,454 C325,414 323,376 322,338 Z"/>
+      <path d="M328,462 L354,462 C356,484 355,506 352,530 L332,530 C328,506 326,484 328,462 Z"/>
+      <path d="M330,524 L352,524 C362,530 374,536 388,540 C396,542 400,546 396,550 C392,553 384,555 376,555 L330,555 C327,551 327,541 328,534 C328,530 329,527 330,524 Z"/>
+      <path d="M329,520 C337,518.5 345,518.5 353,520 L353.6,528 C345,526.5 337,526.5 328.6,528 Z"/>
+      <path d="M326,450 C331,442 352,441 358,449 C362,457 360,468 353,473 C344,478 332,477 328,470 C324,464 324,456 326,450 Z"/>
+    </g>
+    <path d="M322,338 C328,330 352,330 358,338 C360,372 358,412 354,452 L328,454 C325,414 323,376 322,338 Z" fill="#262B33"/>
+    <path d="M328,462 L354,462 C356,484 355,506 352,530 L332,530 C328,506 326,484 328,462 Z" fill="#262B33"/>
+    <g clip-path="url(#boss_eclipse_regent-k10)">
+      <path d="M344,460 C346,484 346,506 344,532 L360,532 L360,460 Z" fill="#1E1813" opacity="0.7"/>
+      <path d="M331,470 C330,488 331,506 333,522" fill="none" stroke="#3E4652" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M354,462 C356,484 355,506 352,530" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M330,524 L352,524 C362,530 374,536 388,540 C396,542 400,546 396,550 C392,553 384,555 376,555 L330,555 C327,551 327,541 328,534 C328,530 329,527 330,524 Z" fill="#262B33"/>
+    <g clip-path="url(#boss_eclipse_regent-k11)">
+      <path d="M324,552 L404,552 L404,560 L324,560 Z" fill="#1E1813"/>
+      <path d="M354,526 C357,531 358,538 357.5,546" fill="none" stroke="#1E1813" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M362,530 C364.5,534 365.5,540 365,547" fill="none" stroke="#1E1813" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M355,528 C364,532 374,537 386,541" fill="none" stroke="#3E4652" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M329,520 C337,518.5 345,518.5 353,520 L353.6,528 C345,526.5 337,526.5 328.6,528 Z" fill="#6A4B20" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M326,450 C331,442 352,441 358,449 C362,457 360,468 353,473 C344,478 332,477 328,470 C324,464 324,456 326,450 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k12)">
+      <path d="M329,452 C332,446 339,444 346,444.5 C340,447 335,450 332,456 Z" fill="#3E4652"/>
+    </g>
+  </g>
+
+  <!-- ===================== NEAR LEG (blackened greave and pointed sabaton) ===================== -->
+  <g id="part-leg-front" data-pivot="296 352" data-parent="root" data-z="20">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M276,338 C282,330 312,330 318,338 C320,372 318,412 314,454 L286,456 C282,416 278,378 276,338 Z"/>
+      <path d="M284,470 L312,470 C314,490 313,510 310,532 L290,532 C286,510 282,490 284,470 Z"/>
+      <path d="M286,528 L310,528 C320,534 334,540 348,544 C356,546 360,550 356,555 C352,558 344,560 336,560 L284,560 C281,556 281,546 282,538 C282,534 284,530 286,528 Z"/>
+      <path d="M285,524 C294,522.5 302,522.5 311,524 L311.6,532.5 C302,531 294,531 284.6,532.5 Z"/>
+      <path d="M288,452 C281,450 276,458 279,468 C283,469 287,468 290,466 Z"/>
+      <path d="M284,450 C290,440 314,440 320,450 C324,460 320,472 312,476 C302,480 290,478 286,470 C282,464 282,456 284,450 Z"/>
+    </g>
+    <path d="M276,338 C282,330 312,330 318,338 C320,372 318,412 314,454 L286,456 C282,416 278,378 276,338 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_eclipse_regent-k13)">
+      <path d="M304,330 C306,370 305,412 302,458 L322,458 L322,330 Z" fill="#262B33"/>
+    </g>
+    <path d="M284,470 L312,470 C314,490 313,510 310,532 L290,532 C286,510 282,490 284,470 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_eclipse_regent-k14)">
+      <path d="M302,468 C304,490 304,510 302,534 L318,534 L318,468 Z" fill="#262B33"/>
+      <path d="M287,476 C286,494 287,512 290,526" fill="none" stroke="#66717E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M286,528 L310,528 C320,534 334,540 348,544 C356,546 360,550 356,555 C352,558 344,560 336,560 L284,560 C281,556 281,546 282,538 C282,534 284,530 286,528 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_eclipse_regent-k15)">
+      <path d="M276,556 L364,556 L364,564 L276,564 Z" fill="#1E1813"/>
+      <path d="M340,542 C350,545 357,548 357,552 L364,552 L364,536 Z" fill="#262B33"/>
+      <path d="M312,530 C315,535 316,542 315.5,550" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M321,534 C323.5,538 324.5,544 324,551" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M313,532 C323,536 335,541 348,545" fill="none" stroke="#66717E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M285,524 C294,522.5 302,522.5 311,524 L311.6,532.5 C302,531 294,531 284.6,532.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k16)">
+      <path d="M286.5,525.8 C295,524.6 302,524.6 310,525.8" fill="none" stroke="#D6AC5E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M288,452 C281,450 276,458 279,468 C283,469 287,468 290,466 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M284,450 C290,440 314,440 320,450 C324,460 320,472 312,476 C302,480 290,478 286,470 C282,464 282,456 284,450 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k17)">
+      <path d="M287,453 C290,446 298,443 306,443.5 C299,446.5 293,450 290,457 Z" fill="#66717E"/>
+      <path d="M324,456 C323,468 317,476 306,479 L326,482 Z" fill="#262B33"/>
+    </g>
+    <circle cx="302" cy="460" r="2.4" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+  </g>
+
+  <!-- ===================== TORSO (gorget, blackened cuirass, belt, tassets, robe skirt, front panel) ===================== -->
+  <g id="part-torso" data-pivot="318 352" data-parent="root" data-z="30">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M282,206 C276,240 276,290 284,330 L356,330 C364,290 366,240 360,206 C340,198 302,198 282,206 Z"/>
+      <path d="M286,322 C270,368 258,418 246,472 C262,480 280,484 298,481 C312,479 326,484 342,483 C362,482 380,484 398,474 C390,420 378,370 360,322 Z"/>
+      <path d="M282,326 L316,330 L314,384 C304,388 292,386 282,382 C280,364 280,344 282,326 Z"/>
+      <path d="M352,326 L366,324 C370,342 372,360 372,378 C366,382 360,383 354,382 Z"/>
+      <path d="M316,328 L358,326 C360,380 362,440 366,500 C356,508 336,512 314,510 C312,450 313,390 316,328 Z"/>
+      <path d="M282,206 C302,198 342,198 362,206 C368,232 368,264 362,290 C358,306 354,318 352,328 L290,328 C286,314 282,300 280,284 C276,258 277,230 282,206 Z"/>
+      <path d="M286,318 C306,324 336,324 358,316 L359,333 C336,341 306,341 287,335 Z"/>
+      <path d="M326,318.5 C330,316.5 338,316.5 342,318.5 L343,334 C338,337 330,337 325.5,334.5 Z"/>
+      <path d="M292,188 C304,183 338,183 350,188 L356,212 C340,219 304,219 288,212 Z"/>
+    </g>
+    <path d="M282,206 C276,240 276,290 284,330 L356,330 C364,290 366,240 360,206 C340,198 302,198 282,206 Z" fill="#1E1813"/>
+    <path d="M286,322 C270,368 258,418 246,472 C262,480 280,484 298,481 C312,479 326,484 342,483 C362,482 380,484 398,474 C390,420 378,370 360,322 Z" fill="url(#boss_eclipse_regent-robe-grad)"/>
+    <g clip-path="url(#boss_eclipse_regent-k18)">
+      <path d="M286,322 C272,366 262,410 252,460 L248,476 L270,480 C276,430 282,380 296,328 Z" fill="#765693"/>
+      <path d="M346,320 C356,370 366,420 372,484 L410,484 L410,320 Z" fill="#2D1F3A"/>
+      <path d="M300,350 C294,390 288,430 284,478" fill="none" stroke="#2D1F3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M268,420 C266,440 264,458 262,476" fill="none" stroke="#4D3466" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M376,380 C380,410 384,440 388,476" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M248,466 C264,473 280,476 298,473 C312,471 326,476 342,475 C362,474 380,476 397,467" fill="none" stroke="#A57A33" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M249,461 C264,468 280,471 298,468 C312,466 326,471 342,470 C362,469 380,471 395.6,462" fill="none" stroke="#2D1F3A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M282,326 L316,330 L314,384 C304,388 292,386 282,382 C280,364 280,344 282,326 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k19)">
+      <path d="M282,326 L300,328 L297,386 C292,386 286,385 282,382 Z" fill="#3E4652"/>
+      <path d="M283.6,376 C292,379.5 304,380 313,378" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M282.6,342 L315,346" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M282.4,360 L314.4,363" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="288" cy="352" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="288" cy="370" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M352,326 L366,324 C370,342 372,360 372,378 C366,382 360,383 354,382 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k20)">
+      <path d="M355,376 C360,377 366,377 371,374" fill="none" stroke="#6A4B20" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M316,328 L358,326 C360,380 362,440 366,500 C356,508 336,512 314,510 C312,450 313,390 316,328 Z" fill="#4D3466" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k21)">
+      <path d="M310,320 L326,320 C324,390 323,450 324,514 L310,514 Z" fill="#765693"/>
+      <path d="M352,320 C354,380 356,440 360,502 L372,514 L372,320 Z" fill="#2D1F3A"/>
+      <path d="M321,334 C319.6,390 319,446 319.4,503" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M353,332 C355,390 357,446 360.6,498" fill="none" stroke="#6A4B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M319.6,503 C334,506.5 348,505 360.4,498.5" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M338,350 C338,400 338,450 339,500" fill="none" stroke="#2D1F3A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="338" cy="486" r="8.5" fill="#A57A33" stroke="#1E1813" stroke-width="3" paint-order="stroke"/>
+    <circle cx="338" cy="486" r="5.4" fill="#2D1F3A"/>
+    <path d="M341.5,481.2 C345,483.6 345.6,488.8 342.2,491.6 C343.6,488.2 343.4,484.4 341.5,481.2 Z" fill="#A673F0"/>
+    <path d="M332.5,481.4 C334,479.6 336,478.8 338.4,478.8" fill="none" stroke="#D6AC5E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M282,206 C302,198 342,198 362,206 C368,232 368,264 362,290 C358,306 354,318 352,328 L290,328 C286,314 282,300 280,284 C276,258 277,230 282,206 Z" fill="url(#boss_eclipse_regent-cuirass-grad)"/>
+    <g clip-path="url(#boss_eclipse_regent-k22)">
+      <path d="M336,196 C340,230 340,270 336,300 C334,312 333,322 333,332 L372,332 L372,196 Z" fill="#262B33"/>
+      <path d="M354,204 C360,232 360,262 355,288 C351,304 348,316 346,330 L372,332 L372,196 Z" fill="#1E1813" opacity="0.55"/>
+      <path d="M331.5,210 C334.5,240 334.5,280 330.5,322" fill="none" stroke="#66717E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M336.5,210 C339.5,240 339.5,280 335.5,322" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M285,216 C283,240 283,266 287,292" fill="none" stroke="#66717E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M284,207 C304,201 340,201 360,207.5" fill="none" stroke="#A57A33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M291,322 C310,324 334,324 352,322" fill="none" stroke="#6A4B20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M327,226 C318,226 310,232 308,242 C306,252 312,258 318,256 C323,254 323,248 319,247" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M308,242 C302,250 298,262 300,276" fill="none" stroke="#A57A33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M341,226 C347,227 352,232 353,240 C354,248 350,253 346,251.5 C343,250 343,246 346,245.5" fill="none" stroke="#6A4B20" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M353,240 C356,250 357,262 355,274" fill="none" stroke="#6A4B20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M362,206 C368,232 368,264 362,290 C358,306 354,318 352,328" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <circle cx="334" cy="262" r="11" fill="#A57A33" stroke="#1E1813" stroke-width="3.5" paint-order="stroke"/>
+    <circle cx="334" cy="262" r="7.6" fill="#2D1F3A"/>
+    <path d="M338,255.6 C343.6,258.6 344.4,266 339.4,270 C341.4,265.4 341,259.8 338,255.6 Z" fill="#A673F0"/>
+    <path d="M325.8,257 C327.6,253.8 330.6,252 334,251.6" fill="none" stroke="#D6AC5E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M286,318 C306,324 336,324 358,316 L359,333 C336,341 306,341 287,335 Z" fill="#3A2D22" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k23)">
+      <path d="M288,321 C307,327 336,327 357,319" fill="none" stroke="#643F28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="294" cy="327" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="308" cy="330" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="350" cy="327.6" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M326,318.5 C330,316.5 338,316.5 342,318.5 L343,334 C338,337 330,337 325.5,334.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k24)">
+      <path d="M327.5,320.5 C331,319 336.5,319 340.5,320.5" fill="none" stroke="#D6AC5E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M338,316 L346,316 L346,338 L338.5,338 Z" fill="#6A4B20"/>
+    </g>
+    <circle cx="334" cy="326.6" r="3" fill="#2D1F3A"/>
+    <circle cx="335" cy="325.6" r="1.1" fill="#A673F0"/>
+    <path d="M292,188 C304,183 338,183 350,188 L356,212 C340,219 304,219 288,212 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k25)">
+      <path d="M336,180 C339,192 340,204 339,222 L362,222 L362,180 Z" fill="#262B33"/>
+      <path d="M290,201 C306,206 338,206 353,200" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M289.6,210.4 C306,216 338,216 355,210" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M294,192 C304,189 316,188.6 326,189" fill="none" stroke="#66717E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M350,188 L356,212" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- ===================== HEAD (eclipse halo, violet hood, brass crown, pale mask) ===================== -->
+  <g id="part-head" data-pivot="320 192" data-parent="torso" data-z="40">
+    <!-- eclipse halo: corona rays, sun_gold ring, dark disc with an eclipse_400 rim -->
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke">
+      <path d="M267.83,138.93 Q251.12,149.3 237.07,156.73 Q252.61,153.38 272.08,150.59 Z"/>
+      <path d="M266.78,126.88 Q256.59,130.77 248.19,133.08 Q256.84,134.12 267.5,136.45 Z"/>
+      <path d="M269.2,112.21 Q249.53,112.35 233.67,111.36 Q248.67,116.6 266.74,124.37 Z"/>
+      <path d="M274.59,101.37 Q263.86,99.38 255.49,96.98 Q262.33,102.37 270.21,109.92 Z"/>
+      <path d="M284.3,90.13 Q267.45,79.99 254.42,70.87 Q264.49,83.17 275.86,99.22 Z"/>
+      <path d="M294.55,83.69 Q286.43,76.4 280.54,69.98 Q283.57,78.15 286.35,88.69 Z"/>
+      <path d="M308.7,79.15 Q299.6,61.71 293.25,47.14 Q295.43,62.89 296.76,82.51 Z"/>
+      <path d="M320.8,79 Q317.68,68.55 316,60 Q314.32,68.55 311.2,79 Z"/>
+      <path d="M335.24,82.51 Q336.57,62.89 338.75,47.14 Q332.4,61.71 323.3,79.15 Z"/>
+      <path d="M345.65,88.69 Q348.43,78.15 351.46,69.98 Q345.57,76.4 337.45,83.69 Z"/>
+      <path d="M356.14,99.22 Q367.51,83.17 377.58,70.87 Q364.55,79.99 347.7,90.13 Z"/>
+      <path d="M361.79,109.92 Q369.67,102.37 376.51,96.98 Q368.14,99.38 357.41,101.37 Z"/>
+      <path d="M365.26,124.37 Q383.33,116.6 398.33,111.36 Q382.47,112.35 362.8,112.21 Z"/>
+      <path d="M364.5,136.45 Q375.16,134.12 383.81,133.08 Q375.41,130.77 365.22,126.88 Z"/>
+      <path d="M359.92,150.59 Q379.39,153.38 394.93,156.73 Q380.88,149.3 364.17,138.93 Z"/>
+      <circle cx="316" cy="128" r="52.5"/>
+    </g>
+    <path d="M267.83,138.93 Q251.12,149.3 237.07,156.73 Q252.61,153.38 272.08,150.59 Z" fill="#D6AC5E"/>
+    <path d="M269.53,143.59 Q251.34,149.89 237.07,156.73 Q251.76,151.05 270.49,146.22 Z" fill="#F4D57E"/>
+    <path d="M266.78,126.88 Q256.59,130.77 248.19,133.08 Q256.84,134.12 267.5,136.45 Z" fill="#A57A33"/>
+    <path d="M267.07,130.7 Q256.63,131.25 248.19,133.08 Q256.7,132.2 267.23,132.86 Z" fill="#D6AC5E"/>
+    <path d="M269.2,112.21 Q249.53,112.35 233.67,111.36 Q248.67,116.6 266.74,124.37 Z" fill="#D6AC5E"/>
+    <path d="M268.22,117.08 Q249.41,112.96 233.67,111.36 Q249.16,114.17 267.66,119.81 Z" fill="#F4D57E"/>
+    <path d="M274.59,101.37 Q263.86,99.38 255.49,96.98 Q262.33,102.37 270.21,109.92 Z" fill="#A57A33"/>
+    <path d="M272.83,104.79 Q263.64,99.81 255.49,96.98 Q263.21,100.66 271.85,106.71 Z" fill="#D6AC5E"/>
+    <path d="M284.3,90.13 Q267.45,79.99 254.42,70.87 Q264.49,83.17 275.86,99.22 Z" fill="#D6AC5E"/>
+    <path d="M280.92,93.76 Q267.02,80.44 254.42,70.87 Q266.18,81.35 279.03,95.81 Z" fill="#F4D57E"/>
+    <path d="M294.55,83.69 Q286.43,76.4 280.54,69.98 Q283.57,78.15 286.35,88.69 Z" fill="#A57A33"/>
+    <path d="M291.27,85.69 Q286.02,76.65 280.54,69.98 Q285.21,77.15 289.43,86.81 Z" fill="#D6AC5E"/>
+    <path d="M308.7,79.15 Q299.6,61.71 293.25,47.14 Q295.43,62.89 296.76,82.51 Z" fill="#D6AC5E"/>
+    <path d="M303.92,80.5 Q299.01,61.88 293.25,47.14 Q297.81,62.22 301.24,81.25 Z" fill="#F4D57E"/>
+    <path d="M320.8,79 Q317.68,68.55 316,60 Q314.32,68.55 311.2,79 Z" fill="#A57A33"/>
+    <path d="M316.96,79 Q317.2,68.55 316,60 Q316.24,68.55 314.8,79 Z" fill="#D6AC5E"/>
+    <path d="M335.24,82.51 Q336.57,62.89 338.75,47.14 Q332.4,61.71 323.3,79.15 Z" fill="#D6AC5E"/>
+    <path d="M330.46,81.17 Q335.98,62.72 338.75,47.14 Q334.78,62.38 327.78,80.41 Z" fill="#F4D57E"/>
+    <path d="M345.65,88.69 Q348.43,78.15 351.46,69.98 Q345.57,76.4 337.45,83.69 Z" fill="#A57A33"/>
+    <path d="M342.37,86.69 Q348.02,77.9 351.46,69.98 Q347.2,77.4 340.53,85.56 Z" fill="#D6AC5E"/>
+    <path d="M356.14,99.22 Q367.51,83.17 377.58,70.87 Q364.55,79.99 347.7,90.13 Z" fill="#D6AC5E"/>
+    <path d="M352.76,95.58 Q367.09,82.71 377.58,70.87 Q366.24,81.81 350.87,93.54 Z" fill="#F4D57E"/>
+    <path d="M361.79,109.92 Q369.67,102.37 376.51,96.98 Q368.14,99.38 357.41,101.37 Z" fill="#A57A33"/>
+    <path d="M360.04,106.5 Q369.45,101.95 376.51,96.98 Q369.01,101.09 359.06,104.58 Z" fill="#D6AC5E"/>
+    <path d="M365.26,124.37 Q383.33,116.6 398.33,111.36 Q382.47,112.35 362.8,112.21 Z" fill="#D6AC5E"/>
+    <path d="M364.27,119.51 Q383.2,116 398.33,111.36 Q382.96,114.78 363.72,116.77 Z" fill="#F4D57E"/>
+    <path d="M364.5,136.45 Q375.16,134.12 383.81,133.08 Q375.41,130.77 365.22,126.88 Z" fill="#A57A33"/>
+    <path d="M364.79,132.62 Q375.19,133.64 383.81,133.08 Q375.27,132.68 364.95,130.47 Z" fill="#D6AC5E"/>
+    <path d="M359.92,150.59 Q379.39,153.38 394.93,156.73 Q380.88,149.3 364.17,138.93 Z" fill="#D6AC5E"/>
+    <path d="M361.62,145.92 Q379.6,152.8 394.93,156.73 Q380.03,151.63 362.58,143.3 Z" fill="#F4D57E"/>
+    <circle cx="316" cy="128" r="52.5" fill="#F4D57E"/>
+    <circle cx="316" cy="128" r="49" fill="url(#boss_eclipse_regent-disc-grad)"/>
+    <circle cx="316" cy="128" r="46.4" fill="none" stroke="#A673F0" stroke-width="2.4" opacity="0.9"/>
+    <path d="M277,100 C288,87 305,81 322,82" fill="none" stroke="#765693" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M300,112 C286,118 277,134 277,154 C277,170 281,183 288,194 C302,199 318,199 332,196 L346,186 L346,122 C334,110 314,106 300,112 Z"/>
+      <path d="M320,128 C332,123 346,125 353,132 C357,138 358,144 357,150 L361.5,160 C360,163 357.5,165 355,166 C356,172 355,178 351,184 C347,189 339,192 331,192 C325,190 321,184 319.5,176 C317.5,160 317.5,142 320,128 Z"/>
+      <path d="M289,138 L289,124 L291,123.79 Q293.2,119.9 293,112 Q294.8,119.47 299,122.95 L303,122.53 Q306.2,116.52 307,106.5 Q308.8,115.99 313,121.48 L317,121.06 Q320.2,114.03 321,103 Q322.8,113.5 327,120.01 L331,119.59 Q335.2,111.55 337,99.5 Q338.8,110.91 343,118.33 L346,118.02 Q350.2,114.76 352,107.5 Q352.3,114.28 355,117.07 L358,116.75 L358,133 C338,128 308,130 289,138 Z"/>
+    </g>
+    <path d="M300,112 C286,118 277,134 277,154 C277,170 281,183 288,194 C302,199 318,199 332,196 L346,186 L346,122 C334,110 314,106 300,112 Z" fill="#4D3466"/>
+    <g clip-path="url(#boss_eclipse_regent-k26)">
+      <path d="M300,114 C288,121 281,136 281,154 C281,168 285,180 291,190 L300,190 C294,176 292,160 294,144 C296,132 302,122 312,116 Z" fill="#765693"/>
+      <path d="M318,150 C320,170 322,184 330,198 L350,198 L350,150 Z" fill="#2D1F3A"/>
+      <path d="M287,186 C300,192 318,193 332,191" fill="none" stroke="#2D1F3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M290,150 C292,164 296,176 304,186" fill="none" stroke="#2D1F3A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M318,126 C312,142 311,162 316,178 C318,186 324,192 332,194 L334,188 C326,184 322,176 321,166 C319,152 320,138 324,128 Z" fill="#2D1F3A"/>
+    <path d="M320,128 C332,123 346,125 353,132 C357,138 358,144 357,150 L361.5,160 C360,163 357.5,165 355,166 C356,172 355,178 351,184 C347,189 339,192 331,192 C325,190 321,184 319.5,176 C317.5,160 317.5,142 320,128 Z" fill="#D8C7A1"/>
+    <g clip-path="url(#boss_eclipse_regent-k27)">
+      <path d="M322,134 C330,128 342,128 348,132 C340,133 332,137 328,144 C325,150 324,160 325,170 C323,160 322,146 322,134 Z" fill="#EEE4CC"/>
+      <path d="M352,132 C356,140 357,148 355,152 L360,160 L356,165 C357,172 356,180 352,185 L364,190 L364,128 Z" fill="#BFA77C"/>
+      <path d="M326,182 C332,186 340,188 348,186 L350,194 L326,194 Z" fill="#BFA77C"/>
+      <path d="M354.5,166.4 C350,165.8 346.5,164 344.5,161.5" fill="none" stroke="#BFA77C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M341,174.5 C345,175.4 349,175.4 352.4,174.6" fill="none" stroke="#BFA77C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M327.5,147.4 C331,144.6 337,144 343.4,146.6 C342,150.6 338,152.8 333.6,152.4 C330.6,152 328.4,150 327.5,147.4 Z" fill="#1E1813"/>
+    <path d="M350.4,146 C352.4,144.6 355,144.6 356.6,146 C356.2,149 354.4,151 352.2,151.2 C351,150 350.4,148 350.4,146 Z" fill="#1E1813"/>
+    <ellipse cx="336.5" cy="148.6" rx="6.4" ry="3.6" fill="url(#boss_eclipse_regent-eye-glow)"/>
+    <ellipse cx="337" cy="148.6" rx="3.4" ry="2.1" fill="#A673F0"/>
+    <ellipse cx="353.6" cy="148" rx="1.9" ry="1.8" fill="#A673F0"/>
+    <ellipse cx="337.4" cy="148.3" rx="1.3" ry="1" fill="#A68BC0"/>
+    <path d="M332,141.5 C335,140 339,140 342.5,141.6" fill="none" stroke="#BFA77C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M346.5,153 C346,158 344.8,163 342.6,168" fill="none" stroke="#2B231D" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <path d="M331,155.5 C330.4,161 330.6,166 332,171" fill="none" stroke="#A57A33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="332.2" cy="173.2" r="1.6" fill="#A57A33"/>
+    <path d="M321.6,132 C319.8,148 319.8,164 321.6,178" fill="none" stroke="#EEE4CC" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M289,138 L289,124 L291,123.79 Q293.2,119.9 293,112 Q294.8,119.47 299,122.95 L303,122.53 Q306.2,116.52 307,106.5 Q308.8,115.99 313,121.48 L317,121.06 Q320.2,114.03 321,103 Q322.8,113.5 327,120.01 L331,119.59 Q335.2,111.55 337,99.5 Q338.8,110.91 343,118.33 L346,118.02 Q350.2,114.76 352,107.5 Q352.3,114.28 355,117.07 L358,116.75 L358,133 C338,128 308,130 289,138 Z" fill="#A57A33"/>
+    <g clip-path="url(#boss_eclipse_regent-k28)">
+      <path d="M293,112 Q294.8,119.47 299,122.95 L293.6,122.95 Z" fill="#6A4B20"/>
+      <path d="M307,106.5 Q308.8,115.99 313,121.48 L307.6,121.48 Z" fill="#6A4B20"/>
+      <path d="M321,103 Q322.8,113.5 327,120.01 L321.6,120.01 Z" fill="#6A4B20"/>
+      <path d="M337,99.5 Q338.8,110.91 343,118.33 L337.6,118.33 Z" fill="#6A4B20"/>
+      <path d="M352,107.5 Q352.3,114.28 355,117.07 L352.6,117.07 Z" fill="#6A4B20"/>
+      <path d="M289,130 C308,124 338,121 358,125 L358,140 L289,140 Z" fill="#6A4B20"/>
+      <path d="M289,124.5 C308,118.8 338,116 358,119.8 L358,124 C338,120.4 308,123 289,128.6 Z" fill="#D6AC5E"/>
+      <path d="M348,110 L364,110 L364,140 L348,140 Z" fill="#6A4B20" opacity="0.6"/>
+      <path d="M289.6,134 C308,128.5 338,125.4 357.6,129" fill="none" stroke="#1E1813" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <ellipse cx="337" cy="126.6" rx="3.6" ry="3.2" fill="#2D1F3A" stroke="#1E1813" stroke-width="2" paint-order="stroke"/>
+    <ellipse cx="337.8" cy="126" rx="2" ry="1.8" fill="#A673F0"/>
+    <circle cx="300" cy="130.04" r="1.5" fill="#4D3466"/>
+    <circle cx="313" cy="128.68" r="1.5" fill="#4D3466"/>
+    <circle cx="324" cy="127.53" r="1.5" fill="#4D3466"/>
+    <circle cx="348" cy="125.01" r="1.5" fill="#4D3466"/>
+  </g>
+
+  <!-- ===================== SCEPTRE-BLADE (child of the near arm; drawn along +x, rotated 32 deg down-forward) ===================== -->
+  <g id="part-weapon" data-pivot="304 362" data-parent="arm-front" data-z="45" data-grip="304 362">
+    <g transform="translate(304 362) rotate(32)">
+      <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+        <path d="M-88,-4.6 L36,-4.6 L36,4.6 L-88,4.6 Z"/>
+        <path d="M-94,-7.5 L-84,-6 L-84,6 L-94,7.5 Z"/>
+        <path d="M-118,0 C-118,-8 -112,-13 -104,-13 C-96,-13 -90,-8 -90,0 C-90,8 -96,13 -104,13 C-112,13 -118,8 -118,0 Z"/>
+        <path d="M50,-9 C110,-9.5 180,-8 230,-5 C246,-3.8 258,-2 270,0 C258,2 246,3.8 230,5 C180,8 110,9.5 50,9 Z"/>
+        <path d="M51.71,8.31 L62.17,9.18 L54.16,2.4 Z"/>
+        <path d="M42.4,14.16 L49.18,22.17 L48.31,11.71 Z"/>
+        <path d="M31.69,11.71 L30.82,22.17 L37.6,14.16 Z"/>
+        <path d="M25.84,2.4 L17.83,9.18 L28.29,8.31 Z"/>
+        <path d="M28.29,-8.31 L17.83,-9.18 L25.84,-2.4 Z"/>
+        <path d="M37.6,-14.16 L30.82,-22.17 L31.69,-11.71 Z"/>
+        <path d="M48.31,-11.71 L49.18,-22.17 L42.4,-14.16 Z"/>
+        <path d="M54.16,-2.4 L62.17,-9.18 L51.71,-8.31 Z"/>
+        <path d="M24,0 C24,-9 31,-16 40,-16 C49,-16 56,-9 56,0 C56,9 49,16 40,16 C31,16 24,9 24,0 Z"/>
+      </g>
+      <path d="M-88,-4.6 L36,-4.6 L36,4.6 L-88,4.6 Z" fill="#262B33"/>
+      <g clip-path="url(#boss_eclipse_regent-k29)">
+        <path d="M-90,-6 L40,-6 L40,-1.4 L-90,-1.4 Z" fill="#3E4652"/>
+        <path d="M-86,-3 L34,-3" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M-16,-6 L16,-6 L16,6 L-16,6 Z" fill="#4D3466" stroke="#1E1813" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_eclipse_regent-k30)">
+        <path d="M-14,6 L-8,-6 M-6,6 L0,-6 M2,6 L8,-6 M10,6 L16,-6" fill="none" stroke="#765693" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-18,1.6 L18,1.6 L18,8 L-18,8 Z" fill="#2D1F3A" opacity="0.7"/>
+      </g>
+      <path d="M-66,-6.4 L-58,-6.4 L-58,6.4 L-66,6.4 Z" fill="#A57A33" stroke="#1E1813" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_eclipse_regent-k31)">
+        <path d="M-65,-4.6 L-65,4" fill="none" stroke="#D6AC5E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-67,1.8 L-57,1.8 L-57,8 L-67,8 Z" fill="#6A4B20"/>
+      </g>
+      <path d="M20,-6.4 L28,-6.4 L28,6.4 L20,6.4 Z" fill="#A57A33" stroke="#1E1813" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_eclipse_regent-k32)">
+        <path d="M21,-4.6 L21,4" fill="none" stroke="#D6AC5E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M19,1.8 L29,1.8 L29,8 L19,8 Z" fill="#6A4B20"/>
+      </g>
+      <path d="M-94,-7.5 L-84,-6 L-84,6 L-94,7.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <path d="M-118,0 C-118,-8 -112,-13 -104,-13 C-96,-13 -90,-8 -90,0 C-90,8 -96,13 -104,13 C-112,13 -118,8 -118,0 Z" fill="#2D1F3A"/>
+      <g clip-path="url(#boss_eclipse_regent-k33)">
+        <path d="M-112,-4 C-110,-10 -104,-12 -99,-11 C-104,-9 -108,-6 -109,-1 Z" fill="#765693"/>
+        <path d="M-96,-8 C-91,-3 -91,5 -96,9 C-94,4 -94,-3 -96,-8 Z" fill="#A673F0"/>
+      </g>
+      <path d="M50,-9 C110,-9.5 180,-8 230,-5 C246,-3.8 258,-2 270,0 C258,2 246,3.8 230,5 C180,8 110,9.5 50,9 Z" fill="#3E4652"/>
+      <g clip-path="url(#boss_eclipse_regent-k34)">
+        <path d="M48,-10 C110,-10.5 180,-9 230,-6 C246,-4.8 258,-3 272,0 L48,0 Z" fill="#66717E"/>
+        <path d="M48,-10 C110,-10.5 180,-9 230,-6 C246,-4.8 258,-3 272,0 L230,-2.6 C180,-5.4 110,-6.2 48,-6.2 Z" fill="#98A3AE"/>
+        <path d="M56,-8 C120,-8.4 190,-7 238,-3.6" fill="none" stroke="#D2D9DE" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M48,0 C110,0 180,0 272,0 L230,5 C180,8 110,9.5 48,9 Z" fill="#262B33" opacity="0.6"/>
+        <path d="M60,0 L214,0" fill="none" stroke="#A673F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+        <path d="M60,0 L214,0" fill="none" stroke="#A68BC0" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M51.71,8.31 L62.17,9.18 L54.16,2.4 Z" fill="#A57A33"/>
+      <path d="M42.4,14.16 L49.18,22.17 L48.31,11.71 Z" fill="#A57A33"/>
+      <path d="M31.69,11.71 L30.82,22.17 L37.6,14.16 Z" fill="#A57A33"/>
+      <path d="M25.84,2.4 L17.83,9.18 L28.29,8.31 Z" fill="#A57A33"/>
+      <path d="M28.29,-8.31 L17.83,-9.18 L25.84,-2.4 Z" fill="#A57A33"/>
+      <path d="M37.6,-14.16 L30.82,-22.17 L31.69,-11.71 Z" fill="#A57A33"/>
+      <path d="M48.31,-11.71 L49.18,-22.17 L42.4,-14.16 Z" fill="#A57A33"/>
+      <path d="M54.16,-2.4 L62.17,-9.18 L51.71,-8.31 Z" fill="#A57A33"/>
+      <path d="M24,0 C24,-9 31,-16 40,-16 C49,-16 56,-9 56,0 C56,9 49,16 40,16 C31,16 24,9 24,0 Z" fill="#A57A33"/>
+      <g clip-path="url(#boss_eclipse_regent-k35)">
+        <path d="M28,-2 C29,-9 35,-12.5 41,-12.4 C35,-10 31,-6.5 30.4,-1 Z" fill="#D6AC5E"/>
+        <path d="M54,1 C53,9 47,14 39,14 L54,16 Z" fill="#6A4B20"/>
+      </g>
+      <circle cx="40" cy="0" r="10.6" fill="#2D1F3A"/>
+      <circle cx="40" cy="0" r="9" fill="none" stroke="#A673F0" stroke-width="1.6" opacity="0.9"/>
+      <path d="M43.6,-7.6 C49.4,-4 49.4,4 43.6,7.6 C45.6,2.8 45.6,-2.8 43.6,-7.6 Z" fill="#F4D57E"/>
+    </g>
+  </g>
+
+  <!-- ===================== NEAR ARM (hanging sleeve, blackened plate, gauntlet, spiked pauldron) ===================== -->
+  <g id="part-arm-front" data-pivot="272 226" data-parent="torso" data-z="50" data-hand="304 362">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M252,232 C247,260 244,290 243,318 C242,332 244,344 250,352 C258,346 266,336 274,326 C283,314 289,298 292,280 L290,236 Z"/>
+      <path d="M256,240 C254,258 255,276 258,294 L286,294 C289,276 290,258 289,240 Z"/>
+      <path d="M262,310 C268,302 280,298 288,300 C294,314 300,328 308,342 L294,354 C284,340 272,326 262,310 Z"/>
+      <path d="M297.8,349.28 Q301.24,343.77 306.75,347.21 L316.08,353.04 Q321.6,356.49 318.15,362 L310.2,374.72 Q306.76,380.23 301.25,376.79 L291.92,370.96 Q286.4,367.51 289.85,362 Z"/>
+      <path d="M284,349 L304,336.5 C308,339 311,343 312,347 L291.6,360.4 C288,357 285.4,353 284,349 Z"/>
+      <path d="M262,298 C255,296 249,304 252,314 C256,315 260,314 263,312 Z"/>
+      <path d="M258,296 C264,288 284,288 290,296 C294,304 290,316 282,320 C272,324 262,320 258,312 C256,307 256,301 258,296 Z"/>
+      <path d="M232,256 C252,260 276,264 298,268 C296,275 292,279 287,281 C270,279 252,276 236,273 C234,268 232,262 232,256 Z"/>
+      <path d="M228,238 C252,242 280,246 306,252 C305,260 301,266 295,269 C274,266 252,262 232,259 C229,252 228,245 228,238 Z"/>
+      <path d="M238,216 C225.5,203.0 218,193 219,186 C227,192 245.5,192.5 260,203 Z"/>
+      <path d="M257,204 C247.0,192.5 242,184 243,177 C251,183 269.5,185.0 284,197 Z"/>
+      <path d="M228,240 C224,218 238,198 264,194 C290,190 308,202 312,220 C314,232 310,244 302,252 C278,248 252,244 228,240 Z"/>
+    </g>
+    <path d="M252,232 C247,260 244,290 243,318 C242,332 244,344 250,352 C258,346 266,336 274,326 C283,314 289,298 292,280 L290,236 Z" fill="#4D3466"/>
+    <g clip-path="url(#boss_eclipse_regent-k36)">
+      <path d="M252,232 C247,260 244,290 243,318 C242,332 244,344 250,352 L256,346 C252,330 252,300 257,232 Z" fill="#765693"/>
+      <path d="M268,330 C278,318 286,300 290,280 L298,280 L298,340 Z" fill="#2D1F3A"/>
+      <path d="M263,246 C259,276 256,306 254,340" fill="none" stroke="#2D1F3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M245,336 C246,342 247.5,347 250,350.5 C257,345 265,336 272,328" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M256,240 C254,258 255,276 258,294 L286,294 C289,276 290,258 289,240 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_eclipse_regent-k37)">
+      <path d="M276,236 C279,256 279,276 276,298 L292,298 L292,236 Z" fill="#262B33"/>
+    </g>
+    <path d="M262,310 C268,302 280,298 288,300 C294,314 300,328 308,342 L294,354 C284,340 272,326 262,310 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_eclipse_regent-k38)">
+      <path d="M282,298 C289,312 296,326 302,346 L314,340 L294,296 Z" fill="#262B33"/>
+      <path d="M266,312 C272,322 279,332 287,342" fill="none" stroke="#98A3AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M268.6,306 C274,302 280,300.5 286,301" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M297.8,349.28 Q301.24,343.77 306.75,347.21 L316.08,353.04 Q321.6,356.49 318.15,362 L310.2,374.72 Q306.76,380.23 301.25,376.79 L291.92,370.96 Q286.4,367.51 289.85,362 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k39)">
+      <path d="M318,352 L326,366 L312,378 L302,376 C310,372 316,364 318,352 Z" fill="#262B33"/>
+      <path d="M296.6,351.2 L315.6,363" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M293.6,357.4 L312.4,369.2" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M291,364 L309,375.4" fill="none" stroke="#1E1813" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M292,354 C295,350 299,348 304,348" fill="none" stroke="#98A3AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M294,350 C298,346 306,346 310,350 C312,353 310,356 306,356 L296,357 C293,356 292.5,353 294,350 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k40)">
+      <path d="M296,350.5 C299,349 303,348.8 306.5,349.6" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M284,349 L304,336.5 C308,339 311,343 312,347 L291.6,360.4 C288,357 285.4,353 284,349 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k41)">
+      <path d="M286,349.6 L304.4,338.6" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M262,298 C255,296 249,304 252,314 C256,315 260,314 263,312 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M258,296 C264,288 284,288 290,296 C294,304 290,316 282,320 C272,324 262,320 258,312 C256,307 256,301 258,296 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k42)">
+      <path d="M260.6,300 C263,293 270,290.5 277,291 C270,293.5 265.5,297 263.5,303 Z" fill="#98A3AE"/>
+      <path d="M294,302 C293,313 287,320 276,322 L296,326 Z" fill="#262B33"/>
+    </g>
+    <circle cx="274" cy="305" r="2.4" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M232,256 C252,260 276,264 298,268 C296,275 292,279 287,281 C270,279 252,276 236,273 C234,268 232,262 232,256 Z" fill="#262B33" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k43)">
+      <path d="M234,259.5 C254,263 276,267 296,270.5" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M228,238 C252,242 280,246 306,252 C305,260 301,266 295,269 C274,266 252,262 232,259 C229,252 228,245 228,238 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k44)">
+      <path d="M229.6,241.6 C254,245.5 280,249.5 304,255" fill="none" stroke="#A57A33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M228,252 C252,256 280,260 306,265 L306,272 L228,272 Z" fill="#262B33"/>
+    </g>
+    <path d="M238,216 C225.5,203.0 218,193 219,186 C227,192 245.5,192.5 260,203 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k45)">
+      <path d="M219,186 C227,192 245.5,192.5 260,203 L256,213 C241.5,200.5 225,196 219,186 Z" fill="#262B33"/>
+      <path d="M240,214 C227.5,202.0 219.6,193 220,188.4" fill="none" stroke="#66717E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M221,187.4 C228,192.6 245.5,194.1 259,204.2" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M257,204 C247.0,192.5 242,184 243,177 C251,183 269.5,185.0 284,197 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k46)">
+      <path d="M243,177 C251,183 269.5,185.0 284,197 L280,207 C265.5,193.0 249,187 243,177 Z" fill="#262B33"/>
+      <path d="M259,202 C249.0,191.5 243.6,184 244,179.4" fill="none" stroke="#66717E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M245,178.4 C252,183.6 269.5,186.6 283,198.2" fill="none" stroke="#A57A33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M228,240 C224,218 238,198 264,194 C290,190 308,202 312,220 C314,232 310,244 302,252 C278,248 252,244 228,240 Z" fill="url(#boss_eclipse_regent-pauldron-grad)" stroke="#1E1813" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_eclipse_regent-k47)">
+      <path d="M233,232 C232,218 241,206 257,201 C250,208 245,215 243,224 C240,219 236,224 236,232 Z" fill="#98A3AE"/>
+      <path d="M237,222 C238,214 243,208 250,204.5 C246,210 244,215 243.4,220 Z" fill="#D2D9DE"/>
+      <path d="M316,218 C316,234 310,247 298,254 L320,258 Z" fill="#1E1813" opacity="0.7"/>
+      <path d="M231,233 C256,236 282,240 307,245" fill="none" stroke="#A57A33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M232,228.4 C256,231.6 282,235.4 308,240" fill="none" stroke="#6A4B20" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="246" cy="238" r="2.4" fill="#4D3466" stroke="#1E1813" stroke-width="1.6" paint-order="stroke"/>
+    <circle cx="246.6" cy="237.4" r="0.9" fill="#A673F0"/>
+    <circle cx="270" cy="241.4" r="2.4" fill="#4D3466" stroke="#1E1813" stroke-width="1.6" paint-order="stroke"/>
+    <circle cx="270.6" cy="240.8" r="0.9" fill="#A673F0"/>
+    <circle cx="294" cy="245.4" r="2.4" fill="#4D3466" stroke="#1E1813" stroke-width="1.6" paint-order="stroke"/>
+    <circle cx="294.6" cy="244.8" r="0.9" fill="#A673F0"/>
+  </g>
+</svg>

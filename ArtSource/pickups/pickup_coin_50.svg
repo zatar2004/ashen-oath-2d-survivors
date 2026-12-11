@@ -1,0 +1,87 @@
+<!-- pickup_coin_50 : coins, value 50. A plump leather coin pouch, its drawstring neck loosened so a heap
+     of brass coins swells out of the mouth, with more coins spilled on the ground to the lower right
+     (two flat, one rolling upright). Leather lit upper-left (leather_400), shadowed lower-right
+     (earth_800) with soft crease lines; rope tie in earth_200 / parchment_500.
+     Outline: ink 2 px visible (stroke-width 4) as one silhouette layer under the fills; interior lines
+     are thin local darks (earth_800 on leather, brass_700 on coins).
+     palette: ink #1E1813, earth_800 #3A2D22, earth_200 #8E7356, parchment_500 #BFA77C,
+              leather_600 #643F28, leather_400 #8E5E3B, brass_700 #6A4B20, brass_500 #A57A33,
+              brass_300 #D6AC5E, sun_gold #F4D57E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" data-asset="pickup_coin_50">
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="4" stroke-linejoin="round">
+    <path d="M23,25 C15,29 9,38.5 10,48.5 C11,58.5 20,63.5 31,63.5 C43,63.5 52,58.5 53,48.5 C54,38.5 47,29.5 40.5,25 Z"/>
+    <path d="M23,22.5 C19,20 18,15 21.5,13 C23,12 24.5,11.8 25.5,12 C27,7.5 37,6.5 39.5,11.6 C41.5,11.4 43,12.6 43.6,14 C45.5,16.5 43.5,20.5 40.5,22.5 L40.8,27.4 C36,29.4 27,29.4 22.4,27.4 Z"/>
+    <path d="M45,60 A6.5,3.6 0 0 1 58,60 L58,62 A6.5,3.6 0 0 1 45,62 Z"/>
+    <path d="M54.5,55.5 A6.5,3.6 0 0 1 67.5,55.5 L67.5,57.5 A6.5,3.6 0 0 1 54.5,57.5 Z"/>
+    <path d="M50,64.5 A6.5,3.6 0 0 1 63,64.5 L63,66.5 A6.5,3.6 0 0 1 50,66.5 Z"/>
+    <path transform="translate(60 45) rotate(14)" d="M0,-7 L2,-7 A5.5,7 0 0 1 2,7 L0,7 A5.5,7 0 0 1 0,-7 Z"/>
+  </g>
+
+  <!-- ===== pouch body ===== -->
+  <path d="M23,25 C15,29 9,38.5 10,48.5 C11,58.5 20,63.5 31,63.5 C43,63.5 52,58.5 53,48.5 C54,38.5 47,29.5 40.5,25 Z" fill="#643F28"/>
+  <!-- lit upper-left bulge -->
+  <path d="M23,25 C15.5,29 10.5,38 11.2,47.5 C12,52 14.5,54.5 17,54.5 C17.5,45 21,34 31,27.5 C29,26.5 26,25.6 23,25 Z" fill="#8E5E3B"/>
+  <!-- shadow on the lower-right -->
+  <path d="M53,48.5 C52,58.5 43,63.5 31,63.5 C24,63.5 18.5,61.5 15,58 C22,60.5 33,60.5 41,57 C47.5,54 51,47.5 50.5,38.5 C52.4,41.5 53.2,45 53,48.5 Z" fill="#3A2D22" opacity="0.75"/>
+  <!-- creases running down from the gathered neck -->
+  <g fill="none" stroke="#3A2D22" stroke-width="1.1" stroke-linecap="round" opacity="0.8">
+    <path d="M27.5,28 C24,33 22,39 22.5,45"/>
+    <path d="M34,28.5 C35,34 34.5,39 32.5,43"/>
+    <path d="M39.5,27.5 C43,31 45.5,35 46.5,40"/>
+  </g>
+  <path d="M19,33 C17.4,36 16.6,39.5 16.6,43" fill="none" stroke="#8E7356" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- ===== gathered neck + flared lip ===== -->
+  <path d="M23,22.5 C27,24.5 36.5,24.5 40.5,22.5 L40.8,27.4 C36,29.4 27,29.4 22.4,27.4 Z" fill="#643F28"/>
+  <g fill="none" stroke="#3A2D22" stroke-width="0.9" stroke-linecap="round" opacity="0.8">
+    <path d="M26,24 L25.6,28"/><path d="M29.5,24.4 L29.4,28.6"/><path d="M33.5,24.5 L33.7,28.7"/><path d="M37.5,24 L38,28.2"/>
+  </g>
+  <path d="M23,22.5 C19,20 18,15 21.5,13 C24,11.5 27,12.5 28,13.6 C30,11.6 34,11.6 35.5,13.3 C37,12 41,12 43,14 C45.5,16.5 43.5,20.5 40.5,22.5 C36.5,24.5 27,24.5 23,22.5 Z" fill="#8E5E3B"/>
+  <path d="M43,14 C45.5,16.5 43.5,20.5 40.5,22.5 C36.5,24.5 27,24.5 23,22.5 C27.5,22.8 36,22.4 40,20.4 C42.2,19 43.4,16.6 43,14 Z" fill="#643F28"/>
+  <!-- the dark mouth -->
+  <ellipse cx="32" cy="17" rx="8.6" ry="3.9" fill="#3A2D22"/>
+
+  <!-- ===== coins swelling out of the mouth ===== -->
+  <path d="M24.2,17.6 C24.5,13 27,9.6 32,9.4 C37,9.6 39.6,13 39.8,17.6 C35,19.6 29,19.6 24.2,17.6 Z" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8" stroke-linejoin="round"/>
+  <ellipse cx="29" cy="12.6" rx="4.4" ry="2.2" fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.7"/>
+  <ellipse cx="35.2" cy="14" rx="4.2" ry="2.1" fill="#A57A33" stroke="#6A4B20" stroke-width="0.7"/>
+  <ellipse cx="31.6" cy="16.6" rx="4.4" ry="2.2" fill="#D6AC5E" stroke="#6A4B20" stroke-width="0.7"/>
+  <path d="M26,16.4 C25.8,14.2 26.4,12.2 27.6,11" fill="none" stroke="#F4D57E" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- ===== rope tie around the neck ===== -->
+  <path d="M22,24.6 C27,27.4 36.5,27.4 41.4,24.6" fill="none" stroke="#3A2D22" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M22,24.6 C27,27.4 36.5,27.4 41.4,24.6" fill="none" stroke="#8E7356" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M23.5,24.9 C27.5,26.6 32,26.9 36,26.4" fill="none" stroke="#BFA77C" stroke-width="0.9" stroke-linecap="round"/>
+  <!-- knot and dangling ends on the left -->
+  <circle cx="22.4" cy="25.4" r="2.4" fill="#8E7356" stroke="#3A2D22" stroke-width="1"/>
+  <path d="M21.4,27 C19.6,30 18.4,32.5 18.8,35.4" fill="none" stroke="#3A2D22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M21.4,27 C19.6,30 18.4,32.5 18.8,35.4" fill="none" stroke="#8E7356" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M23.4,27.4 C23.4,30.4 24.4,32.6 26,34.4" fill="none" stroke="#3A2D22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M23.4,27.4 C23.4,30.4 24.4,32.6 26,34.4" fill="none" stroke="#8E7356" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- ===== spilled coins ===== -->
+  <g transform="translate(60 45) rotate(14)">
+    <path d="M0,-7 L2,-7 A5.5,7 0 0 1 2,7 L0,7 A5.5,7 0 0 1 0,-7 Z" fill="#6A4B20"/>
+    <ellipse cx="0" cy="0" rx="5.5" ry="7" fill="#A57A33"/>
+    <path d="M-4.8,3.5 A5.5,7 0 0 1 4.2,-4.5 L3.4,-3.7 A4.4,5.8 0 0 0 -3.8,2.9 Z" fill="#D6AC5E"/>
+    <ellipse cx="0" cy="0" rx="2.4" ry="3" fill="none" stroke="#6A4B20" stroke-width="0.8"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M54.5,55.5 A6.5,3.6 0 0 0 67.5,55.5 L67.5,57.5 A6.5,3.6 0 0 1 54.5,57.5 Z" fill="#6A4B20"/>
+    <ellipse cx="61" cy="55.5" rx="6.5" ry="3.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8"/>
+    <path d="M55.6,55.9 A5.6,2.9 0 0 1 65.4,53 A7.4,4.6 0 0 0 55.6,55.9 Z" fill="#D6AC5E"/>
+
+    <path d="M45,60 A6.5,3.6 0 0 0 58,60 L58,62 A6.5,3.6 0 0 1 45,62 Z" fill="#6A4B20"/>
+    <ellipse cx="51.5" cy="60" rx="6.5" ry="3.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8"/>
+    <path d="M46.1,60.4 A5.6,2.9 0 0 1 55.9,57.5 A7.4,4.6 0 0 0 46.1,60.4 Z" fill="#D6AC5E"/>
+
+    <path d="M50,64.5 A6.5,3.6 0 0 0 63,64.5 L63,66.5 A6.5,3.6 0 0 1 50,66.5 Z" fill="#6A4B20"/>
+    <ellipse cx="56.5" cy="64.5" rx="6.5" ry="3.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.8"/>
+    <path d="M51.1,64.9 A5.6,2.9 0 0 1 60.9,62 A7.4,4.6 0 0 0 51.1,64.9 Z" fill="#D6AC5E"/>
+  </g>
+
+  <!-- glints -->
+  <path d="M30,4.6 C30.3,6.6 30.8,7.1 32.8,7.5 C30.8,7.9 30.3,8.4 30,10.4 C29.7,8.4 29.2,7.9 27.2,7.5 C29.2,7.1 29.7,6.6 30,4.6 Z" fill="#F4D57E"/>
+  <path d="M57.2,39 C57.45,40.6 57.9,41 59.5,41.3 C57.9,41.6 57.45,42 57.2,43.6 C56.95,42 56.5,41.6 54.9,41.3 C56.5,41 56.95,40.6 57.2,39 Z" fill="#F4D57E"/>
+</svg>

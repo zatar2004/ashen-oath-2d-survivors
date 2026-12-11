@@ -1,0 +1,167 @@
+{
+  "asset": "hero_eclipse_warden",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "cape",
+      "parent": "torso",
+      "z": 0,
+      "sprite": "hero_eclipse_warden__cape.png",
+      "pivotCanvas": [
+        127.0,
+        86.0
+      ],
+      "pivot": [
+        0.627906976744186,
+        0.9060402684563759
+      ],
+      "size": [
+        86,
+        149
+      ]
+    },
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "hero_eclipse_warden__arm-back.png",
+      "pivotCanvas": [
+        149.0,
+        90.0
+      ],
+      "pivot": [
+        0.4594594594594595,
+        0.7934782608695652
+      ],
+      "size": [
+        37,
+        92
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "hero_eclipse_warden__leg-back.png",
+      "pivotCanvas": [
+        138.0,
+        145.0
+      ],
+      "pivot": [
+        0.4186046511627907,
+        0.8585858585858586
+      ],
+      "size": [
+        43,
+        99
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "hero_eclipse_warden__leg-front.png",
+      "pivotCanvas": [
+        117.0,
+        146.0
+      ],
+      "pivot": [
+        0.4090909090909091,
+        0.85
+      ],
+      "size": [
+        44,
+        100
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "hero_eclipse_warden__torso.png",
+      "pivotCanvas": [
+        128.0,
+        146.0
+      ],
+      "pivot": [
+        0.47058823529411764,
+        0.30327868852459017
+      ],
+      "size": [
+        68,
+        122
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "hero_eclipse_warden__head.png",
+      "pivotCanvas": [
+        128.0,
+        75.0
+      ],
+      "pivot": [
+        0.5373134328358209,
+        0.19402985074626866
+      ],
+      "size": [
+        67,
+        67
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "hero_eclipse_warden__weapon.png",
+      "pivotCanvas": [
+        120.0,
+        150.0
+      ],
+      "pivot": [
+        0.2839506172839506,
+        0.7
+      ],
+      "size": [
+        81,
+        60
+      ],
+      "grip": [
+        120.0,
+        150.0
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "hero_eclipse_warden__arm-front.png",
+      "pivotCanvas": [
+        106.0,
+        90.0
+      ],
+      "pivot": [
+        0.4166666666666667,
+        0.7934782608695652
+      ],
+      "size": [
+        48,
+        92
+      ],
+      "hand": [
+        120.0,
+        150.0
+      ]
+    }
+  ]
+}

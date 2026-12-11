@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf73940fa2f61214a921298c46b5e716, type: 3}
+  m_Name: eclipse_regent
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Data.BossDefinition
+  id: eclipse_regent
+  nameKey: boss.eclipse_regent.name
+  titleKey: boss.eclipse_regent.title
+  rig: {fileID: 11400000, guid: 3aabf5acdfe1e8a48bbe5dc1dbab5b7b, type: 2}
+  visualScale: 1
+  maxHealth: 12000
+  moveSpeed: 2.49
+  bodyRadius: 0.9
+  hurtRadius: 1.2
+  aimHeight: 1.75
+  knockbackResistance: 0.92
+  contactDamage: 20
+  contactCooldown: 1
+  attacks:
+  - type: 1
+    weight: 1
+    cooldown: 3.5
+    minRange: 4
+    maxRange: 99
+    windup: 0.9
+    recovery: 1
+    duration: 2.5
+    chargeSpeed: 14.940001
+    chargeDistance: 8.715
+    chargeWidth: 2
+    chargeDamage: 20
+    lockDirectionAt: 0.45
+    projectileCount: 7
+    spreadDegrees: 60
+    volleys: 1
+    volleyInterval: 0.3
+    projectile:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    flaskCount: 3
+    flaskFlightTime: 1.1
+    flaskRadius: 1.5
+    flaskDamage: 15
+    fragments: 6
+    flaskScatter: 2.5
+    fragment:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    arms: 4
+    rotationSpeed: 90
+    fireInterval: 0.12
+  - type: 2
+    weight: 1.2
+    cooldown: 3
+    minRange: 3.5
+    maxRange: 12
+    windup: 0.7
+    recovery: 0.6
+    duration: 2.5
+    chargeSpeed: 12
+    chargeDistance: 9
+    chargeWidth: 1.4
+    chargeDamage: 20
+    lockDirectionAt: 0.6
+    projectileCount: 5
+    spreadDegrees: 45
+    volleys: 2
+    volleyInterval: 0.8
+    projectile:
+      sprite: {fileID: 21300000, guid: 19cc5d4216cc05840a6f49eb69474fd7, type: 3}
+      speed: 8
+      damage: 10
+      lifetime: 0.95
+      radius: 0.22
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1.3
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    flaskCount: 3
+    flaskFlightTime: 1.1
+    flaskRadius: 1.5
+    flaskDamage: 15
+    fragments: 6
+    flaskScatter: 2.5
+    fragment:
+      sprite: {fileID: 0}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    arms: 4
+    rotationSpeed: 90
+    fireInterval: 0.12
+  - type: 3
+    weight: 1
+    cooldown: 4.5
+    minRange: 4
+    maxRange: 99
+    windup: 0.55
+    recovery: 0.6
+    duration: 2.5
+    chargeSpeed: 12
+    chargeDistance: 9
+    chargeWidth: 1.4
+    chargeDamage: 20
+    lockDirectionAt: 0.7
+    projectileCount: 7
+    spreadDegrees: 60
+    volleys: 1
+    volleyInterval: 0.3
+    projectile:
+      sprite: {fileID: 21300000, guid: 61643b86f6357164aa3c4329f3cee2ac, type: 3}
+      speed: 6
+      damage: 5
+      lifetime: 4
+      radius: 0.18
+      pierce: 0
+      spinDegreesPerSecond: 420
+      visualScale: 1.2
+      alignToVelocity: 0
+      hitSound: {fileID: 11400000, guid: 9de842cdd15688b43b5688f7765f989c, type: 2}
+    flaskCount: 3
+    flaskFlightTime: 1.25
+    flaskRadius: 1.4
+    flaskDamage: 10
+    fragments: 8
+    flaskScatter: 2.5
+    fragment:
+      sprite: {fileID: 21300000, guid: 22a5db9d9dc85674ebea1bfb4c259a95, type: 3}
+      speed: 6.5
+      damage: 6
+      lifetime: 0.6
+      radius: 0.16
+      pierce: 0
+      spinDegreesPerSecond: 0
+      visualScale: 1.3
+      alignToVelocity: 1
+      hitSound: {fileID: 0}
+    arms: 4
+    rotationSpeed: 90
+    fireInterval: 0.12
+  idleBetweenAttacks: 0.35
+  reward:
+    entries:
+    - type: 1
+      value: 50
+      consumable: {fileID: 0}
+      chest: {fileID: 0}
+      weight: 100
+    rolls: 1
+  rewardChest: {fileID: 11400000, guid: 38efe068c56b0d24bb8cdafbaaddaaf4, type: 2}
+  rewardCoins: 50
+  arrivalSound: {fileID: 11400000, guid: bb1a7fd64bc20a44a9318d6309e8993c, type: 2}
+  attackSound: {fileID: 11400000, guid: 114b2d09b81b15b469441e27c474ada1, type: 2}
+  deathSound: {fileID: 11400000, guid: 49f3b115be7aa7c468611144302fdbb0, type: 2}

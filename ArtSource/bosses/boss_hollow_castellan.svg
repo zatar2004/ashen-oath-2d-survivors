@@ -1,0 +1,609 @@
+<!-- boss_hollow_castellan : THE HOLLOW CASTELLAN, miniboss. Articulated humanoid rig master, 512 canvas, faces screen-right.
+     An empty suit of castle-warden plate driven by darkness: tall great helm with a battlement crown and a black T-visor
+     holding a faint eclipse-violet glow, massive layered pauldrons with a raised neck guard, a tower-shield breastplate
+     (rim, keel, embossed keep), a chain baldric, warden keys, torn crimson tabard and half-cape, iron poleaxe.
+     Proportion skeleton (ART_BIBLE 6.1, boss ~6 heads, heavy): battlement tops 88 (height 360), helm top 97, visor 113-124,
+     helm rim 146-161, gorget 148-186, pauldron tops 134-148, shoulder joints y 180-182, chest 205 (w 104),
+     belt 262-286, breastplate point 308, hips / faulds 280-322 (w 116), knees 360-388, ankles 424-430, soles 446-448.
+     Widths: helm 72, shoulders incl. pauldrons 180, waist 96, feet 60. Ground anchor 256 448.
+     Joints: neck 258 156, near shoulder 212 182, far shoulder 300 180, near hip 234 300, far hip 276 298,
+     hand/grip 247 307 (poleaxe tilted 36 deg forward, head beside the helm).
+     Construction: one ink underlay per part (stroke 9 = 4.5 px visible; weapon stroke 7); plates separated by
+     1.75 px iron_900 lines. Light from the upper left; far arm and far leg one ramp step darker.
+     palette: ink #1E1813, iron_900 #262B33, shadow_deep #2B231D, violet_800 #2D1F3A, earth_800 #3A2D22
+               iron_700 #3E4652, violet_600 #4D3466, crimson_800 #4E1717, earth_600 #56412F, leather_600 #643F28
+               steel_500 #66717E, brass_700 #6A4B20, earth_400 #725840, violet_400 #765693, crimson_600 #7E2622
+               leather_400 #8E5E3B, steel_300 #98A3AE, brass_500 #A57A33, eclipse_400 #A673F0, violet_200 #A68BC0
+               crimson_400 #B03E33, steel_100 #D2D9DE, brass_300 #D6AC5E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"
+     data-asset="boss_hollow_castellan" data-anchor="256 448" data-rig="humanoid">
+  <defs>
+    <linearGradient id="boss_hollow_castellan-cape-grad" gradientUnits="userSpaceOnUse" x1="180" y1="180" x2="240" y2="370"><stop offset="0" stop-color="#7E2622"/><stop offset="1" stop-color="#4E1717"/></linearGradient>
+    <clipPath id="boss_hollow_castellan-k1"><path d="M232,164 C214,163 198,171 191,186 C185,214 179,250 173,288 C169,316 163,342 155,368 C159,371 163,370 167,366 L172,382 C176,377 181,372 186,369 L193,386 C197,380 203,374 208,371 L216,384 C220,377 224,371 228,366 L272,350 L288,190 C278,172 256,163 232,164 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k2"><path d="M302,192 C300,210 302,228 305,246 L331,246 C334,228 335,210 334,192 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k3"><path d="M306,258 C312,254 324,254 332,258 C334,270 334,282 333,292 L312,294 C309,282 307,270 306,258 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k4"><path d="M304,242 C308,236 326,235 332,242 C336,249 334,258 327,262 C319,266 309,264 305,258 C302,253 302,247 304,242 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k5"><path d="M311,298 C316,295 330,294 336,298 C341,303 341,313 337,318 C332,322 318,322 313,318 C308,313 308,303 311,298 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k6"><path d="M308,285 L336,282 C338,287 338,293 337,298 L310,301 C308,296 307.5,290 308,285 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k7"><path d="M288,204 C302,206 316,208 329,211 C327,217 324,221 320,223 C310,221 300,220 292,219 C290,214 288,209 288,204 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k8"><path d="M284,190 C300,192 318,195 335,199 C334,206 331,211 327,214 C314,211 300,209 288,208 C285,202 284,196 284,190 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k9"><path d="M282,170 C284,154 298,146 314,146 C330,147 342,158 342,174 C342,186 338,196 332,202 C318,198 300,196 284,194 C281,186 281,178 282,170 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k10"><path d="M258,284 C262,279 292,278 297,283 C299,308 297,334 293,362 L263,364 C260,336 258,310 258,284 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k11"><path d="M264,380 L296,380 C298,396 297,412 294,428 L270,428 C266,412 263,396 264,380 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k12"><path d="M266,422 L294,422 C302,426 310,432 316,436 C322,438 325,442 323,446 L264,446 C261,444 261,436 262,430 C263,426 264,424 266,422 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k13"><path d="M260,360 C265,352 290,351 298,358 C303,366 302,378 294,384 C285,390 268,389 262,382 C258,376 258,366 260,360 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k14"><path d="M212,286 C216,280 254,279 258,284 C258,310 256,336 252,364 L218,366 C215,338 213,312 212,286 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k15"><path d="M220,382 L254,382 C256,398 255,414 252,430 L226,430 C221,414 218,398 220,382 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k16"><path d="M222,424 L252,424 C260,428 268,434 275,438 C281,440 284,444 282,448 L220,448 C217,446 217,438 218,432 C219,428 220,426 222,424 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k17"><path d="M221,421 C231,419.5 242,419.5 253,421 L253.6,429.5 C242,428 231,428 220.6,429.5 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k18"><path d="M218,364 C207,360 200,370 203,382 C209,383 214,382 219,380 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k19"><path d="M214,362 C220,352 248,351 256,360 C261,368 259,382 250,388 C240,394 222,392 216,385 C212,379 212,369 214,362 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k20"><path d="M202,292 L318,290 L321,330 Q315.96,336.39 310.92,330.78 Q305.88,337.15 300.83,331.5 Q295.79,337.83 290.75,332.12 Q285.71,338.38 280.67,332.6 Q275.62,338.77 270.58,332.9 Q265.54,338.97 260.5,333 Q255.46,338.97 250.42,332.9 Q245.38,338.77 240.33,332.6 Q235.29,338.38 230.25,332.12 Q225.21,337.83 220.17,331.5 Q215.12,337.15 210.08,330.78 Q205.04,336.39 200,330 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k21"><path d="M203,304 C236,312 288,312 320,302 L322,320 C290,330 236,330 201,322 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k22"><path d="M204,292 C236,300 288,300 318,290 L320,308 C288,318 236,318 202,310 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k23"><path d="M206,280 C236,288 288,288 316,278 L318,296 C288,306 236,306 204,298 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k24"><path d="M240,270 L298,268 C300,292 303,318 308,346 L301,362 L296,352 L290,370 L284,356 L276,366 L270,354 L262,372 L256,358 L249,368 L244,354 L238,362 L235,350 C234,330 236,300 240,270 Z"/></clipPath>
+    <linearGradient id="boss_hollow_castellan-plate-grad" gradientUnits="userSpaceOnUse" x1="222" y1="182" x2="298" y2="292"><stop offset="0" stop-color="#66717E"/><stop offset="1" stop-color="#3E4652"/></linearGradient>
+    <clipPath id="boss_hollow_castellan-k25"><path d="M214,178 C238,172 290,172 312,178 C317,204 317,236 313,262 C309,282 291,298 267,308 C245,300 227,284 219,264 C213,238 211,206 214,178 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k26"><path d="M216,262 C244,271 286,271 314,260 L315.5,276 C287,287 244,287 217.5,278 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k27"><path d="M280,262.5 L297,261.5 C298.6,261.4 299.5,262.3 299.6,264 L300,280.5 C300,282 299.2,283 297.6,283 L281,284 C279.4,284 278.5,283.2 278.5,281.6 L278.4,264.6 C278.4,263.3 279,262.6 280,262.5 Z M283,266.6 L283,279.4 L295.6,278.8 L295.4,266 Z"/></clipPath>
+    <radialGradient id="boss_hollow_castellan-neck-glow" gradientUnits="userSpaceOnUse" cx="283" cy="167" r="24"><stop offset="0" stop-color="#A673F0" stop-opacity="1"/><stop offset="0.55" stop-color="#765693" stop-opacity="0.6"/><stop offset="1" stop-color="#2D1F3A" stop-opacity="0"/></radialGradient>
+    <clipPath id="boss_hollow_castellan-k28"><path d="M227,146 C243,141 275,141 292,146 L298,172 C282,178 240,178 220,172 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k29"><path d="M220,167 C240,174.5 280,174.5 300,166 L303,184 C284,192 236,192 217,184 Z"/></clipPath>
+    <linearGradient id="boss_hollow_castellan-helm-grad" gradientUnits="userSpaceOnUse" x1="226" y1="104" x2="280" y2="158"><stop offset="0" stop-color="#66717E"/><stop offset="1" stop-color="#3E4652"/></linearGradient>
+    <clipPath id="boss_hollow_castellan-k30"><path d="M228,104 C236,99 248,97 260,97 C272,97 283,99 290,103 L293,110 C294.5,124 295,138 294,149 C290,155 280,159 266,160 L250,161 C240,162 230,164 221,168 C219,160 220,152 222.5,145 C221.5,131 222.5,116 228,104 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k31"><path d="M221.5,146 C242,149.5 270,149.5 294,145.5 L294,149 C290,155 280,159 266,160 L250,161 C240,162 230,164 221,168 C219.5,161 220,153 221.5,146 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k32"><path d="M224,107 L224.5,95.5 L235,93.5 L235,91 C235,90 235.6,89.5 236.5,89.4 L244,88.8 C244.8,88.8 245.3,89.3 245.3,90 L245.3,92.8 L252,92.4 L252,89 C252,88.2 252.6,87.8 253.4,87.8 L261.6,87.8 C262.4,87.8 263,88.2 263,89 L263,92.4 L270,92.8 L270,90 C270,89.3 270.5,88.9 271.3,89 L278.8,90.2 C279.6,90.3 280,90.8 280,91.6 L280,94 L290.5,96.4 L292,107 C270,103.5 246,103.5 224,107 Z"/></clipPath>
+    <radialGradient id="boss_hollow_castellan-visor-glow" gradientUnits="userSpaceOnUse" cx="274" cy="119" r="24"><stop offset="0" stop-color="#A673F0" stop-opacity="0.95"/><stop offset="0.55" stop-color="#765693" stop-opacity="0.55"/><stop offset="1" stop-color="#4D3466" stop-opacity="0"/></radialGradient>
+    <clipPath id="boss_hollow_castellan-k33"><path d="M252,114.5 C266,113 282,112.5 294.5,113.5 L294.8,123.5 C290,123.5 285.5,123.6 281.5,123.8 L281.5,144 C279.5,146 273,146 271,144 L271,124 C265,124.2 258,124.6 252.5,125 C250.5,122 250.3,117.5 252,114.5 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k34"><path d="M-5.5,-196 L5.5,-196 L6.3,112 L-6.3,112 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k35"><path d="M-7,-44 L7,-44 L7.2,44 L-7.2,44 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k36"><path d="M-8,-122 L8,-122 L8,-114 L-8,-114 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k37"><path d="M-8,66 L8,66 L8,74 L-8,74 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k38"><path d="M-7.5,106 L7.5,106 L7,124 L3,130 L0,144 L-3,130 L-7,124 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k39"><path d="M-9,-222 L-24,-226 C-32,-224 -40,-218 -46,-210 C-38,-208 -30,-206 -24,-202 L-9,-200 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k40"><path d="M8,-228 C18,-230 30,-238 40,-254 C54,-246 66,-228 69,-208 C70,-190 62,-170 48,-158 C38,-172 24,-184 8,-190 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k41"><path d="M-6.5,-232 L6.5,-232 L4,-260 L0,-292 L-4,-260 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k42"><path d="M-10,-236 L10,-236 L11,-186 L-11,-186 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k43"><path d="M194,196 C192,214 194,232 198,250 L230,250 C233,232 234,214 232,196 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k44"><path d="M202,264 C208,256 219,249 228,248 C234,258 239,268 243,277 C236,283 227,288 220,291 C213,282 207,273 202,264 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k45"><path d="M239.99,293.14 Q243.49,287.08 249.55,290.58 L259.95,296.58 Q266.01,300.08 262.51,306.14 L254.01,320.86 Q250.51,326.92 244.45,323.42 L234.05,317.42 Q227.99,313.92 231.49,307.86 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k46"><path d="M236,300 C240,296 248,296 252,299 C254,302 252,305 248,305 L238,306 C235,305 234.5,302 236,300 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k47"><path d="M219,290.6 L241.6,277.4 C246,280 250,284 251.4,287.8 L223.8,304.2 C221,300 219.5,295 219,290.6 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k48"><path d="M200,246 C190,242 183,252 186,264 C192,266 198,264 203,262 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k49"><path d="M198,244 C204,236 226,236 232,244 C236,252 233,264 224,268 C214,272 202,268 198,260 C196,255 196,249 198,244 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k50"><path d="M172,206 C188,210 212,214 236,220 C234,228 230,233 224,235 C206,232 190,229 177,226 C174,220 172,213 172,206 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k51"><path d="M168,194 C188,197 214,201 242,208 C242,216 238,222 232,225 C212,221 192,218 172,215 C169,209 168,201 168,194 Z"/></clipPath>
+    <linearGradient id="boss_hollow_castellan-pauldron-grad" gradientUnits="userSpaceOnUse" x1="176" y1="158" x2="244" y2="204"><stop offset="0" stop-color="#66717E"/><stop offset="1" stop-color="#3E4652"/></linearGradient>
+    <clipPath id="boss_hollow_castellan-k52"><path d="M168,195 C165,177 178,160 202,155 C226,150 245,158 251,172 C255,183 252,194 245,201 C220,198 194,196 168,195 Z"/></clipPath>
+    <clipPath id="boss_hollow_castellan-k53"><path d="M226,157 C231,148 239,143 247,143 C252,147 254,154 253.5,163 C249,158 240,155 226,157 Z"/></clipPath>
+  </defs>
+  <!-- ground shadow placement reference (not exported as a part) -->
+  <g id="shadow"><ellipse cx="258" cy="447" rx="44" ry="13" fill="#1E1813" opacity="0.35"/></g>
+
+  <!-- ===================== TORN HALF-CAPE (behind everything) ===================== -->
+  <g id="part-cape" data-pivot="236 180" data-parent="torso" data-z="0">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M232,164 C214,163 198,171 191,186 C185,214 179,250 173,288 C169,316 163,342 155,368 C159,371 163,370 167,366 L172,382 C176,377 181,372 186,369 L193,386 C197,380 203,374 208,371 L216,384 C220,377 224,371 228,366 L272,350 L288,190 C278,172 256,163 232,164 Z"/>
+    </g>
+    <path d="M232,164 C214,163 198,171 191,186 C185,214 179,250 173,288 C169,316 163,342 155,368 C159,371 163,370 167,366 L172,382 C176,377 181,372 186,369 L193,386 C197,380 203,374 208,371 L216,384 C220,377 224,371 228,366 L272,350 L288,190 C278,172 256,163 232,164 Z" fill="url(#boss_hollow_castellan-cape-grad)"/>
+    <g clip-path="url(#boss_hollow_castellan-k1)">
+      <path d="M190,190 C183,222 177,258 171,292 C166,322 160,348 152,372 L166,374 C170,346 176,318 181,290 C186,256 191,224 197,194 Z" fill="#4E1717"/>
+      <path d="M199,178 C193,186 190,194 188,204" fill="none" stroke="#B03E33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M205,206 C202,240 196,290 190,368" fill="none" stroke="#4E1717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M222,196 C219,240 216,300 214,370" fill="none" stroke="#4E1717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M196,330 C199,326 203,327 204,331 C203,336 200,340 197,338 C195,336 195,333 196,330 Z" fill="#4E1717"/>
+      <path d="M172,376 C176,371 181,368 186,366" fill="none" stroke="#B03E33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- ===================== FAR ARM (one step darker; wrist shackle with broken chain) ===================== -->
+  <g id="part-arm-back" data-pivot="300 180" data-parent="torso" data-z="5">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M302,192 C300,210 302,228 305,246 L331,246 C334,228 335,210 334,192 Z"/>
+      <path d="M306,258 C312,254 324,254 332,258 C334,270 334,282 333,292 L312,294 C309,282 307,270 306,258 Z"/>
+      <path d="M304,242 C308,236 326,235 332,242 C336,249 334,258 327,262 C319,266 309,264 305,258 C302,253 302,247 304,242 Z"/>
+      <path d="M311,298 C316,295 330,294 336,298 C341,303 341,313 337,318 C332,322 318,322 313,318 C308,313 308,303 311,298 Z"/>
+      <path d="M308,285 L336,282 C338,287 338,293 337,298 L310,301 C308,296 307.5,290 308,285 Z"/>
+      <path d="M288,204 C302,206 316,208 329,211 C327,217 324,221 320,223 C310,221 300,220 292,219 C290,214 288,209 288,204 Z"/>
+      <path d="M284,190 C300,192 318,195 335,199 C334,206 331,211 327,214 C314,211 300,209 288,208 C285,202 284,196 284,190 Z"/>
+      <path d="M282,170 C284,154 298,146 314,146 C330,147 342,158 342,174 C342,186 338,196 332,202 C318,198 300,196 284,194 C281,186 281,178 282,170 Z"/>
+    </g>
+    <path d="M302,192 C300,210 302,228 305,246 L331,246 C334,228 335,210 334,192 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_hollow_castellan-k2)">
+      <path d="M323,186 C326,206 326,228 323,250 L340,250 L340,186 Z" fill="#262B33"/>
+      <path d="M334,192 C335,210 334,228 331,246" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M306,258 C312,254 324,254 332,258 C334,270 334,282 333,292 L312,294 C309,282 307,270 306,258 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k3)">
+      <path d="M324,252 C327,266 328,280 327,296 L340,296 L340,252 Z" fill="#262B33"/>
+      <path d="M309,262 C310,272 311,282 313,290" fill="none" stroke="#66717E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M304,242 C308,236 326,235 332,242 C336,249 334,258 327,262 C319,266 309,264 305,258 C302,253 302,247 304,242 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k4)">
+      <path d="M336,248 C335,257 330,263 320,265 L338,270 Z" fill="#262B33"/>
+      <path d="M307,245 C310,240 316,238.5 322,239" fill="none" stroke="#66717E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="318" cy="251" r="2" fill="#6A4B20"/>
+    <path d="M311,298 C316,295 330,294 336,298 C341,303 341,313 337,318 C332,322 318,322 313,318 C308,313 308,303 311,298 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k5)">
+      <path d="M342,304 C341,314 335,321 324,322 L344,326 Z" fill="#262B33"/>
+      <path d="M333,300 C335,305 335,311 332,316" fill="none" stroke="#262B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M313,302 C316,299 320,298 325,298" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M336,298 C341,303 341,313 337,318" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M308,285 L336,282 C338,287 338,293 337,298 L310,301 C308,296 307.5,290 308,285 Z" fill="#262B33" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k6)">
+      <path d="M309.5,287.5 L335.5,284.6" fill="none" stroke="#66717E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="322" cy="292" r="2" fill="#3E4652"/>
+    <ellipse cx="322" cy="300" rx="5" ry="3" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(108.25 322 300)"/>
+    <rect x="312.06" y="307.24" width="13" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(101.53 318.56 310.44)"/>
+    <ellipse cx="317.56" cy="321.78" rx="5" ry="3" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(88.92 317.56 321.78)"/>
+    <rect x="312.5" y="330.8" width="13" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(83.26 319 334)"/>
+    <ellipse cx="322" cy="300" rx="5" ry="3" fill="none" stroke="#3E4652" stroke-width="3" transform="rotate(108.25 322 300)"/>
+    <path d="M318,299.2 C319,297 323,296.8 325,297.4" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" transform="rotate(108.25 322 300)"/>
+    <rect x="313.56" y="308.74" width="10" height="3.4" rx="1.7" fill="#3E4652" transform="rotate(101.53 318.56 310.44)"/>
+    <path d="M315.56,309.74 L321.56,309.74" fill="none" stroke="#66717E" stroke-width="1" stroke-linecap="round" transform="rotate(101.53 318.56 310.44)"/>
+    <ellipse cx="317.56" cy="321.78" rx="5" ry="3" fill="none" stroke="#3E4652" stroke-width="3" transform="rotate(88.92 317.56 321.78)"/>
+    <path d="M313.56,320.98 C314.56,318.78 318.56,318.58 320.56,319.18" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" transform="rotate(88.92 317.56 321.78)"/>
+    <rect x="314" y="332.3" width="10" height="3.4" rx="1.7" fill="#3E4652" transform="rotate(83.26 319 334)"/>
+    <path d="M316,333.3 L322,333.3" fill="none" stroke="#66717E" stroke-width="1" stroke-linecap="round" transform="rotate(83.26 319 334)"/>
+    <path d="M288,204 C302,206 316,208 329,211 C327,217 324,221 320,223 C310,221 300,220 292,219 C290,214 288,209 288,204 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k7)">
+      <path d="M290,207 C303,209 315,211 327,213.5" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M284,190 C300,192 318,195 335,199 C334,206 331,211 327,214 C314,211 300,209 288,208 C285,202 284,196 284,190 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k8)">
+      <path d="M286,193 C301,195 317,198 333,201.5" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M330,196 C330,204 327,210 322,214 L338,216 Z" fill="#262B33"/>
+    </g>
+    <path d="M282,170 C284,154 298,146 314,146 C330,147 342,158 342,174 C342,186 338,196 332,202 C318,198 300,196 284,194 C281,186 281,178 282,170 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k9)">
+      <path d="M286,172 C287,159 297,151 309,150 C300,155 293,162 291,174 Z" fill="#66717E"/>
+      <path d="M344,170 C344,186 339,197 330,204 L348,206 Z" fill="#262B33"/>
+      <path d="M282,186 C300,186 320,190 340,194 L340,206 L282,206 Z" fill="#262B33"/>
+      <path d="M314,146 C330,147 342,158 342,174 C342,186 338,196 332,202" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <circle cx="292" cy="191" r="1.8" fill="#6A4B20"/>
+    <circle cx="306" cy="193" r="1.8" fill="#6A4B20"/>
+    <circle cx="320" cy="195.5" r="1.8" fill="#6A4B20"/>
+  </g>
+
+  <!-- ===================== FAR LEG (one step darker) ===================== -->
+  <g id="part-leg-back" data-pivot="276 298" data-parent="root" data-z="10">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M258,284 C262,279 292,278 297,283 C299,308 297,334 293,362 L263,364 C260,336 258,310 258,284 Z"/>
+      <path d="M264,380 L296,380 C298,396 297,412 294,428 L270,428 C266,412 263,396 264,380 Z"/>
+      <path d="M266,422 L294,422 C302,426 310,432 316,436 C322,438 325,442 323,446 L264,446 C261,444 261,436 262,430 C263,426 264,424 266,422 Z"/>
+      <path d="M265,419 C274,417.5 284,417.5 294,419 L294.6,427 C284,425.5 274,425.5 264.6,427 Z"/>
+      <path d="M260,360 C265,352 290,351 298,358 C303,366 302,378 294,384 C285,390 268,389 262,382 C258,376 258,366 260,360 Z"/>
+    </g>
+    <path d="M258,284 C262,279 292,278 297,283 C299,308 297,334 293,362 L263,364 C260,336 258,310 258,284 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_hollow_castellan-k10)">
+      <path d="M286,280 C288,306 287,334 284,366 L300,366 L300,280 Z" fill="#262B33"/>
+      <path d="M262,354 C272,356.5 283,356.5 293,354" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M297,290 C299,308 297,334 293,362" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M264,380 L296,380 C298,396 297,412 294,428 L270,428 C266,412 263,396 264,380 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_hollow_castellan-k11)">
+      <path d="M286,378 C288,396 288,412 286,430 L300,430 L300,378 Z" fill="#262B33"/>
+      <path d="M267,386 C266,398 267,410 269.5,421" fill="none" stroke="#66717E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M296,380 C298,396 297,412 294,428" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M266,422 L294,422 C302,426 310,432 316,436 C322,438 325,442 323,446 L264,446 C261,444 261,436 262,430 C263,426 264,424 266,422 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_hollow_castellan-k12)">
+      <path d="M258,442 L328,442 L328,450 L258,450 Z" fill="#3A2D22"/>
+      <path d="M313,434 C319,437 323,440 323,443 L328,443 L328,430 Z" fill="#262B33"/>
+      <path d="M296,423.5 C299,428 300,434 299.5,441" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M303,427.5 C305.5,431.5 306.5,436 306,441" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M297,425 C303,428 309,432 313.5,435.5" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M265,419 C274,417.5 284,417.5 294,419 L294.6,427 C284,425.5 274,425.5 264.6,427 Z" fill="#3A2D22" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M260,360 C265,352 290,351 298,358 C303,366 302,378 294,384 C285,390 268,389 262,382 C258,376 258,366 260,360 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k13)">
+      <path d="M263,364 C266,357 275,354 284,354.5 C276,357 269,361 266,368 Z" fill="#66717E"/>
+      <path d="M303,366 C302,377 296,385 284,389 L306,392 Z" fill="#262B33"/>
+    </g>
+    <circle cx="279" cy="370" r="2.2" fill="#6A4B20"/>
+  </g>
+
+  <!-- ===================== NEAR LEG ===================== -->
+  <g id="part-leg-front" data-pivot="234 300" data-parent="root" data-z="20">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M212,286 C216,280 254,279 258,284 C258,310 256,336 252,364 L218,366 C215,338 213,312 212,286 Z"/>
+      <path d="M220,382 L254,382 C256,398 255,414 252,430 L226,430 C221,414 218,398 220,382 Z"/>
+      <path d="M222,424 L252,424 C260,428 268,434 275,438 C281,440 284,444 282,448 L220,448 C217,446 217,438 218,432 C219,428 220,426 222,424 Z"/>
+      <path d="M221,421 C231,419.5 242,419.5 253,421 L253.6,429.5 C242,428 231,428 220.6,429.5 Z"/>
+      <path d="M218,364 C207,360 200,370 203,382 C209,383 214,382 219,380 Z"/>
+      <path d="M214,362 C220,352 248,351 256,360 C261,368 259,382 250,388 C240,394 222,392 216,385 C212,379 212,369 214,362 Z"/>
+    </g>
+    <path d="M212,286 C216,280 254,279 258,284 C258,310 256,336 252,364 L218,366 C215,338 213,312 212,286 Z" fill="#66717E"/>
+    <g clip-path="url(#boss_hollow_castellan-k14)">
+      <path d="M244,280 C246,306 245,334 242,368 L262,368 L262,280 Z" fill="#3E4652"/>
+      <path d="M216,316 C216.5,330 217.5,342 219,354" fill="none" stroke="#98A3AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M217,355 C228,358 240,358 252,355" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M220,382 L254,382 C256,398 255,414 252,430 L226,430 C221,414 218,398 220,382 Z" fill="#66717E"/>
+    <g clip-path="url(#boss_hollow_castellan-k15)">
+      <path d="M243,380 C245,398 245,414 243,432 L260,432 L260,380 Z" fill="#3E4652"/>
+      <path d="M223,390 C222,402 223,414 226,424" fill="none" stroke="#98A3AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M222,424 L252,424 C260,428 268,434 275,438 C281,440 284,444 282,448 L220,448 C217,446 217,438 218,432 C219,428 220,426 222,424 Z" fill="#66717E"/>
+    <g clip-path="url(#boss_hollow_castellan-k16)">
+      <path d="M212,444 L290,444 L290,452 L212,452 Z" fill="#643F28"/>
+      <path d="M271,436 C278,439 282,442 282,445 L290,445 L290,432 Z" fill="#3E4652"/>
+      <path d="M254,425.5 C257,430 258,436 257.5,443.5" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M262,429.5 C264.5,433.5 265.5,438 265,443.5" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M255,427 C261,430 267,434 272,437.5" fill="none" stroke="#98A3AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M221,421 C231,419.5 242,419.5 253,421 L253.6,429.5 C242,428 231,428 220.6,429.5 Z" fill="#643F28" stroke="#2B231D" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k17)">
+      <path d="M222.5,422.8 C232,421.5 242,421.5 252,422.8" fill="none" stroke="#8E5E3B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="236.5" cy="425.2" r="2.2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M218,364 C207,360 200,370 203,382 C209,383 214,382 219,380 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k18)">
+      <path d="M206,369 C205,373 205,377 206,380" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M214,362 C220,352 248,351 256,360 C261,368 259,382 250,388 C240,394 222,392 216,385 C212,379 212,369 214,362 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k19)">
+      <path d="M216.5,366 C219,358 228,354 238,354.5 C229,357.5 222,362 219.5,369 Z" fill="#98A3AE"/>
+      <path d="M219,362 C221,358.6 225,356.6 229.6,356 C226,358 223.4,360.4 222,363.6 Z" fill="#D2D9DE"/>
+      <path d="M261,368 C260,380 254,389 241,393 L264,396 Z" fill="#3E4652"/>
+      <path d="M217,377 C226,380.5 240,380.5 254,377" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="236" cy="370" r="2.4" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="235.3" cy="369.3" r="0.9" fill="#D6AC5E"/>
+  </g>
+
+  <!-- ===================== TORSO (gorget, tower-shield breastplate, chain baldric, belt, faulds, mail, tabard) ===================== -->
+  <g id="part-torso" data-pivot="256 300" data-parent="root" data-z="30">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M212,174 C206,200 204,232 206,262 C207,280 209,294 212,306 L304,306 C310,288 314,264 316,238 C318,212 317,192 313,176 C292,168 234,168 212,174 Z"/>
+      <path d="M202,292 L318,290 L321,330 Q315.96,336.39 310.92,330.78 Q305.88,337.15 300.83,331.5 Q295.79,337.83 290.75,332.12 Q285.71,338.38 280.67,332.6 Q275.62,338.77 270.58,332.9 Q265.54,338.97 260.5,333 Q255.46,338.97 250.42,332.9 Q245.38,338.77 240.33,332.6 Q235.29,338.38 230.25,332.12 Q225.21,337.83 220.17,331.5 Q215.12,337.15 210.08,330.78 Q205.04,336.39 200,330 Z"/>
+      <path d="M203,304 C236,312 288,312 320,302 L322,320 C290,330 236,330 201,322 Z"/>
+      <path d="M204,292 C236,300 288,300 318,290 L320,308 C288,318 236,318 202,310 Z"/>
+      <path d="M206,280 C236,288 288,288 316,278 L318,296 C288,306 236,306 204,298 Z"/>
+      <path d="M240,270 L298,268 C300,292 303,318 308,346 L301,362 L296,352 L290,370 L284,356 L276,366 L270,354 L262,372 L256,358 L249,368 L244,354 L238,362 L235,350 C234,330 236,300 240,270 Z"/>
+      <path d="M214,178 C238,172 290,172 312,178 C317,204 317,236 313,262 C309,282 291,298 267,308 C245,300 227,284 219,264 C213,238 211,206 214,178 Z"/>
+      <path d="M216,262 C244,271 286,271 314,260 L315.5,276 C287,287 244,287 217.5,278 Z"/>
+      <path d="M280,262.5 L297,261.5 C298.6,261.4 299.5,262.3 299.6,264 L300,280.5 C300,282 299.2,283 297.6,283 L281,284 C279.4,284 278.5,283.2 278.5,281.6 L278.4,264.6 C278.4,263.3 279,262.6 280,262.5 Z M283,266.6 L283,279.4 L295.6,278.8 L295.4,266 Z"/>
+      <path d="M227,146 C243,141 275,141 292,146 L298,172 C282,178 240,178 220,172 Z"/>
+      <path d="M220,167 C240,174.5 280,174.5 300,166 L303,184 C284,192 236,192 217,184 Z"/>
+    </g>
+    <path d="M212,174 C206,200 204,232 206,262 C207,280 209,294 212,306 L304,306 C310,288 314,264 316,238 C318,212 317,192 313,176 C292,168 234,168 212,174 Z" fill="#262B33"/>
+    <path d="M202,292 L318,290 L321,330 Q315.96,336.39 310.92,330.78 Q305.88,337.15 300.83,331.5 Q295.79,337.83 290.75,332.12 Q285.71,338.38 280.67,332.6 Q275.62,338.77 270.58,332.9 Q265.54,338.97 260.5,333 Q255.46,338.97 250.42,332.9 Q245.38,338.77 240.33,332.6 Q235.29,338.38 230.25,332.12 Q225.21,337.83 220.17,331.5 Q215.12,337.15 210.08,330.78 Q205.04,336.39 200,330 Z" fill="#3E4652"/>
+    <g clip-path="url(#boss_hollow_castellan-k20)">
+      <path d="M203,306 L320,304" fill="none" stroke="#66717E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3.2"/>
+      <path d="M204,314 L320,312" fill="none" stroke="#66717E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3.2" stroke-dashoffset="3"/>
+      <path d="M204,322 L321,320" fill="none" stroke="#66717E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3.2"/>
+      <path d="M296,288 L330,288 L330,340 L298,340 Z" fill="#262B33" opacity="0.55"/>
+    </g>
+    <path d="M203,304 C236,312 288,312 320,302 L322,320 C290,330 236,330 201,322 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k21)">
+      <path d="M203,304 C236,312 288,312 320,302 L321,309 C288,319 236,319 202,311 Z" fill="#66717E"/>
+      <path d="M298,270 L330,270 L330,334 L300,334 Z" fill="#262B33" opacity="0.6"/>
+    </g>
+    <circle cx="210" cy="315" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M204,292 C236,300 288,300 318,290 L320,308 C288,318 236,318 202,310 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k22)">
+      <path d="M204,292 C236,300 288,300 318,290 L319,297 C288,307 236,307 203,299 Z" fill="#66717E"/>
+      <path d="M298,270 L330,270 L330,334 L300,334 Z" fill="#262B33" opacity="0.6"/>
+    </g>
+    <circle cx="210" cy="303" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M206,280 C236,288 288,288 316,278 L318,296 C288,306 236,306 204,298 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k23)">
+      <path d="M206,280 C236,288 288,288 316,278 L317,285 C288,295 236,295 205,287 Z" fill="#66717E"/>
+      <path d="M298,270 L330,270 L330,334 L300,334 Z" fill="#262B33" opacity="0.6"/>
+    </g>
+    <circle cx="210" cy="291" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M240,270 L298,268 C300,292 303,318 308,346 L301,362 L296,352 L290,370 L284,356 L276,366 L270,354 L262,372 L256,358 L249,368 L244,354 L238,362 L235,350 C234,330 236,300 240,270 Z" fill="#7E2622" stroke="#2B231D" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k24)">
+      <path d="M232,266 L252,266 C250,296 249,326 250,374 L232,374 Z" fill="#B03E33"/>
+      <path d="M288,266 C291,294 294,322 298,350 L312,374 L312,266 Z" fill="#4E1717"/>
+      <path d="M262,290 C262,312 262,336 263,364" fill="none" stroke="#4E1717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M276,290 C277,312 278,336 279,358" fill="none" stroke="#4E1717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M254,294 C253.5,318 253.5,340 254,356" fill="none" stroke="#B03E33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M268,326 C271,323 275,324 275,328 C274,333 271,336 268,334 C266.5,332 266.5,328.5 268,326 Z" fill="#4E1717"/>
+    </g>
+    <path d="M214,178 C238,172 290,172 312,178 C317,204 317,236 313,262 C309,282 291,298 267,308 C245,300 227,284 219,264 C213,238 211,206 214,178 Z" fill="url(#boss_hollow_castellan-plate-grad)"/>
+    <g clip-path="url(#boss_hollow_castellan-k25)">
+      <path d="M278,170 C281,200 281,240 276,262 C273,280 270,296 268,312 L330,312 L330,170 Z" fill="#3E4652"/>
+      <path d="M305,176 C310,204 310,236 306,260 C302,277 292,290 277,300 L330,316 L330,170 Z" fill="#262B33"/>
+      <path d="M221,186 C242,181 286,181 305,186 C309,208 309,236 305,258 C301,276 287,290 267,299 C248,292 233,278 226,260 C220,236 219,208 221,186 Z" fill="none" stroke="#262B33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M217,184 C215,210 216,238 222,262" fill="none" stroke="#98A3AE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M222,180.5 C242,176.5 270,176 290,177.5" fill="none" stroke="#98A3AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M273.5,188 C276,220 275,258 268.5,296" fill="none" stroke="#98A3AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M278.5,188 C281,220 280,258 273.5,296" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M234,236 L238,240" fill="none" stroke="#262B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M296,220 L299,224" fill="none" stroke="#1E1813" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M263,228 L263,205 L261,205 L261,196 L266,196 L266,200 L269.5,200 L269.5,196 L274.5,196 L274.5,200 L278,200 L278,196 L283,196 L283,205 L281,205 L281,228 Z" fill="#262B33" transform="translate(1.6 1.6)"/>
+    <path d="M263,228 L263,205 L261,205 L261,196 L266,196 L266,200 L269.5,200 L269.5,196 L274.5,196 L274.5,200 L278,200 L278,196 L283,196 L283,205 L281,205 L281,228 Z" fill="#98A3AE"/>
+    <path d="M276.5,206 L281,206 L281,228 L276.5,228 Z" fill="#66717E"/>
+    <path d="M269.5,228 L269.5,221 C269.5,217.5 274.5,217.5 274.5,221 L274.5,228 Z" fill="#262B33"/>
+    <ellipse cx="226" cy="197" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(65.99 226 197)"/>
+    <rect x="222.74" y="203.33" width="15" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(64.06 230.24 206.53)"/>
+    <ellipse cx="234.97" cy="215.44" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(60 234.97 215.44)"/>
+    <rect x="232.69" y="220.55" width="15" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(55.69 240.19 223.75)"/>
+    <ellipse cx="245.89" cy="231.44" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(51.18 245.89 231.44)"/>
+    <rect x="244.58" y="235.33" width="15" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(46.51 252.08 238.53)"/>
+    <ellipse cx="258.75" cy="245" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(41.72 258.75 245)"/>
+    <rect x="258.41" y="247.66" width="15" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(36.89 265.91 250.86)"/>
+    <ellipse cx="273.56" cy="256.11" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(32.08 273.56 256.11)"/>
+    <rect x="274.19" y="257.55" width="15" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(27.36 281.69 260.75)"/>
+    <ellipse cx="290.31" cy="264.78" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(22.79 290.31 264.78)"/>
+    <rect x="291.91" y="264.99" width="15" height="6.4" rx="3.2" fill="#1E1813" transform="rotate(18.41 299.41 268.19)"/>
+    <ellipse cx="309" cy="271" rx="6" ry="3.75" fill="none" stroke="#1E1813" stroke-width="6.5" transform="rotate(16.31 309 271)"/>
+    <ellipse cx="226" cy="197" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(65.99 226 197)"/>
+    <path d="M221,196.2 C222.4,193.25 227.2,193.05 229.6,193.65" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(65.99 226 197)"/>
+    <rect x="224.24" y="204.83" width="12" height="3.4" rx="1.7" fill="#66717E" transform="rotate(64.06 230.24 206.53)"/>
+    <path d="M226.24,205.83 L234.24,205.83" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" transform="rotate(64.06 230.24 206.53)"/>
+    <ellipse cx="234.97" cy="215.44" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(60 234.97 215.44)"/>
+    <path d="M229.97,214.64 C231.37,211.69 236.17,211.49 238.57,212.09" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(60 234.97 215.44)"/>
+    <rect x="234.19" y="222.05" width="12" height="3.4" rx="1.7" fill="#66717E" transform="rotate(55.69 240.19 223.75)"/>
+    <path d="M236.19,223.05 L244.19,223.05" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" transform="rotate(55.69 240.19 223.75)"/>
+    <ellipse cx="245.89" cy="231.44" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(51.18 245.89 231.44)"/>
+    <path d="M240.89,230.64 C242.29,227.69 247.09,227.49 249.49,228.09" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(51.18 245.89 231.44)"/>
+    <rect x="246.08" y="236.83" width="12" height="3.4" rx="1.7" fill="#66717E" transform="rotate(46.51 252.08 238.53)"/>
+    <path d="M248.08,237.83 L256.08,237.83" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" transform="rotate(46.51 252.08 238.53)"/>
+    <ellipse cx="258.75" cy="245" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(41.72 258.75 245)"/>
+    <path d="M253.75,244.2 C255.15,241.25 259.95,241.05 262.35,241.65" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(41.72 258.75 245)"/>
+    <rect x="259.91" y="249.16" width="12" height="3.4" rx="1.7" fill="#66717E" transform="rotate(36.89 265.91 250.86)"/>
+    <path d="M261.91,250.16 L269.91,250.16" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" transform="rotate(36.89 265.91 250.86)"/>
+    <ellipse cx="273.56" cy="256.11" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(32.08 273.56 256.11)"/>
+    <path d="M268.56,255.31 C269.96,252.36 274.76,252.16 277.16,252.76" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(32.08 273.56 256.11)"/>
+    <rect x="275.69" y="259.05" width="12" height="3.4" rx="1.7" fill="#66717E" transform="rotate(27.36 281.69 260.75)"/>
+    <path d="M277.69,260.05 L285.69,260.05" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" transform="rotate(27.36 281.69 260.75)"/>
+    <ellipse cx="290.31" cy="264.78" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(22.79 290.31 264.78)"/>
+    <path d="M285.31,263.98 C286.71,261.03 291.51,260.83 293.91,261.43" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(22.79 290.31 264.78)"/>
+    <rect x="293.41" y="266.49" width="12" height="3.4" rx="1.7" fill="#66717E" transform="rotate(18.41 299.41 268.19)"/>
+    <path d="M295.41,267.49 L303.41,267.49" fill="none" stroke="#98A3AE" stroke-width="1" stroke-linecap="round" transform="rotate(18.41 299.41 268.19)"/>
+    <ellipse cx="309" cy="271" rx="6" ry="3.75" fill="none" stroke="#66717E" stroke-width="3" transform="rotate(16.31 309 271)"/>
+    <path d="M304,270.2 C305.4,267.25 310.2,267.05 312.6,267.65" fill="none" stroke="#98A3AE" stroke-width="1.2" stroke-linecap="round" transform="rotate(16.31 309 271)"/>
+    <path d="M216,262 C244,271 286,271 314,260 L315.5,276 C287,287 244,287 217.5,278 Z" fill="#643F28" stroke="#2B231D" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k26)">
+      <path d="M218,265 C245,273.5 286,273.5 313,263" fill="none" stroke="#8E5E3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M218.5,275 C245,283.5 286,283.5 314.5,273" fill="none" stroke="#3A2D22" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="226" cy="270.5" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="240" cy="274.5" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="256" cy="276.4" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="308" cy="268.6" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M280,262.5 L297,261.5 C298.6,261.4 299.5,262.3 299.6,264 L300,280.5 C300,282 299.2,283 297.6,283 L281,284 C279.4,284 278.5,283.2 278.5,281.6 L278.4,264.6 C278.4,263.3 279,262.6 280,262.5 Z M283,266.6 L283,279.4 L295.6,278.8 L295.4,266 Z" fill="#3E4652" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke" fill-rule="evenodd"/>
+    <g clip-path="url(#boss_hollow_castellan-k27)">
+      <path d="M280.6,279.5 L280.5,264.6 L297,263.8" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M288,266.4 L290.6,266.3 L290.8,279 L288.2,279.1 Z" fill="#66717E" stroke="#262B33" stroke-width="1.2" paint-order="stroke"/>
+    <ellipse cx="305" cy="289" rx="6" ry="5" fill="none" stroke="#1E1813" stroke-width="5.5"/>
+    <ellipse cx="305" cy="289" rx="6" ry="5" fill="none" stroke="#A57A33" stroke-width="2.4"/>
+    <path d="M297,293 C297,288 305,288 305,293 C305,296 303,297 302.4,297.5 L302.4,310 L306.5,310 L306.5,313 L304,313 L304,316 L299.6,316 L299.6,297.5 C299,297 297,296 297,293 Z" fill="#A57A33" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke" transform="rotate(6.84 301 293)"/>
+    <circle cx="301" cy="292.5" r="1.7" fill="#2B231D" transform="rotate(6.84 301 293)"/>
+    <path d="M304,293.5 C304,288.5 312,288.5 312,293.5 C312,296.5 310,297.5 309.4,298 L309.4,310.5 L313.5,310.5 L313.5,313.5 L311,313.5 L311,316.5 L306.6,316.5 L306.6,298 C306,297.5 304,296.5 304,293.5 Z" fill="#A57A33" stroke="#1E1813" stroke-width="3" stroke-linejoin="round" paint-order="stroke" transform="rotate(-10.54 308 293.5)"/>
+    <circle cx="308" cy="293" r="1.7" fill="#2B231D" transform="rotate(-10.54 308 293.5)"/>
+    <path d="M227,146 C243,141 275,141 292,146 L298,172 C282,178 240,178 220,172 Z" fill="#1E1813"/>
+    <g clip-path="url(#boss_hollow_castellan-k28)">
+      <ellipse cx="282" cy="167" rx="28" ry="11" fill="url(#boss_hollow_castellan-neck-glow)"/>
+    </g>
+    <path d="M220,167 C240,174.5 280,174.5 300,166 L303,184 C284,192 236,192 217,184 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k29)">
+      <path d="M283,150 C286,166 288,178 287,196 L314,196 L314,150 Z" fill="#3E4652"/>
+      <path d="M218.5,176 C240,182.5 280,182.5 301.5,174.5" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M222,169.6 C236,174.5 250,175.5 264,175.5" fill="none" stroke="#98A3AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M300,166 L303,184" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- ===================== HEAD (great helm, battlement crown, T-visor with eclipse glow) ===================== -->
+  <g id="part-head" data-pivot="258 156" data-parent="torso" data-z="40">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M228,104 C236,99 248,97 260,97 C272,97 283,99 290,103 L293,110 C294.5,124 295,138 294,149 C290,155 280,159 266,160 L250,161 C240,162 230,164 221,168 C219,160 220,152 222.5,145 C221.5,131 222.5,116 228,104 Z"/>
+      <path d="M224,107 L224.5,95.5 L235,93.5 L235,91 C235,90 235.6,89.5 236.5,89.4 L244,88.8 C244.8,88.8 245.3,89.3 245.3,90 L245.3,92.8 L252,92.4 L252,89 C252,88.2 252.6,87.8 253.4,87.8 L261.6,87.8 C262.4,87.8 263,88.2 263,89 L263,92.4 L270,92.8 L270,90 C270,89.3 270.5,88.9 271.3,89 L278.8,90.2 C279.6,90.3 280,90.8 280,91.6 L280,94 L290.5,96.4 L292,107 C270,103.5 246,103.5 224,107 Z"/>
+    </g>
+    <path d="M228,104 C236,99 248,97 260,97 C272,97 283,99 290,103 L293,110 C294.5,124 295,138 294,149 C290,155 280,159 266,160 L250,161 C240,162 230,164 221,168 C219,160 220,152 222.5,145 C221.5,131 222.5,116 228,104 Z" fill="url(#boss_hollow_castellan-helm-grad)"/>
+    <g clip-path="url(#boss_hollow_castellan-k30)">
+      <path d="M274,96 C276.5,118 277.5,140 275,166 L300,166 L300,96 Z" fill="#3E4652"/>
+      <path d="M289,102 C292,124 293,140 291,160 L300,166 L300,96 Z" fill="#262B33"/>
+      <path d="M224,142 C223,126 225,114 231,106 C238,101 247,99.5 256,99.5 C246,103 239,108 235,116 C231,126 230,134 230,143 Z" fill="#98A3AE"/>
+      <path d="M271.5,104 C273.5,118 274.5,134 273.5,150" fill="none" stroke="#98A3AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M276.5,104 C278.5,118 279.5,134 278.5,150" fill="none" stroke="#262B33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M290,103 L293,110 C294.5,124 295,138 294,149" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <path d="M221.5,146 C242,149.5 270,149.5 294,145.5 L294,149 C290,155 280,159 266,160 L250,161 C240,162 230,164 221,168 C219.5,161 220,153 221.5,146 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k31)">
+      <path d="M223,148.5 C243,152 270,152 293,148" fill="none" stroke="#66717E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M276,140 L300,140 L300,170 L277,170 Z" fill="#262B33" opacity="0.7"/>
+    </g>
+    <circle cx="231" cy="156" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="246" cy="156.5" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="262" cy="156" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="284" cy="152.6" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M224,107 L224.5,95.5 L235,93.5 L235,91 C235,90 235.6,89.5 236.5,89.4 L244,88.8 C244.8,88.8 245.3,89.3 245.3,90 L245.3,92.8 L252,92.4 L252,89 C252,88.2 252.6,87.8 253.4,87.8 L261.6,87.8 C262.4,87.8 263,88.2 263,89 L263,92.4 L270,92.8 L270,90 C270,89.3 270.5,88.9 271.3,89 L278.8,90.2 C279.6,90.3 280,90.8 280,91.6 L280,94 L290.5,96.4 L292,107 C270,103.5 246,103.5 224,107 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k32)">
+      <path d="M270,84 L300,84 L300,110 L270,110 Z" fill="#3E4652"/>
+      <path d="M286,90 L300,90 L300,110 L287,110 Z" fill="#262B33"/>
+      <path d="M224,96 C246,92.5 270,92.5 292,97 L292,99.5 C270,95 246,95 224,98.5 Z" fill="#98A3AE"/>
+      <path d="M235.6,90.3 L244.6,89.7 L244.6,92 L235.6,92.6 Z" fill="#98A3AE"/>
+      <path d="M252.7,88.6 L262.3,88.6 L262.3,91 L252.7,91 Z" fill="#98A3AE"/>
+      <path d="M224.5,103 C246,99.6 270,99.6 291.6,103.4" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M280,91.6 L280,94 L290.5,96.4 L292,107" fill="none" stroke="#A673F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+    <circle cx="231" cy="101" r="1.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.9" paint-order="stroke"/>
+    <circle cx="246" cy="99.6" r="1.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.9" paint-order="stroke"/>
+    <circle cx="262" cy="99.4" r="1.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.9" paint-order="stroke"/>
+    <circle cx="280" cy="100.4" r="1.6" fill="#A57A33" stroke="#6A4B20" stroke-width="0.9" paint-order="stroke"/>
+    <path d="M252,114.5 C266,113 282,112.5 294.5,113.5 L294.8,123.5 C290,123.5 285.5,123.6 281.5,123.8 L281.5,144 C279.5,146 273,146 271,144 L271,124 C265,124.2 258,124.6 252.5,125 C250.5,122 250.3,117.5 252,114.5 Z" fill="#1E1813"/>
+    <g clip-path="url(#boss_hollow_castellan-k33)">
+      <ellipse cx="274" cy="120" rx="26" ry="15" fill="url(#boss_hollow_castellan-visor-glow)"/>
+      <ellipse cx="264" cy="118.8" rx="4.2" ry="2.6" fill="#A673F0"/>
+      <ellipse cx="287" cy="118.4" rx="3.3" ry="2.4" fill="#A673F0"/>
+      <ellipse cx="264" cy="118.6" rx="1.7" ry="1.1" fill="#A68BC0"/>
+      <ellipse cx="287" cy="118.2" rx="1.3" ry="1" fill="#A68BC0"/>
+      <ellipse cx="276" cy="134" rx="4" ry="9" fill="#4D3466" opacity="0.55"/>
+    </g>
+    <path d="M253,126.5 C259,126 265,125.7 270,125.7" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="286" cy="131" r="1.4" fill="#1E1813"/>
+    <circle cx="290.5" cy="130.6" r="1.4" fill="#1E1813"/>
+    <circle cx="286" cy="137" r="1.4" fill="#1E1813"/>
+    <circle cx="290.5" cy="136.6" r="1.4" fill="#1E1813"/>
+    <circle cx="286" cy="143" r="1.4" fill="#1E1813"/>
+    <circle cx="290.5" cy="142.4" r="1.4" fill="#1E1813"/>
+    <path d="M227,123 C226.5,129 226.6,135 227.4,140" fill="none" stroke="#D2D9DE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ===================== IRON POLEAXE (child of the near arm; drawn upright, rotated 36 deg forward) ===================== -->
+  <g id="part-weapon" data-pivot="247 307" data-parent="arm-front" data-z="45" data-grip="247 307">
+    <g transform="translate(247 307) rotate(36)">
+      <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+        <path d="M-5.5,-196 L5.5,-196 L6.3,112 L-6.3,112 Z"/>
+        <path d="M-7.5,106 L7.5,106 L7,124 L3,130 L0,144 L-3,130 L-7,124 Z"/>
+        <path d="M-9,-222 L-24,-226 C-32,-224 -40,-218 -46,-210 C-38,-208 -30,-206 -24,-202 L-9,-200 Z"/>
+        <path d="M8,-228 C18,-230 30,-238 40,-254 C54,-246 66,-228 69,-208 C70,-190 62,-170 48,-158 C38,-172 24,-184 8,-190 Z"/>
+        <path d="M-6.5,-232 L6.5,-232 L4,-260 L0,-292 L-4,-260 Z"/>
+        <path d="M-10,-236 L10,-236 L11,-186 L-11,-186 Z"/>
+      </g>
+      <path d="M-5.5,-196 L5.5,-196 L6.3,112 L-6.3,112 Z" fill="#56412F"/>
+      <g clip-path="url(#boss_hollow_castellan-k34)">
+        <path d="M-7,-196 L-2,-196 L-2.2,112 L-7,112 Z" fill="#725840"/>
+        <path d="M2.6,-196 L8,-196 L8,112 L3,112 Z" fill="#3A2D22"/>
+      </g>
+      <path d="M-7,-44 L7,-44 L7.2,44 L-7.2,44 Z" fill="#643F28" stroke="#2B231D" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_hollow_castellan-k35)">
+        <path d="M-7,-36 L7,-42 M-7,-24 L7,-30 M-7,-12 L7,-18 M-7,0 L7,-6 M-7,12 L7,6 M-7,24 L7,18 M-7,36 L7,30" fill="none" stroke="#8E5E3B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2.8,-46 L9,-46 L9,46 L3,46 Z" fill="#3A2D22" opacity="0.6"/>
+      </g>
+      <path d="M-8,-122 L8,-122 L8,-114 L-8,-114 Z" fill="#3E4652" stroke="#1E1813" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_hollow_castellan-k36)">
+        <path d="M-7,-120 L6,-120" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M-8,66 L8,66 L8,74 L-8,74 Z" fill="#3E4652" stroke="#1E1813" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_hollow_castellan-k37)">
+        <path d="M-7,68 L6,68" fill="none" stroke="#66717E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M-7.5,106 L7.5,106 L7,124 L3,130 L0,144 L-3,130 L-7,124 Z" fill="#3E4652"/>
+      <g clip-path="url(#boss_hollow_castellan-k38)">
+        <path d="M-8,100 L-1,100 L-0.5,146 L-8,128 Z" fill="#66717E"/>
+        <path d="M-7,112 L7,112" fill="none" stroke="#262B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M-7.5,-192 L-3,-192 L-3,-128 C-4,-125 -6.5,-125 -7.5,-128 Z" fill="#66717E" stroke="#262B33" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <path d="M3,-192 L7.5,-192 L7.5,-128 C6.5,-125 4,-125 3,-128 Z" fill="#3E4652" stroke="#262B33" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <circle cx="-5.2" cy="-150" r="1.4" fill="#A57A33"/>
+      <circle cx="5.2" cy="-150" r="1.4" fill="#6A4B20"/>
+      <path d="M-9,-222 L-24,-226 C-32,-224 -40,-218 -46,-210 C-38,-208 -30,-206 -24,-202 L-9,-200 Z" fill="#66717E"/>
+      <g clip-path="url(#boss_hollow_castellan-k39)">
+        <path d="M-9,-222 L-24,-226 C-32,-224 -40,-218 -46,-210 L-9,-212 Z" fill="#98A3AE"/>
+        <path d="M-12,-219 L-24,-222.5" fill="none" stroke="#D2D9DE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M8,-228 C18,-230 30,-238 40,-254 C54,-246 66,-228 69,-208 C70,-190 62,-170 48,-158 C38,-172 24,-184 8,-190 Z" fill="#66717E"/>
+      <g clip-path="url(#boss_hollow_castellan-k40)">
+        <path d="M40,-254 C54,-246 66,-228 69,-208 C70,-190 62,-170 48,-158 L43,-167 C53,-179 59,-193 58.5,-208 C57,-224 48,-238 36,-247 Z" fill="#98A3AE"/>
+        <path d="M6,-196 C22,-192 38,-184 50,-170 C54,-176 58,-182 61,-188 L72,-150 L6,-150 Z" fill="#3E4652"/>
+        <path d="M42.5,-249 C55,-240 64.5,-225 66.5,-208" fill="none" stroke="#D2D9DE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12,-226 C20,-228 28,-233 35,-242" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <circle cx="24" cy="-208" r="4.6" fill="#1E1813"/>
+      <path d="M20.8,-211 C22,-212.6 24,-213.2 26,-212.8" fill="none" stroke="#66717E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-6.5,-232 L6.5,-232 L4,-260 L0,-292 L-4,-260 Z" fill="#66717E"/>
+      <g clip-path="url(#boss_hollow_castellan-k41)">
+        <path d="M-7,-232 L0,-232 L0,-294 L-4,-260 Z" fill="#98A3AE"/>
+        <path d="M-2.4,-236 L-2.6,-262" fill="none" stroke="#D2D9DE" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <path d="M-10,-236 L10,-236 L11,-186 L-11,-186 Z" fill="#3E4652" stroke="#262B33" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/>
+      <g clip-path="url(#boss_hollow_castellan-k42)">
+        <path d="M-12,-238 L-2,-238 L-2,-184 L-12,-184 Z" fill="#66717E"/>
+        <path d="M-10,-224 L10,-224 M-10.5,-198 L10.5,-198" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <circle cx="0" cy="-211" r="2.4" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    </g>
+  </g>
+
+  <!-- ===================== NEAR ARM (pauldron with neck guard, couter, vambrace, gauntlet) ===================== -->
+  <g id="part-arm-front" data-pivot="212 182" data-parent="torso" data-z="50" data-hand="247 307">
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+      <path d="M194,196 C192,214 194,232 198,250 L230,250 C233,232 234,214 232,196 Z"/>
+      <path d="M202,264 C208,256 219,249 228,248 C234,258 239,268 243,277 C236,283 227,288 220,291 C213,282 207,273 202,264 Z"/>
+      <path d="M239.99,293.14 Q243.49,287.08 249.55,290.58 L259.95,296.58 Q266.01,300.08 262.51,306.14 L254.01,320.86 Q250.51,326.92 244.45,323.42 L234.05,317.42 Q227.99,313.92 231.49,307.86 Z"/>
+      <path d="M219,290.6 L241.6,277.4 C246,280 250,284 251.4,287.8 L223.8,304.2 C221,300 219.5,295 219,290.6 Z"/>
+      <path d="M200,246 C190,242 183,252 186,264 C192,266 198,264 203,262 Z"/>
+      <path d="M198,244 C204,236 226,236 232,244 C236,252 233,264 224,268 C214,272 202,268 198,260 C196,255 196,249 198,244 Z"/>
+      <path d="M172,206 C188,210 212,214 236,220 C234,228 230,233 224,235 C206,232 190,229 177,226 C174,220 172,213 172,206 Z"/>
+      <path d="M168,194 C188,197 214,201 242,208 C242,216 238,222 232,225 C212,221 192,218 172,215 C169,209 168,201 168,194 Z"/>
+      <path d="M168,195 C165,177 178,160 202,155 C226,150 245,158 251,172 C255,183 252,194 245,201 C220,198 194,196 168,195 Z"/>
+      <path d="M226,157 C231,148 239,143 247,143 C252,147 254,154 253.5,163 C249,158 240,155 226,157 Z"/>
+    </g>
+    <path d="M194,196 C192,214 194,232 198,250 L230,250 C233,232 234,214 232,196 Z" fill="#66717E"/>
+    <g clip-path="url(#boss_hollow_castellan-k43)">
+      <path d="M220,190 C223,210 223,232 220,254 L238,254 L238,190 Z" fill="#3E4652"/>
+      <path d="M197,212 C196,224 197,236 199,246" fill="none" stroke="#98A3AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M202,264 C208,256 219,249 228,248 C234,258 239,268 243,277 C236,283 227,288 220,291 C213,282 207,273 202,264 Z" fill="#66717E"/>
+    <g clip-path="url(#boss_hollow_castellan-k44)">
+      <path d="M222,246 C229,257 234,268 238,280 L250,276 L236,244 Z" fill="#3E4652"/>
+      <path d="M206,266 C211,274 216,281 221,287" fill="none" stroke="#98A3AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M239.99,293.14 Q243.49,287.08 249.55,290.58 L259.95,296.58 Q266.01,300.08 262.51,306.14 L254.01,320.86 Q250.51,326.92 244.45,323.42 L234.05,317.42 Q227.99,313.92 231.49,307.86 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k45)">
+      <path d="M262,298 L272,310 L258,330 L246,328 C254,322 260,312 262,298 Z" fill="#3E4652"/>
+      <path d="M255.5,293.5 L265.5,299.5" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M252,300 L262.8,306.4" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M248.5,306.5 L259.6,313" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M233,306 C235,299 239,294 245,291" fill="none" stroke="#98A3AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M236,300 C240,296 248,296 252,299 C254,302 252,305 248,305 L238,306 C235,305 234.5,302 236,300 Z" fill="#66717E" stroke="#262B33" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k46)">
+      <path d="M238,300 C241,298.4 245,298.2 248.5,299" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M219,290.6 L241.6,277.4 C246,280 250,284 251.4,287.8 L223.8,304.2 C221,300 219.5,295 219,290.6 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k47)">
+      <path d="M221,291.5 L241.8,279.6" fill="none" stroke="#98A3AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M244,280 L256,286 L230,306 L224,302 Z" fill="#3E4652" opacity="0.8"/>
+    </g>
+    <circle cx="232" cy="291" r="1.9" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <path d="M200,246 C190,242 183,252 186,264 C192,266 198,264 203,262 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k48)">
+      <path d="M189,252 C188,256 188,260 189,263" fill="none" stroke="#98A3AE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M198,244 C204,236 226,236 232,244 C236,252 233,264 224,268 C214,272 202,268 198,260 C196,255 196,249 198,244 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k49)">
+      <path d="M200.5,248 C203,240 211,237.5 219,238 C211,241 205.5,245 203.5,252 Z" fill="#98A3AE"/>
+      <path d="M236,250 C235,261 229,268 218,270 L238,274 Z" fill="#3E4652"/>
+    </g>
+    <circle cx="215" cy="253" r="2.4" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="214.3" cy="252.3" r="0.9" fill="#D6AC5E"/>
+    <path d="M172,206 C188,210 212,214 236,220 C234,228 230,233 224,235 C206,232 190,229 177,226 C174,220 172,213 172,206 Z" fill="#3E4652" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k50)">
+      <path d="M174,209.5 C190,213 212,217 234,222.6" fill="none" stroke="#66717E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M238,212 C236,224 231,232 222,238 L242,242 Z" fill="#262B33"/>
+    </g>
+    <path d="M168,194 C188,197 214,201 242,208 C242,216 238,222 232,225 C212,221 192,218 172,215 C169,209 168,201 168,194 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k51)">
+      <path d="M169.5,197.5 C190,200.5 214,204.5 240,211" fill="none" stroke="#98A3AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M244,202 C244,214 239,222 230,227 L248,230 Z" fill="#3E4652"/>
+      <path d="M168,208 C190,211 214,215 242,221 L242,232 L168,232 Z" fill="#3E4652"/>
+    </g>
+    <path d="M168,195 C165,177 178,160 202,155 C226,150 245,158 251,172 C255,183 252,194 245,201 C220,198 194,196 168,195 Z" fill="url(#boss_hollow_castellan-pauldron-grad)" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k52)">
+      <path d="M172,188 C171,174 181,163 198,159 C194,164 190,170 188,176 C186,170 180,176 179,188 Z" fill="#98A3AE"/>
+      <path d="M173,182 C174,172 180,165 189,161 C184,167 181,174 180,182 Z" fill="#D2D9DE"/>
+      <path d="M255,170 C256,184 250,197 240,204 L260,208 Z" fill="#262B33"/>
+      <path d="M171,189 C196,190 222,192.5 247,196.5" fill="none" stroke="#262B33" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M228,163 C231,165 233,167 234,170" fill="none" stroke="#262B33" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="178" cy="192" r="2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="177.3" cy="191.3" r="0.8" fill="#D6AC5E"/>
+    <circle cx="193" cy="193" r="2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="192.3" cy="192.3" r="0.8" fill="#D6AC5E"/>
+    <circle cx="208" cy="194.2" r="2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="207.3" cy="193.5" r="0.8" fill="#D6AC5E"/>
+    <circle cx="223" cy="195.6" r="2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="222.3" cy="194.9" r="0.8" fill="#D6AC5E"/>
+    <circle cx="237" cy="197.4" r="2" fill="#A57A33" stroke="#6A4B20" stroke-width="1" paint-order="stroke"/>
+    <circle cx="236.3" cy="196.7" r="0.8" fill="#D6AC5E"/>
+    <path d="M226,157 C231,148 239,143 247,143 C252,147 254,154 253.5,163 C249,158 240,155 226,157 Z" fill="#66717E" stroke="#262B33" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke"/>
+    <g clip-path="url(#boss_hollow_castellan-k53)">
+      <path d="M229,154.5 C233,148 239,145.5 246,145.5" fill="none" stroke="#98A3AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M249,143 C253,148 255,155 255,165 L262,165 L258,141 Z" fill="#3E4652"/>
+    </g>
+  </g>
+</svg>

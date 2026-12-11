@@ -1,0 +1,11 @@
+<!-- wpn_flask_shard : player flask shard (from the Shatterflask burst). An angular sliver of amber glass with a
+     holy_white lit facet on the upper left and an ember_500 shadow facet. Pivot = centre.
+     Outline: ink 2 px visible (stroke-width 4) as one silhouette layer under the fills.
+     palette: ink #1E1813, ember_500 #E26A2C, ember_300 #F6B85A, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" data-asset="wpn_flask_shard">
+  <path d="M4,15 L10,4 L20,8.4 L15.6,20 Z" fill="#1E1813" stroke="#1E1813" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M4,15 L10,4 L20,8.4 L15.6,20 Z" fill="#F6B85A"/>
+  <path d="M4,15 L10,4 L12,11.4 Z" fill="#FFF6DE"/>
+  <path d="M12,11.4 L20,8.4 L15.6,20 Z" fill="#E26A2C"/>
+  <path d="M12,11.4 L10,4 L20,8.4 Z" fill="#F4D57E"/>
+</svg>

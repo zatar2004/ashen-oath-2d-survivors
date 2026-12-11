@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed31b14b7f2d2e44d941894679f85a39, type: 3}
+  m_Name: alchemical_shatterflask
+  m_EditorClassIdentifier: AshenOath.Runtime::AshenOath.Abilities.Weapons.Set2.ShatterflaskDefinition
+  id: alchemical_shatterflask
+  nameKey: ability.alchemical_shatterflask.name
+  descriptionKey: ability.alchemical_shatterflask.desc
+  icon: {fileID: 21300000, guid: 0bcfe6e395378874c8ff0bc8ce8d4edf, type: 3}
+  kind: 0
+  rarity: 0
+  weightOverride: 0
+  maxLevel: 5
+  inStagePool: 1
+  activateSound: {fileID: 11400000, guid: a63983a98bba54c46b547768d19d8434, type: 2}
+  impactSound: {fileID: 11400000, guid: 9d9926b74b8b54c42af70028f2ebcffc, type: 2}
+  damage:
+    values:
+    - 10
+    - 15
+    - 22.5
+    - 33.75
+    - 50.625
+  flasks:
+    values: 0100000002000000030000000400000005000000i
+  fragments:
+    values: 060000000700000008000000090000000a000000i
+  cooldown:
+    values:
+    - 3
+  knockback:
+    values:
+    - 3.5
+  throwInterval: 0.25
+  throwRadius: 7.4700003
+  maxThrowDistance: 12.45
+  targetScatter: 0.6
+  flightTime: 1.1
+  arcHeight: 1.8
+  releaseHeight: 0.7
+  flaskWidth: 0.5
+  flaskSpinDegreesPerSecond: 540
+  flaskSprite: {fileID: 21300000, guid: 5263ca5a8b72f474d9b00e981f1ccd6b, type: 3}
+  fragmentSpeed: 4.98
+  fragmentRange: 3.984
+  fragmentRadius: 0.18675001
+  fragmentWidth: 0.38
+  fragmentHeight: 0.35
+  fragmentSprite: {fileID: 21300000, guid: 15ea7c178c415954bb553b1a99ffd10b, type: 3}

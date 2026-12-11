@@ -1,0 +1,16 @@
+<!-- vfx_telegraph_circle : danger telegraph, circle outline (Telegraph layer). Transparent inside. A crisp
+     light border: 24 holy_white dashes (round caps) each edged in crimson_800 so they read on light and
+     dark ground, plus a faint continuous holy_white guide ring just inside so the circle still reads
+     between dashes and when scaled down. Pair with vfx_telegraph_circle_fill (same radius, 120 px).
+     Mostly white, so a runtime tint recolours it cleanly; shape and dash pattern carry the meaning.
+     Pivot = centre.
+     palette: holy_white #FFF6DE, crimson_800 #4E1717 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" data-asset="vfx_telegraph_circle">
+  <!-- faint guide ring -->
+  <circle cx="128" cy="128" r="113" fill="none" stroke="#FFF6DE" stroke-width="2" opacity="0.45"/>
+  <!-- dashes: dark edge under, light core over (C = 2*pi*120 = 753.98; 24 x (14 + 17.416)) -->
+  <circle cx="128" cy="128" r="120" fill="none" stroke="#4E1717" stroke-width="9.5" stroke-linecap="round"
+          stroke-dasharray="14 17.416" stroke-dashoffset="7" opacity="0.85"/>
+  <circle cx="128" cy="128" r="120" fill="none" stroke="#FFF6DE" stroke-width="5.5" stroke-linecap="round"
+          stroke-dasharray="14 17.416" stroke-dashoffset="7"/>
+</svg>

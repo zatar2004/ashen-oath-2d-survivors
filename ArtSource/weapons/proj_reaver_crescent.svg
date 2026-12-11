@@ -1,0 +1,29 @@
+<!-- proj_reaver_crescent : Crescent Reaver's returning blade. A dark blackened-iron crescent with a
+     violet cutting edge (violet_400 / eclipse_400) on the outer curve, a cloth-wrapped grip on the thick back,
+     and a faint eclipse_400 spin trail on the open side. Spins around the canvas centre (pivot).
+     Enemy projectile: dark ink outline, violet, no sun-gold.
+     Outline: ink 2 px visible (stroke-width 4, paint-order stroke).
+     palette: ink #1E1813, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E, violet_800 #2D1F3A,
+              violet_600 #4D3466, violet_400 #765693, violet_200 #A68BC0, eclipse_400 #A673F0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" data-asset="proj_reaver_crescent">
+  <!-- spin trail on the open (right) side -->
+  <path d="M48,10.5 C58,17 61,30 58,40 C56,47.5 51,53 45,56 C52,49 55.5,40 54.6,31 C54,23 51.8,16 48,10.5 Z" fill="#A673F0" opacity="0.35"/>
+  <path d="M51,16 C55.6,22 57.4,30 56.4,37" fill="none" stroke="#A673F0" stroke-width="1.4" stroke-linecap="round" opacity="0.5"/>
+  <!-- blade silhouette -->
+  <path d="M46,8 C34,3 17,7 10,20 C3,33 8,50 22,57 C32,62 42,60 48,56 C38,57 27,52 22,43 C17,34 18,22 26,15 C32,9.6 39,7.6 46,8 Z"
+        fill="#262B33" stroke="#1E1813" stroke-width="4" stroke-linejoin="round" paint-order="stroke"/>
+  <!-- violet cutting edge along the outer curve -->
+  <path d="M46,8 C34,3 17,7 10,20 C3,33 8,50 22,57 C32,62 42,60 48,56 C40,58.6 30,57.6 23,53.4 C11,46.6 7.4,32 13.6,21.4 C20,10.6 34,6.4 46,8 Z" fill="#765693"/>
+  <path d="M44,7 C33,4.4 19,8.4 12.4,19.6 C7,29 8.4,42 15.6,50" fill="none" stroke="#A673F0" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M15,18 C19,12 25,8.6 31,7.2" fill="none" stroke="#A68BC0" stroke-width="1" stroke-linecap="round"/>
+  <!-- iron body shading: lit upper-left, dark lower-right -->
+  <path d="M26,15 C20,20.4 17.4,28 18.6,35 L14.4,34 C14,26 17.4,19 23,14.6 Z" fill="#3E4652"/>
+  <path d="M22,43 C27,52 38,57 48,56 C42,59.4 33,59.6 26,56 L24,51.4 C30,54.6 37,55.6 41.6,55 C33,53 26,49 22,43 Z" fill="#2D1F3A" opacity="0.9"/>
+  <!-- cloth-wrapped grip -->
+  <g transform="rotate(-8 15.5 33)">
+    <path d="M11,27 L20,27 L20,39 L11,39 Z" fill="#4D3466" stroke="#2D1F3A" stroke-width="1"/>
+    <g stroke="#2D1F3A" stroke-width="1"><path d="M11,30 L20,31.5"/><path d="M11,33.5 L20,35"/><path d="M11,37 L20,38.4"/></g>
+    <path d="M12,28 L12,38" stroke="#765693" stroke-width="1"/>
+  </g>
+  <path d="M24,16.6 C21,19.4 19.4,23 19,26.6" fill="none" stroke="#66717E" stroke-width="1" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,96 @@
+<!-- ui_icon_frame : frame behind ability and item icons (128x128, not sliced). Blackened-iron square
+     frame with a bevelled inner lip, small iron rivets mid-bar, forged brass corner plates and a dark
+     recessed inset (oath_800 centre falling to shadow_deep, cast shadow from the top/left bars).
+     Light from the upper left.
+     palette: ink #1E1813, shadow_deep #2B231D, iron_900 #262B33, iron_700 #3E4652, steel_500 #66717E,
+              steel_300 #98A3AE, oath_800 #26303D, brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="ui_icon_frame">
+  <defs>
+    <linearGradient id="ui_icon_frame-iron" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="124" y2="124">
+      <stop offset="0" stop-color="#3E4652"/><stop offset="1" stop-color="#262B33"/>
+    </linearGradient>
+    <linearGradient id="ui_icon_frame-rim" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="90" y2="90">
+      <stop offset="0" stop-color="#98A3AE" stop-opacity="0.9"/><stop offset="1" stop-color="#66717E" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ui_icon_frame-inset" gradientUnits="userSpaceOnUse" cx="62" cy="60" r="62">
+      <stop offset="0" stop-color="#26303D"/><stop offset="1" stop-color="#2B231D"/>
+    </radialGradient>
+    <linearGradient id="ui_icon_frame-cast-t" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="24">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.55"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ui_icon_frame-cast-l" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="24" y2="0">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.55"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ui_icon_frame-cap">
+      <path d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ===== iron frame: ink outline 3 px visible ===== -->
+  <rect x="4" y="4" width="120" height="120" rx="9" fill="url(#ui_icon_frame-iron)" stroke="#1E1813" stroke-width="6" stroke-linejoin="round" paint-order="stroke"/>
+  <rect x="5" y="5" width="118" height="118" rx="8" fill="none" stroke="url(#ui_icon_frame-rim)" stroke-width="1.2"/>
+  <!-- groove running round the bars -->
+  <rect x="10" y="10" width="108" height="108" rx="3" fill="none" stroke="#262B33" stroke-width="1"/>
+  <rect x="11" y="11" width="106" height="106" rx="2.5" fill="none" stroke="#66717E" stroke-width="0.8" stroke-opacity="0.35"/>
+
+  <!-- ===== bevelled inner lip: top/left faces in shadow, bottom/right faces catch the light ===== -->
+  <path d="M13.5,13.5 L114.5,13.5 L112,16 L16,16 Z" fill="#1E1813" opacity="0.7"/>
+  <path d="M13.5,13.5 L16,16 L16,112 L13.5,114.5 Z" fill="#1E1813" opacity="0.7"/>
+  <path d="M13.5,114.5 L16,112 L112,112 L114.5,114.5 Z" fill="#66717E"/>
+  <path d="M114.5,13.5 L114.5,114.5 L112,112 L112,16 Z" fill="#66717E" opacity="0.75"/>
+
+  <!-- ===== dark recessed inset ===== -->
+  <rect x="16" y="16" width="96" height="96" fill="url(#ui_icon_frame-inset)"/>
+  <rect x="16" y="16" width="96" height="8" fill="url(#ui_icon_frame-cast-t)"/>
+  <rect x="16" y="24" width="8" height="88" fill="url(#ui_icon_frame-cast-l)"/>
+
+  <!-- ===== iron rivets mid-bar ===== -->
+  <g transform="translate(64 10)"><circle cx="0.7" cy="0.8" r="2.3" fill="#1E1813" opacity="0.5"/><circle r="2.2" fill="#262B33" stroke="#1E1813" stroke-width="0.8"/><circle cx="-0.4" cy="-0.4" r="1.5" fill="#66717E"/><circle cx="-0.8" cy="-0.8" r="0.6" fill="#98A3AE"/></g>
+  <g transform="translate(64 118)"><circle cx="0.7" cy="0.8" r="2.3" fill="#1E1813" opacity="0.5"/><circle r="2.2" fill="#262B33" stroke="#1E1813" stroke-width="0.8"/><circle cx="-0.4" cy="-0.4" r="1.5" fill="#66717E"/><circle cx="-0.8" cy="-0.8" r="0.6" fill="#98A3AE"/></g>
+  <g transform="translate(10 64)"><circle cx="0.7" cy="0.8" r="2.3" fill="#1E1813" opacity="0.5"/><circle r="2.2" fill="#262B33" stroke="#1E1813" stroke-width="0.8"/><circle cx="-0.4" cy="-0.4" r="1.5" fill="#66717E"/><circle cx="-0.8" cy="-0.8" r="0.6" fill="#98A3AE"/></g>
+  <g transform="translate(118 64)"><circle cx="0.7" cy="0.8" r="2.3" fill="#1E1813" opacity="0.5"/><circle r="2.2" fill="#262B33" stroke="#1E1813" stroke-width="0.8"/><circle cx="-0.4" cy="-0.4" r="1.5" fill="#66717E"/><circle cx="-0.8" cy="-0.8" r="0.6" fill="#98A3AE"/></g>
+
+  <!-- ===== brass corner plates (top-left authored, others mirrored with light kept upper-left) ===== -->
+  <g>
+    <path transform="translate(1.2 1.2)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" paint-order="stroke" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <g clip-path="url(#ui_icon_frame-cap)">
+      <rect x="0" y="0" width="30" height="30" fill="#D6AC5E"/>
+      <path transform="translate(1.1 1.1)" fill="#A57A33" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+      <path transform="translate(-1.3 -1.3)" fill="#6A4B20" fill-rule="evenodd" d="M-40,-40 H170 V170 H-40 Z M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    </g>
+  </g>
+  <g transform="matrix(-1 0 0 1 128 0)">
+    <path transform="translate(-1.2 1.2)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" paint-order="stroke" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <g clip-path="url(#ui_icon_frame-cap)">
+      <rect x="0" y="0" width="30" height="30" fill="#D6AC5E"/>
+      <path transform="translate(-1.1 1.1)" fill="#A57A33" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+      <path transform="translate(1.3 -1.3)" fill="#6A4B20" fill-rule="evenodd" d="M-40,-40 H170 V170 H-40 Z M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    </g>
+  </g>
+  <g transform="matrix(1 0 0 -1 0 128)">
+    <path transform="translate(1.2 -1.2)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" paint-order="stroke" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <g clip-path="url(#ui_icon_frame-cap)">
+      <rect x="0" y="0" width="30" height="30" fill="#D6AC5E"/>
+      <path transform="translate(1.1 -1.1)" fill="#A57A33" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+      <path transform="translate(-1.3 1.3)" fill="#6A4B20" fill-rule="evenodd" d="M-40,-40 H170 V170 H-40 Z M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    </g>
+  </g>
+  <g transform="matrix(-1 0 0 -1 128 128)">
+    <path transform="translate(-1.2 -1.2)" opacity="0.35" fill="#1E1813" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <path fill="#A57A33" stroke="#1E1813" stroke-width="5" stroke-linejoin="round" paint-order="stroke" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    <g clip-path="url(#ui_icon_frame-cap)">
+      <rect x="0" y="0" width="30" height="30" fill="#D6AC5E"/>
+      <path transform="translate(-1.1 -1.1)" fill="#A57A33" d="M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+      <path transform="translate(1.3 1.3)" fill="#6A4B20" fill-rule="evenodd" d="M-40,-40 H170 V170 H-40 Z M8.5,4.5 L22,4.5 C24.5,4.5 25.5,6.4 24.2,8.4 L21.6,12.4 C20.6,14 19,15 17,15.6 C16.2,15.9 15.9,16.2 15.6,17 C15,19 14,20.6 12.4,21.6 L8.4,24.2 C6.4,25.5 4.5,24.5 4.5,22 L4.5,8.5 C4.5,6.3 6.3,4.5 8.5,4.5 Z"/>
+    </g>
+  </g>
+
+  <!-- corner rivets -->
+  <g transform="translate(10.5 10.5)"><circle cx="0.8" cy="0.9" r="2.6" fill="#1E1813" opacity="0.45"/><circle r="2.5" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.7" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.75" fill="#D6AC5E"/></g>
+  <g transform="translate(117.5 10.5)"><circle cx="0.8" cy="0.9" r="2.6" fill="#1E1813" opacity="0.45"/><circle r="2.5" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.7" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.75" fill="#D6AC5E"/></g>
+  <g transform="translate(10.5 117.5)"><circle cx="0.8" cy="0.9" r="2.6" fill="#1E1813" opacity="0.45"/><circle r="2.5" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.7" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.75" fill="#D6AC5E"/></g>
+  <g transform="translate(117.5 117.5)"><circle cx="0.8" cy="0.9" r="2.6" fill="#1E1813" opacity="0.45"/><circle r="2.5" fill="#6A4B20" stroke="#1E1813" stroke-width="0.9"/><circle cx="-0.5" cy="-0.5" r="1.7" fill="#A57A33"/><circle cx="-0.9" cy="-0.9" r="0.75" fill="#D6AC5E"/></g>
+</svg>

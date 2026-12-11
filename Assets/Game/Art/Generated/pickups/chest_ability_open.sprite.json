@@ -1,0 +1,12 @@
+{
+  "asset": "chest_ability_open",
+  "ppu": 128.0,
+  "pivot": [
+    0.5,
+    0.125
+  ],
+  "size": [
+    128,
+    128
+  ]
+}

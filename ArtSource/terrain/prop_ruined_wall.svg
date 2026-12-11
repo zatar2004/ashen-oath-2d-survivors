@@ -1,0 +1,131 @@
+<!-- prop_ruined_wall : ruined masonry wall fragment (GroundDecor set dressing). A two-block-thick wall of dressed
+     stone running left-right, standing tallest on the left and broken down in uneven steps to the right.
+     Three-quarter view with the shared oblique depth vector (18, -13): front face stone_500 with mortar
+     courses and staggered joints (stone_900 1-1.5 px), broken top surfaces stone_300 (lit), sloped breaks
+     stone_500, right-facing risers and the end face stone_700. Chipped corners, a crack, grass_700 moss on
+     the tops, rubble blocks at the foot. Desaturated stone only; soft contact shadow toward the lower right.
+     Outline: ink 3 px visible (stroke-width 6, paint-order stroke) as one silhouette layer under the fills.
+     Anchor (160, 204) = front base line of the wall.
+     palette: ink #1E1813, shadow_deep #2B231D, earth_800 #3A2D22, earth_600 #56412F,
+              stone_900 #353230, stone_700 #4E4A45, stone_500 #6D675F, stone_300 #938B7E,
+              grass_700 #3E4A2C, grass_500 #5B6A3A, grass_300 #8A8A4E -->
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="224" viewBox="0 0 320 224" data-asset="prop_ruined_wall" data-anchor="160 204">
+  <defs>
+    <radialGradient id="prop_ruined_wall-shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1E1813" stop-opacity="0.38"/><stop offset="0.7" stop-color="#1E1813" stop-opacity="0.24"/><stop offset="1" stop-color="#1E1813" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="prop_ruined_wall-front"><polygon points="34,204 34,86 40,82 72,84 74,70 92,68 108,72 112,92 130,94 136,114 152,118 158,136 198,138 200,160 236,160 240,172 266,172 268,186 286,186 286,204"/></clipPath>
+  </defs>
+  <!-- contact shadow -->
+  <ellipse cx="172" cy="202" rx="150" ry="16" fill="url(#prop_ruined_wall-shadow)"/>
+  <!-- ===== silhouette outline layer ===== -->
+  <g fill="#1E1813" stroke="#1E1813" stroke-width="6" stroke-linejoin="round">
+    <polygon points="34,204 34,86 40,82 72,84 74,70 92,68 108,72 112,92 130,94 136,114 152,118 158,136 198,138 200,160 236,160 240,172 266,172 268,186 286,186 286,204"/>
+    <polygon points="34,86 40,82 58,69 52,73"/>
+    <polygon points="40,82 72,84 90,71 58,69"/>
+    <polygon points="74,70 92,68 110,55 92,57"/>
+    <polygon points="92,68 108,72 126,59 110,55"/>
+    <polygon points="108,72 112,92 130,79 126,59"/>
+    <polygon points="112,92 130,94 148,81 130,79"/>
+    <polygon points="130,94 136,114 154,101 148,81"/>
+    <polygon points="136,114 152,118 170,105 154,101"/>
+    <polygon points="152,118 158,136 176,123 170,105"/>
+    <polygon points="158,136 198,138 216,125 176,123"/>
+    <polygon points="198,138 200,160 218,147 216,125"/>
+    <polygon points="200,160 236,160 254,147 218,147"/>
+    <polygon points="236,160 240,172 258,159 254,147"/>
+    <polygon points="240,172 266,172 284,159 258,159"/>
+    <polygon points="266,172 268,186 286,173 284,159"/>
+    <polygon points="268,186 286,186 304,173 286,173"/>
+    <polygon points="286,186 286,204 304,191 304,173"/>
+  </g>
+  <!-- ===== top, slope and side faces ===== -->
+  <polygon points="34,86 40,82 58,69 52,73" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="40,82 72,84 90,71 58,69" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="74,70 92,68 110,55 92,57" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="92,68 108,72 126,59 110,55" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="108,72 112,92 130,79 126,59" fill="#4E4A45" stroke="#4E4A45" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="112,92 130,94 148,81 130,79" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="130,94 136,114 154,101 148,81" fill="#6D675F" stroke="#6D675F" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="136,114 152,118 170,105 154,101" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="152,118 158,136 176,123 170,105" fill="#6D675F" stroke="#6D675F" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="158,136 198,138 216,125 176,123" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="198,138 200,160 218,147 216,125" fill="#4E4A45" stroke="#4E4A45" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="200,160 236,160 254,147 218,147" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="236,160 240,172 258,159 254,147" fill="#4E4A45" stroke="#4E4A45" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="240,172 266,172 284,159 258,159" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="266,172 268,186 286,173 284,159" fill="#4E4A45" stroke="#4E4A45" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="268,186 286,186 304,173 286,173" fill="#938B7E" stroke="#938B7E" stroke-width="0.6" stroke-linejoin="round"/>
+  <polygon points="286,186 286,204 304,191 304,173" fill="#4E4A45" stroke="#4E4A45" stroke-width="0.6" stroke-linejoin="round"/>
+  <g fill="none" stroke="#353230" stroke-width="1" stroke-linecap="round" opacity="0.8">
+    <path d="M51,75.5 L79,77.5"/>
+    <path d="M169,129.5 L205,131.5"/>
+    <path d="M211,153.5 L243,153.5"/>
+    <path d="M251,165.5 L273,165.5"/>
+    <path d="M286,195 L304,182"/>
+  </g>
+  <!-- ===== front face ===== -->
+  <polygon points="34,204 34,86 40,82 72,84 74,70 92,68 108,72 112,92 130,94 136,114 152,118 158,136 198,138 200,160 236,160 240,172 266,172 268,186 286,186 286,204" fill="#6D675F"/>
+  <g clip-path="url(#prop_ruined_wall-front)">
+    <path d="M30,184 C110,190 200,186 290,180 L290,210 L30,210 Z" fill="#4E4A45" opacity="0.55"/>
+    <polyline points="34,86 40,82 72,84 74,70 92,68 108,72 112,92 130,94 136,114 152,118 158,136 198,138 200,160 236,160 240,172 266,172 268,186 286,186" fill="none" stroke="#938B7E" stroke-width="5" stroke-linejoin="round" opacity="0.55"/>
+    <g fill="none" stroke="#353230" stroke-width="1.5" stroke-linecap="round">
+      <path d="M30,182 L290,183"/>
+      <path d="M30,160 L290,161"/>
+      <path d="M30,138 L290,139"/>
+      <path d="M30,116 L290,117"/>
+      <path d="M30,94 L290,95"/>
+      <path d="M70,203 L71,183"/>
+      <path d="M128,203 L129,183"/>
+      <path d="M178,203 L179,183"/>
+      <path d="M236,203 L237,183"/>
+      <path d="M52,181 L53,161"/>
+      <path d="M100,181 L101,161"/>
+      <path d="M152,181 L153,161"/>
+      <path d="M206,181 L207,161"/>
+      <path d="M258,181 L259,161"/>
+      <path d="M78,159 L79,139"/>
+      <path d="M126,159 L127,139"/>
+      <path d="M176,159 L177,139"/>
+      <path d="M228,159 L229,139"/>
+      <path d="M58,137 L59,117"/>
+      <path d="M104,137 L105,117"/>
+      <path d="M148,137 L149,117"/>
+      <path d="M80,115 L81,95"/>
+      <path d="M120,115 L121,95"/>
+      <path d="M56,93 L57,73"/>
+      <path d="M94,93 L95,73"/>
+    </g>
+    <g fill="none" stroke="#938B7E" stroke-width="1" opacity="0.45">
+      <path d="M30,183.5 L290,183.5"/>
+      <path d="M30,161.5 L290,161.5"/>
+      <path d="M30,139.5 L290,139.5"/>
+      <path d="M30,117.5 L290,117.5"/>
+      <path d="M30,95.5 L290,95.5"/>
+    </g>
+    <path d="M104,140 L112,148 L108,159 L101,159 Z" fill="#4E4A45"/>
+    <path d="M232,184 L240,190 L238,203 L230,203 Z" fill="#4E4A45"/>
+    <path d="M150,118 L146,130 L151,140 L144,152 L148,160" fill="none" stroke="#2B231D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60,96 L66,104 L64,112" fill="none" stroke="#2B231D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150,204 C152,196 160,190 170,192 C180,190 186,198 186,204 Z" fill="#353230" opacity="0.35"/>
+  </g>
+  <!-- moss on the broken tops -->
+  <g fill="#3E4A2C" opacity="0.85">
+    <path d="M42,80 C48,74 60,74 66,78 C60,82 50,83 42,80 Z"/>
+    <path d="M162,133 C170,128 184,128 190,132 C182,136 170,137 162,133 Z"/>
+    <path d="M244,168 C250,164 258,164 262,167 C256,170 250,170.6 244,168 Z"/>
+  </g>
+  <path d="M48,78 C52,76 58,76 61,77.4" fill="none" stroke="#5B6A3A" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M168,131 C173,129.4 180,129.4 184,130.6" fill="none" stroke="#5B6A3A" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- ===== rubble at the foot ===== -->
+  <g stroke-linejoin="round"><polygon points="292,210 308,210 308,199 292,199" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="292,199 308,199 317,193 301,193" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="308,210 317,204 317,193 308,199" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="292,210 308,210 308,199 292,199" fill="#6D675F"/><polygon points="292,199 308,199 317,193 301,193" fill="#938B7E"/><polygon points="308,210 317,204 317,193 308,199" fill="#4E4A45"/></g>
+  <g stroke-linejoin="round"><polygon points="16,212 34,212 34,200 16,200" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="16,200 34,200 42,194 24,194" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="34,212 42,206 42,194 34,200" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="16,212 34,212 34,200 16,200" fill="#6D675F"/><polygon points="16,200 34,200 42,194 24,194" fill="#938B7E"/><polygon points="34,212 42,206 42,194 34,200" fill="#4E4A45"/></g>
+  <g stroke-linejoin="round"><polygon points="196,214 210,214 210,205 196,205" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="196,205 210,205 218,200 204,200" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="210,214 218,209 218,200 210,205" fill="#1E1813" stroke="#1E1813" stroke-width="6"/><polygon points="196,214 210,214 210,205 196,205" fill="#6D675F"/><polygon points="196,205 210,205 218,200 204,200" fill="#938B7E"/><polygon points="210,214 218,209 218,200 210,205" fill="#4E4A45"/></g>
+  <g fill="#6D675F" stroke="#1E1813" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <path d="M120,210 L127,207 L131,211 L124,213 Z"/>
+    <path d="M268,212 L274,209 L278,212 L272,215 Z"/>
+    <path d="M46,214 L52,212 L55,215 L49,217 Z"/>
+  </g>
+  <g transform="translate(96 206)"><path d="M-6,0 Q-7,-6 -12,-10 Q-5,-5 -3,0 Z" fill="#5B6A3A"/><path d="M-2,0 Q-1,-9 2,-14 Q1,-7 1,0 Z" fill="#8A8A4E"/><path d="M1,0 Q4,-6 10,-8 Q5,-4 4,0 Z" fill="#3E4A2C"/></g>
+  <g transform="translate(262 206)"><path d="M-5,0 Q-6,-5 -10,-8 Q-4,-4 -2,0 Z" fill="#5B6A3A"/><path d="M-1,0 Q0,-8 3,-12 Q2,-6 2,0 Z" fill="#8A8A4E"/></g>
+</svg>

@@ -1,0 +1,167 @@
+{
+  "asset": "enemy_corrupted_guard",
+  "rig": "humanoid",
+  "canvas": [
+    256.0,
+    256.0
+  ],
+  "anchor": [
+    128.0,
+    224.0
+  ],
+  "ppu": 128.0,
+  "parts": [
+    {
+      "name": "arm-back",
+      "parent": "torso",
+      "z": 5,
+      "sprite": "enemy_corrupted_guard__arm-back.png",
+      "pivotCanvas": [
+        150.0,
+        104.0
+      ],
+      "pivot": [
+        0.4090909090909091,
+        0.6811594202898551
+      ],
+      "size": [
+        44,
+        69
+      ]
+    },
+    {
+      "name": "leg-back",
+      "parent": "root",
+      "z": 10,
+      "sprite": "enemy_corrupted_guard__leg-back.png",
+      "pivotCanvas": [
+        140.0,
+        155.0
+      ],
+      "pivot": [
+        0.3958333333333333,
+        0.8085106382978724
+      ],
+      "size": [
+        48,
+        94
+      ]
+    },
+    {
+      "name": "leg-front",
+      "parent": "root",
+      "z": 20,
+      "sprite": "enemy_corrupted_guard__leg-front.png",
+      "pivotCanvas": [
+        117.0,
+        156.0
+      ],
+      "pivot": [
+        0.42,
+        0.7894736842105263
+      ],
+      "size": [
+        50,
+        95
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "z": 30,
+      "sprite": "enemy_corrupted_guard__torso.png",
+      "pivotCanvas": [
+        128.0,
+        156.0
+      ],
+      "pivot": [
+        0.4594594594594595,
+        0.30000000000000004
+      ],
+      "size": [
+        74,
+        110
+      ]
+    },
+    {
+      "name": "offhand",
+      "parent": "arm-back",
+      "z": 36,
+      "sprite": "enemy_corrupted_guard__offhand.png",
+      "pivotCanvas": [
+        160.0,
+        134.0
+      ],
+      "pivot": [
+        0.5084745762711864,
+        0.43939393939393945
+      ],
+      "size": [
+        59,
+        66
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "z": 40,
+      "sprite": "enemy_corrupted_guard__head.png",
+      "pivotCanvas": [
+        133.0,
+        91.0
+      ],
+      "pivot": [
+        0.48214285714285715,
+        0.17307692307692313
+      ],
+      "size": [
+        56,
+        52
+      ]
+    },
+    {
+      "name": "weapon",
+      "parent": "arm-front",
+      "z": 45,
+      "sprite": "enemy_corrupted_guard__weapon.png",
+      "pivotCanvas": [
+        119.5,
+        156.0
+      ],
+      "pivot": [
+        0.2621951219512195,
+        0.7037037037037037
+      ],
+      "size": [
+        82,
+        54
+      ],
+      "grip": [
+        119.5,
+        156.0
+      ]
+    },
+    {
+      "name": "arm-front",
+      "parent": "torso",
+      "z": 50,
+      "sprite": "enemy_corrupted_guard__arm-front.png",
+      "pivotCanvas": [
+        106.0,
+        104.0
+      ],
+      "pivot": [
+        0.4375,
+        0.7386363636363636
+      ],
+      "size": [
+        48,
+        88
+      ],
+      "hand": [
+        119.5,
+        156.0
+      ]
+    }
+  ]
+}

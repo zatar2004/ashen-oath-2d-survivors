@@ -1,0 +1,54 @@
+<!-- icon_ability_serrated_dagger : ability icon, Serrated Dagger. A short, very broad dagger stabbing diagonally up to the
+     right, its spine cut into saw teeth, with three short holy_white stab streaks behind and a glint at the point.
+     Authored horizontally (point to +x) and rotated -45 degrees about the centre so local -y faces the light.
+     Outline: ink 3.5 px visible (stroke-width 7) as one silhouette layer under the fills.
+     palette: ink #1E1813, iron_700 #3E4652, steel_500 #66717E, steel_300 #98A3AE, steel_100 #D2D9DE,
+              brass_700 #6A4B20, brass_500 #A57A33, brass_300 #D6AC5E, leather_600 #643F28, leather_400 #8E5E3B,
+              earth_800 #3A2D22, sun_gold #F4D57E, holy_white #FFF6DE -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" data-asset="icon_ability_serrated_dagger">
+  <g transform="translate(64 64) rotate(-45) translate(-4 0)">
+    <!-- stab streaks -->
+    <path d="M-62,-14 C-44,-15.5 -28,-16 -14,-15.5 C-28,-14 -44,-13.6 -62,-14 Z" fill="#FFF6DE" opacity="0.85"/>
+    <path d="M-66,0 C-44,-3 -26,-3.4 -10,-3 L-10,3 C-26,3.4 -44,3 -66,0 Z" fill="#F4D57E" opacity="0.5"/>
+    <path d="M-60,15 C-44,16.4 -30,17 -16,16.6 C-30,15.2 -44,14.8 -60,15 Z" fill="#FFF6DE" opacity="0.85"/>
+
+    <!-- ink silhouette -->
+    <g fill="#1E1813" stroke="#1E1813" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-10,-9 L-5,-9 L-2,-15 L3,-9 L6,-15 L11,-9 L14,-15 L19,-9 L22,-14.4 L27,-8.6 C38,-7.6 47,-4.2 54,0 C46,4.6 36,8.4 24,9.2 L-10,9.6 Z"/>
+      <path d="M-15.5,-14 C-13,-15.6 -10.6,-15.2 -10,-13 L-10,13 C-10.6,15.2 -13,15.6 -15.5,14 C-16.6,9 -16.6,-9 -15.5,-14 Z"/>
+      <path d="M-36,-3.6 L-15,-3.8 L-15,3.8 L-36,3.6 Z"/>
+      <circle cx="-41" cy="0" r="6"/>
+    </g>
+
+    <!-- blade -->
+    <path d="M-10,-9 L-5,-9 L-2,-15 L3,-9 L6,-15 L11,-9 L14,-15 L19,-9 L22,-14.4 L27,-8.6 C38,-7.6 47,-4.2 54,0 C46,4.6 36,8.4 24,9.2 L-10,9.6 Z" fill="#98A3AE"/>
+    <path d="M-10,0 L54,0 C46,4.6 36,8.4 24,9.2 L-10,9.6 Z" fill="#66717E"/>
+    <path d="M-6,-1.4 L30,-1 C34,-0.8 36,-0.4 38,0 C36,0.4 34,0.8 30,1 L-6,1.4 Z" fill="#3E4652"/>
+    <path d="M-9,-8 L27,-7.6 C37,-6.6 45,-3.6 51,-0.4 C43,-2.6 35,-4.6 27,-5.6 L-9,-6.2 Z" fill="#D2D9DE"/>
+    <path d="M-1.4,-13.4 L2,-9.4 M6.6,-13.4 L10,-9.4 M14.6,-13.4 L18,-9.4 M22.4,-12.8 L25.6,-9" stroke="#D2D9DE" stroke-width="1" stroke-linecap="round"/>
+    <path d="M26,7 C38,6 46,3 51,0.8" fill="none" stroke="#D2D9DE" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- guard -->
+    <path d="M-15.5,-14 C-13,-15.6 -10.6,-15.2 -10,-13 L-10,13 C-10.6,15.2 -13,15.6 -15.5,14 C-16.6,9 -16.6,-9 -15.5,-14 Z" fill="#A57A33"/>
+    <path d="M-15.5,-13.6 C-14,-14.8 -12.6,-14.6 -12.4,-13 L-12.6,0 L-15.9,0 C-16.2,-6 -16,-11 -15.5,-13.6 Z" fill="#D6AC5E"/>
+    <path d="M-12.2,1 L-10,1 L-10,13 C-10.6,15.2 -13,15.6 -15.5,14 C-13,13 -12.2,10 -12.2,1 Z" fill="#6A4B20"/>
+
+    <!-- grip -->
+    <path d="M-36,-3.6 L-15,-3.8 L-15,3.8 L-36,3.6 Z" fill="#643F28"/>
+    <path d="M-36,-3.6 L-15,-3.8 L-15,-0.4 L-36,-0.4 Z" fill="#8E5E3B"/>
+    <g stroke="#3A2D22" stroke-width="1" stroke-linecap="round">
+      <path d="M-32,-3.6 L-30,3.6"/><path d="M-27,-3.7 L-25,3.7"/><path d="M-22,-3.7 L-20,3.7"/>
+    </g>
+
+    <!-- pommel -->
+    <circle cx="-41" cy="0" r="6" fill="#A57A33"/>
+    <path d="M-45.6,-1 C-45,-4 -42.6,-5.6 -40,-5.6 C-42,-4.4 -43.4,-2.8 -43.6,-0.6 Z" fill="#D6AC5E"/>
+    <path d="M-36.2,1.4 C-36.8,4 -38.8,5.8 -41.6,5.9 C-39.6,4.8 -38.4,3.2 -38.2,1.2 Z" fill="#6A4B20"/>
+  </g>
+
+  <!-- glint at the point -->
+  <g transform="translate(99 30)">
+    <path d="M0,-11 C0.9,-3.4 2.6,-2.2 9,0 C2.6,2.2 0.9,3.4 0,11 C-0.9,3.4 -2.6,2.2 -9,0 C-2.6,-2.2 -0.9,-3.4 0,-11 Z" fill="#F4D57E" opacity="0.8"/>
+    <path d="M0,-7 C0.6,-2.2 1.6,-1.4 6,0 C1.6,1.4 0.6,2.2 0,7 C-0.6,2.2 -1.6,1.4 -6,0 C-1.6,-1.4 -0.6,-2.2 0,-7 Z" fill="#FFF6DE"/>
+  </g>
+</svg>
