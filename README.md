@@ -13,8 +13,7 @@ A 2D **survivors-like** action game made in **Unity 6**. Hold the line in a ruin
 
 ## Play it
 
-Download the latest Windows build from the **[Releases](../../releases)** page, unzip it and run `AshenOath.exe`. The trailer is attached to the release as well.
-
+Download the latest Windows build from the **[Releases](../../releases)** page, unzip it and run `AshenOath.exe`.
 ## Features
 
 - 10-minute runs in an endless arena, with a miniboss at 5:00 and the final boss at 10:00
